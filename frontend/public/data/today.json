@@ -1,92 +1,92 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-11-28",
   "poem": {
-    "content": "In crypto's dark past, a tragic tale unfold\nOf cattle ranchers, who gambled with gold\nTheir private herds, traded on a virtual field\nWhere smart investors, with each punch, yield\n\nTheir fortunes rose, as the image took hold\nA tuna of wealth, in waters yet untold\nBut beneath the surface, a drama did brew\nAs young traders, with wild hearts, took the view\n\nTheir vivid dreams, of cryptocurrency's might\n Led them to invest, with all their sight\nBut the market's punch, came with a bitter taste\nLeaving them with regret, and a private waste\n\nTheir picture perfect, was now a tragic sight\nTheir cattle, once strong, now lost in the night\nTheir kit, once sharp, now dull and gray\nAs the truth dawned, they'd been led astray\n\nIn this post-apocalyptic, virtual land\nTheir animals, once tame, now ran amok, hand in hand\nWith the black market's, sinister, hidden sway\nTheir once bright future, now faded away\n\nThe smart money, had run, with every pace\nLeaving the young, to face the dark, lonely space\nTheir tuna of wealth, now nothing but a distant dream\nA tragic reminder, of their crypto scheme",
-    "generatedAt": "2026-11-27T18:30:19.772Z"
+    "content": "In the land of absurd dreams, where moonlight pours,\nA rabbit danced, almost unseen, on winds that roared.\nShe stumbled upon a nest, a secret hideaway,\nConcealed within a hollowed tree, where shadows play.\n\nA sock lay tangled, left behind, a forgotten clue,\nLeading her deeper, into the mysteries anew.\nThe air was thick with smoke, a volcano brewing near,\nAs she followed the scent of brass, a pathway to hold dear.\n\nWith each step forward, the sail of her spirit soared,\nThrough forests dark, and fields of gold, where issues were explored.\nShe select ed the path less taken, the road of the brave,\nWhere the brave and the foolish, their titles, did engrave.\n\nAt sunset's edge, the world was bathed in golden light,\nAs she stood tall, a vision, amidst the endless night.\nHer voice was smooth as silk, a gentle breeze that soothes the soul,\nAs she spoke truths, a prophet's words, that left the heart whole.\n\nA pig emerged from the shadows, eyes aglow with ancient knowledge,\nAs if to say, \"Child, you have come far, but the journey's just the token.\"\nFor in this land of absurd dreams, the truth is hidden deep,\nA secret known to few, the mysteries, they do keep.",
+    "generatedAt": "2026-11-28T17:13:37.679Z"
   },
   "keywords": [
     {
-      "word": "cattle",
-      "slot": 474651195,
+      "word": "absurd",
+      "slot": 475033248,
       "source": "blockhash"
     },
     {
-      "word": "tragic",
-      "slot": 474651195,
+      "word": "almost",
+      "slot": 475033248,
       "source": "previousBlockhash"
     },
     {
-      "word": "young",
-      "slot": 474651195,
+      "word": "nest",
+      "slot": 475033248,
       "source": "transaction"
     },
     {
-      "word": "post",
-      "slot": 474633195,
+      "word": "rabbit",
+      "slot": 475015248,
       "source": "blockhash"
     },
     {
-      "word": "black",
-      "slot": 474633195,
+      "word": "left",
+      "slot": 475015248,
       "source": "previousBlockhash"
     },
     {
-      "word": "punch",
-      "slot": 474633195,
+      "word": "sock",
+      "slot": 475015248,
       "source": "transaction"
     },
     {
-      "word": "image",
-      "slot": 474615195,
+      "word": "volcano",
+      "slot": 474997248,
       "source": "blockhash"
     },
     {
-      "word": "smart",
-      "slot": 474615195,
+      "word": "brass",
+      "slot": 474997248,
       "source": "previousBlockhash"
     },
     {
-      "word": "kit",
-      "slot": 474615195,
+      "word": "sail",
+      "slot": 474997248,
       "source": "transaction"
     },
     {
-      "word": "private",
-      "slot": 474597195,
+      "word": "issue",
+      "slot": 474979248,
       "source": "blockhash"
     },
     {
-      "word": "tuna",
-      "slot": 474597195,
+      "word": "select",
+      "slot": 474979248,
       "source": "previousBlockhash"
     },
     {
-      "word": "drama",
-      "slot": 474597195,
+      "word": "sunset",
+      "slot": 474979248,
       "source": "transaction"
     },
     {
-      "word": "picture",
-      "slot": 474579195,
+      "word": "say",
+      "slot": 474961248,
       "source": "blockhash"
     },
     {
-      "word": "animal",
-      "slot": 474579195,
+      "word": "smooth",
+      "slot": 474961248,
       "source": "previousBlockhash"
     },
     {
-      "word": "regret",
-      "slot": 474579195,
+      "word": "title",
+      "slot": 474961248,
       "source": "transaction"
     },
     {
-      "word": "vivid",
-      "slot": 474561195,
+      "word": "pig",
+      "slot": 474943248,
       "source": "blockhash"
     }
   ],
-  "blueskyUri": null,
+  "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n3f77zykuh2q",
   "poemReady": true,
   "keywordsCollected": 16,
   "keywordsNeeded": 8

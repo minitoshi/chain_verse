@@ -1,5 +1,98 @@
 [
   {
+    "date": "2026-11-28",
+    "poem": {
+      "content": "In the land of absurd dreams, where moonlight pours,\nA rabbit danced, almost unseen, on winds that roared.\nShe stumbled upon a nest, a secret hideaway,\nConcealed within a hollowed tree, where shadows play.\n\nA sock lay tangled, left behind, a forgotten clue,\nLeading her deeper, into the mysteries anew.\nThe air was thick with smoke, a volcano brewing near,\nAs she followed the scent of brass, a pathway to hold dear.\n\nWith each step forward, the sail of her spirit soared,\nThrough forests dark, and fields of gold, where issues were explored.\nShe select ed the path less taken, the road of the brave,\nWhere the brave and the foolish, their titles, did engrave.\n\nAt sunset's edge, the world was bathed in golden light,\nAs she stood tall, a vision, amidst the endless night.\nHer voice was smooth as silk, a gentle breeze that soothes the soul,\nAs she spoke truths, a prophet's words, that left the heart whole.\n\nA pig emerged from the shadows, eyes aglow with ancient knowledge,\nAs if to say, \"Child, you have come far, but the journey's just the token.\"\nFor in this land of absurd dreams, the truth is hidden deep,\nA secret known to few, the mysteries, they do keep.",
+      "generatedAt": "2026-11-28T17:13:37.679Z"
+    },
+    "keywords": [
+      {
+        "word": "absurd",
+        "slot": 475033248,
+        "source": "blockhash"
+      },
+      {
+        "word": "almost",
+        "slot": 475033248,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "nest",
+        "slot": 475033248,
+        "source": "transaction"
+      },
+      {
+        "word": "rabbit",
+        "slot": 475015248,
+        "source": "blockhash"
+      },
+      {
+        "word": "left",
+        "slot": 475015248,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "sock",
+        "slot": 475015248,
+        "source": "transaction"
+      },
+      {
+        "word": "volcano",
+        "slot": 474997248,
+        "source": "blockhash"
+      },
+      {
+        "word": "brass",
+        "slot": 474997248,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "sail",
+        "slot": 474997248,
+        "source": "transaction"
+      },
+      {
+        "word": "issue",
+        "slot": 474979248,
+        "source": "blockhash"
+      },
+      {
+        "word": "select",
+        "slot": 474979248,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "sunset",
+        "slot": 474979248,
+        "source": "transaction"
+      },
+      {
+        "word": "say",
+        "slot": 474961248,
+        "source": "blockhash"
+      },
+      {
+        "word": "smooth",
+        "slot": 474961248,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "title",
+        "slot": 474961248,
+        "source": "transaction"
+      },
+      {
+        "word": "pig",
+        "slot": 474943248,
+        "source": "blockhash"
+      }
+    ],
+    "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n3f77zykuh2q",
+    "poemReady": true,
+    "keywordsCollected": 16,
+    "keywordsNeeded": 8
+  },
+  {
     "date": "2026-11-27",
     "poem": {
       "content": "In crypto's dark past, a tragic tale unfold\nOf cattle ranchers, who gambled with gold\nTheir private herds, traded on a virtual field\nWhere smart investors, with each punch, yield\n\nTheir fortunes rose, as the image took hold\nA tuna of wealth, in waters yet untold\nBut beneath the surface, a drama did brew\nAs young traders, with wild hearts, took the view\n\nTheir vivid dreams, of cryptocurrency's might\n Led them to invest, with all their sight\nBut the market's punch, came with a bitter taste\nLeaving them with regret, and a private waste\n\nTheir picture perfect, was now a tragic sight\nTheir cattle, once strong, now lost in the night\nTheir kit, once sharp, now dull and gray\nAs the truth dawned, they'd been led astray\n\nIn this post-apocalyptic, virtual land\nTheir animals, once tame, now ran amok, hand in hand\nWith the black market's, sinister, hidden sway\nTheir once bright future, now faded away\n\nThe smart money, had run, with every pace\nLeaving the young, to face the dark, lonely space\nTheir tuna of wealth, now nothing but a distant dream\nA tragic reminder, of their crypto scheme",
@@ -2692,99 +2785,6 @@
       }
     ],
     "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3mz43jcq7ti2r",
-    "poemReady": true,
-    "keywordsCollected": 16,
-    "keywordsNeeded": 8
-  },
-  {
-    "date": "2026-10-29",
-    "poem": {
-      "content": "In the initial spark of dawn's first light,\nAn invite to wonder, a call to flight,\nEchoes through the nuclear age,\nWhere toddler minds, with wonder, engage.\n\nIn this place of endless possibility,\nA seed of hope, with promise, resides,\nKeen and old, the heart beats still,\nAlready aware of life's fleeting will.\n\nIn the canyon of time, where moments pass,\nA day's decisions shape the future's glass,\nFiscal reckoning weighs on the mind,\nAs the diesel hum of progress leaves its mark behind.\n\nBut refuse to let the noise drown out the voice,\nThat whispers truth, and makes a wiser choice,\nFor in the stuff of life, we find our way,\nThrough trials and errors, come what may.\n\nThe nuclear heart, that beats with fire,\nMust learn to temper its desires,\nTo tend the garden, where love takes root,\nAnd in the silence, wisdom takes its fruit.\n\nIn this old, yet new, world we inhabit,\nA keen sense of wonder, we must not forget,\nFor in the initial spark, a new day's born,\nAnd in the refuse of what's been, we're reborn.",
-      "generatedAt": "2026-10-29T15:40:13.574Z"
-    },
-    "keywords": [
-      {
-        "word": "initial",
-        "slot": 462934566,
-        "source": "blockhash"
-      },
-      {
-        "word": "invite",
-        "slot": 462934566,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "nuclear",
-        "slot": 462934566,
-        "source": "transaction"
-      },
-      {
-        "word": "toddler",
-        "slot": 462916566,
-        "source": "blockhash"
-      },
-      {
-        "word": "stuff",
-        "slot": 462916566,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "place",
-        "slot": 462916566,
-        "source": "transaction"
-      },
-      {
-        "word": "keen",
-        "slot": 462898566,
-        "source": "blockhash"
-      },
-      {
-        "word": "old",
-        "slot": 462898566,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "already",
-        "slot": 462898566,
-        "source": "transaction"
-      },
-      {
-        "word": "canyon",
-        "slot": 462880566,
-        "source": "blockhash"
-      },
-      {
-        "word": "dumb",
-        "slot": 462880566,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "fiscal",
-        "slot": 462880566,
-        "source": "transaction"
-      },
-      {
-        "word": "day",
-        "slot": 462862566,
-        "source": "blockhash"
-      },
-      {
-        "word": "seed",
-        "slot": 462862566,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "diesel",
-        "slot": 462862566,
-        "source": "transaction"
-      },
-      {
-        "word": "refuse",
-        "slot": 462844566,
-        "source": "blockhash"
-      }
-    ],
-    "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3myzlzgdpcs2p",
     "poemReady": true,
     "keywordsCollected": 16,
     "keywordsNeeded": 8
