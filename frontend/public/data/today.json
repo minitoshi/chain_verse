@@ -1,92 +1,92 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "poem": {
-    "content": "In the land of absurd dreams, where moonlight pours,\nA rabbit danced, almost unseen, on winds that roared.\nShe stumbled upon a nest, a secret hideaway,\nConcealed within a hollowed tree, where shadows play.\n\nA sock lay tangled, left behind, a forgotten clue,\nLeading her deeper, into the mysteries anew.\nThe air was thick with smoke, a volcano brewing near,\nAs she followed the scent of brass, a pathway to hold dear.\n\nWith each step forward, the sail of her spirit soared,\nThrough forests dark, and fields of gold, where issues were explored.\nShe select ed the path less taken, the road of the brave,\nWhere the brave and the foolish, their titles, did engrave.\n\nAt sunset's edge, the world was bathed in golden light,\nAs she stood tall, a vision, amidst the endless night.\nHer voice was smooth as silk, a gentle breeze that soothes the soul,\nAs she spoke truths, a prophet's words, that left the heart whole.\n\nA pig emerged from the shadows, eyes aglow with ancient knowledge,\nAs if to say, \"Child, you have come far, but the journey's just the token.\"\nFor in this land of absurd dreams, the truth is hidden deep,\nA secret known to few, the mysteries, they do keep.",
-    "generatedAt": "2026-11-28T17:13:37.679Z"
+    "content": "In the garden of Solana, where the sun always shines,\nI dress in the morning dew, and dance among the vines.\nToday, I sow the seeds of reason, to grow and flourish free,\nA fragile balance, like a essay on the wind, for all to see.\n\nThe minimum of effort, yields the maximum of delight,\nAs I tend the auto-pilot garden, where dreams take flight.\nThe burden of doubt, fades like a curtain in the night,\nReplaced by strong and sturdy growth, like the ginger's fiery light.\n\nLike a steak, sizzling on the grill, my passions burn so bright,\nBut the problem of impermanence, leaves me grasping for the light.\nIn the marketplace of ideas, I search for what's true,\nA gadget of the mind, to guide me through.\n\nAmong the rows of produce, where love and joy are grown,\nI find the sweetness of maple syrup, to nourish my soul back home.\nThe world may be a fragile thing, but in this Solana land,\nI find the strength to carry on, to reach for the promised hand.\n\nAnd when the darkness falls, and the moon rises high,\nI dress in its silvery light, and touch the stars in the sky.\nFor in the mystery of life, lies a reason so divine,\nA dress of stars and moonbeams, that I am grateful to entwine.",
+    "generatedAt": "2026-11-29T17:13:09.029Z"
   },
   "keywords": [
     {
-      "word": "absurd",
-      "slot": 475033248,
+      "word": "always",
+      "slot": 475437988,
       "source": "blockhash"
     },
     {
-      "word": "almost",
-      "slot": 475033248,
+      "word": "dress",
+      "slot": 475437988,
       "source": "previousBlockhash"
     },
     {
-      "word": "nest",
-      "slot": 475033248,
+      "word": "today",
+      "slot": 475437988,
       "source": "transaction"
     },
     {
-      "word": "rabbit",
-      "slot": 475015248,
+      "word": "reason",
+      "slot": 475419988,
       "source": "blockhash"
     },
     {
-      "word": "left",
-      "slot": 475015248,
+      "word": "essay",
+      "slot": 475419988,
       "source": "previousBlockhash"
     },
     {
-      "word": "sock",
-      "slot": 475015248,
+      "word": "minimum",
+      "slot": 475419988,
       "source": "transaction"
     },
     {
-      "word": "volcano",
-      "slot": 474997248,
+      "word": "auto",
+      "slot": 475401988,
       "source": "blockhash"
     },
     {
-      "word": "brass",
-      "slot": 474997248,
+      "word": "burden",
+      "slot": 475401988,
       "source": "previousBlockhash"
     },
     {
-      "word": "sail",
-      "slot": 474997248,
+      "word": "strong",
+      "slot": 475401988,
       "source": "transaction"
     },
     {
-      "word": "issue",
-      "slot": 474979248,
+      "word": "ginger",
+      "slot": 475383988,
       "source": "blockhash"
     },
     {
-      "word": "select",
-      "slot": 474979248,
+      "word": "problem",
+      "slot": 475383988,
       "source": "previousBlockhash"
     },
     {
-      "word": "sunset",
-      "slot": 474979248,
+      "word": "steak",
+      "slot": 475383988,
       "source": "transaction"
     },
     {
-      "word": "say",
-      "slot": 474961248,
+      "word": "gadget",
+      "slot": 475365988,
       "source": "blockhash"
     },
     {
-      "word": "smooth",
-      "slot": 474961248,
+      "word": "curtain",
+      "slot": 475365988,
       "source": "previousBlockhash"
     },
     {
-      "word": "title",
-      "slot": 474961248,
+      "word": "produce",
+      "slot": 475365988,
       "source": "transaction"
     },
     {
-      "word": "pig",
-      "slot": 474943248,
+      "word": "maple",
+      "slot": 475347988,
       "source": "blockhash"
     }
   ],
-  "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n3f77zykuh2q",
+  "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n3hpo4ccqu2w",
   "poemReady": true,
   "keywordsCollected": 16,
   "keywordsNeeded": 8

@@ -1,5 +1,98 @@
 [
   {
+    "date": "2026-11-29",
+    "poem": {
+      "content": "In the garden of Solana, where the sun always shines,\nI dress in the morning dew, and dance among the vines.\nToday, I sow the seeds of reason, to grow and flourish free,\nA fragile balance, like a essay on the wind, for all to see.\n\nThe minimum of effort, yields the maximum of delight,\nAs I tend the auto-pilot garden, where dreams take flight.\nThe burden of doubt, fades like a curtain in the night,\nReplaced by strong and sturdy growth, like the ginger's fiery light.\n\nLike a steak, sizzling on the grill, my passions burn so bright,\nBut the problem of impermanence, leaves me grasping for the light.\nIn the marketplace of ideas, I search for what's true,\nA gadget of the mind, to guide me through.\n\nAmong the rows of produce, where love and joy are grown,\nI find the sweetness of maple syrup, to nourish my soul back home.\nThe world may be a fragile thing, but in this Solana land,\nI find the strength to carry on, to reach for the promised hand.\n\nAnd when the darkness falls, and the moon rises high,\nI dress in its silvery light, and touch the stars in the sky.\nFor in the mystery of life, lies a reason so divine,\nA dress of stars and moonbeams, that I am grateful to entwine.",
+      "generatedAt": "2026-11-29T17:13:09.029Z"
+    },
+    "keywords": [
+      {
+        "word": "always",
+        "slot": 475437988,
+        "source": "blockhash"
+      },
+      {
+        "word": "dress",
+        "slot": 475437988,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "today",
+        "slot": 475437988,
+        "source": "transaction"
+      },
+      {
+        "word": "reason",
+        "slot": 475419988,
+        "source": "blockhash"
+      },
+      {
+        "word": "essay",
+        "slot": 475419988,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "minimum",
+        "slot": 475419988,
+        "source": "transaction"
+      },
+      {
+        "word": "auto",
+        "slot": 475401988,
+        "source": "blockhash"
+      },
+      {
+        "word": "burden",
+        "slot": 475401988,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "strong",
+        "slot": 475401988,
+        "source": "transaction"
+      },
+      {
+        "word": "ginger",
+        "slot": 475383988,
+        "source": "blockhash"
+      },
+      {
+        "word": "problem",
+        "slot": 475383988,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "steak",
+        "slot": 475383988,
+        "source": "transaction"
+      },
+      {
+        "word": "gadget",
+        "slot": 475365988,
+        "source": "blockhash"
+      },
+      {
+        "word": "curtain",
+        "slot": 475365988,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "produce",
+        "slot": 475365988,
+        "source": "transaction"
+      },
+      {
+        "word": "maple",
+        "slot": 475347988,
+        "source": "blockhash"
+      }
+    ],
+    "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n3hpo4ccqu2w",
+    "poemReady": true,
+    "keywordsCollected": 16,
+    "keywordsNeeded": 8
+  },
+  {
     "date": "2026-11-28",
     "poem": {
       "content": "In the land of absurd dreams, where moonlight pours,\nA rabbit danced, almost unseen, on winds that roared.\nShe stumbled upon a nest, a secret hideaway,\nConcealed within a hollowed tree, where shadows play.\n\nA sock lay tangled, left behind, a forgotten clue,\nLeading her deeper, into the mysteries anew.\nThe air was thick with smoke, a volcano brewing near,\nAs she followed the scent of brass, a pathway to hold dear.\n\nWith each step forward, the sail of her spirit soared,\nThrough forests dark, and fields of gold, where issues were explored.\nShe select ed the path less taken, the road of the brave,\nWhere the brave and the foolish, their titles, did engrave.\n\nAt sunset's edge, the world was bathed in golden light,\nAs she stood tall, a vision, amidst the endless night.\nHer voice was smooth as silk, a gentle breeze that soothes the soul,\nAs she spoke truths, a prophet's words, that left the heart whole.\n\nA pig emerged from the shadows, eyes aglow with ancient knowledge,\nAs if to say, \"Child, you have come far, but the journey's just the token.\"\nFor in this land of absurd dreams, the truth is hidden deep,\nA secret known to few, the mysteries, they do keep.",
@@ -2692,99 +2785,6 @@
       }
     ],
     "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3mz6ka66nal2a",
-    "poemReady": true,
-    "keywordsCollected": 16,
-    "keywordsNeeded": 8
-  },
-  {
-    "date": "2026-10-30",
-    "poem": {
-      "content": "In the ocean's vast, dark sieve,\nA leaf falls slow, a gentle slide,\nA whisper of the season's sigh,\nAs paper-thin, the moments glide.\n\nLike a box that holds the heart's deep sea,\nA fluid emotion, wild and free,\nAn example of the tides' wild sway,\nThat beckons us to come what may.\n\nIn this dry land, where love does wither,\nA siege of sorrow, cold and bitter,\nThe ring of emptiness, a hollow sound,\nEchoes through the empty, narrow ground.\n\nYet still, a voice, a whisper, speaks,\nA spell that breaks the darkness' shrieks,\nA view of hope, a glimmering light,\nThat shines like a beacon in the dark of night.\n\nIn the stillness, I find my voice,\nA language that the heart can rejoice,\nA call to rise, to let the soul expand,\nTo find the narrow path, to take a stand.\n\nAnd when the stormy seas do rage,\nAnd the dry earth cracks with a deafening stage,\nI'll hold the paper of my heart,\nAnd let the fluid emotions start.",
-      "generatedAt": "2026-10-30T15:22:52.159Z"
-    },
-    "keywords": [
-      {
-        "word": "paper",
-        "slot": 463334045,
-        "source": "blockhash"
-      },
-      {
-        "word": "box",
-        "slot": 463334045,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "fluid",
-        "slot": 463334045,
-        "source": "transaction"
-      },
-      {
-        "word": "example",
-        "slot": 463316045,
-        "source": "blockhash"
-      },
-      {
-        "word": "season",
-        "slot": 463316045,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "leaf",
-        "slot": 463316045,
-        "source": "transaction"
-      },
-      {
-        "word": "slide",
-        "slot": 463298045,
-        "source": "blockhash"
-      },
-      {
-        "word": "ocean",
-        "slot": 463298045,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "siege",
-        "slot": 463298045,
-        "source": "transaction"
-      },
-      {
-        "word": "speak",
-        "slot": 463280045,
-        "source": "blockhash"
-      },
-      {
-        "word": "ring",
-        "slot": 463280045,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "spell",
-        "slot": 463280045,
-        "source": "transaction"
-      },
-      {
-        "word": "dry",
-        "slot": 463262045,
-        "source": "blockhash"
-      },
-      {
-        "word": "narrow",
-        "slot": 463262045,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "view",
-        "slot": 463262045,
-        "source": "transaction"
-      },
-      {
-        "word": "empty",
-        "slot": 463244045,
-        "source": "blockhash"
-      }
-    ],
-    "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3mz43jcq7ti2r",
     "poemReady": true,
     "keywordsCollected": 16,
     "keywordsNeeded": 8
