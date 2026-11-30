@@ -1,92 +1,92 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "poem": {
-    "content": "In the garden of Solana, where the sun always shines,\nI dress in the morning dew, and dance among the vines.\nToday, I sow the seeds of reason, to grow and flourish free,\nA fragile balance, like a essay on the wind, for all to see.\n\nThe minimum of effort, yields the maximum of delight,\nAs I tend the auto-pilot garden, where dreams take flight.\nThe burden of doubt, fades like a curtain in the night,\nReplaced by strong and sturdy growth, like the ginger's fiery light.\n\nLike a steak, sizzling on the grill, my passions burn so bright,\nBut the problem of impermanence, leaves me grasping for the light.\nIn the marketplace of ideas, I search for what's true,\nA gadget of the mind, to guide me through.\n\nAmong the rows of produce, where love and joy are grown,\nI find the sweetness of maple syrup, to nourish my soul back home.\nThe world may be a fragile thing, but in this Solana land,\nI find the strength to carry on, to reach for the promised hand.\n\nAnd when the darkness falls, and the moon rises high,\nI dress in its silvery light, and touch the stars in the sky.\nFor in the mystery of life, lies a reason so divine,\nA dress of stars and moonbeams, that I am grateful to entwine.",
-    "generatedAt": "2026-11-29T17:13:09.029Z"
+    "content": "In secret chambers of the ocean's night,\nA flash of fireflies, a fleeting light,\nOften hiding in the darkness we reside,\nRegret of the past, a ghost that won't subside.\n\nExile from the world, where love once was found,\nA cry echoes through the empty ground,\nInstall a new heart, one that beats not true,\nA slogan on the wall, a lie anew.\n\nIn this hotel of broken dreams, I reside,\nA glance from a stranger, and my heart won't hide,\nMy sister's voice, a whisper in my ear,\nA weasel's cunning, a lesson to fear.\n\nIn the stillness, I feel a grain of pain,\nA memory of love, a love in vain,\nInner demons whisper, a crushing refrain,\nA tenfold weight, upon my weary frame.\n\nI try to crush the darkness, to make it fade,\nBut like the ocean's waves, it ebbs and stays,\nYet still I hold on, to the love that's lost,\nAnd in the ocean's depths, my heart is the cost.",
+    "generatedAt": "2026-11-30T21:42:50.525Z"
   },
   "keywords": [
     {
-      "word": "always",
-      "slot": 475437988,
+      "word": "flash",
+      "slot": 475917062,
       "source": "blockhash"
     },
     {
-      "word": "dress",
-      "slot": 475437988,
+      "word": "often",
+      "slot": 475917062,
       "source": "previousBlockhash"
     },
     {
-      "word": "today",
-      "slot": 475437988,
+      "word": "regret",
+      "slot": 475917062,
       "source": "transaction"
     },
     {
-      "word": "reason",
-      "slot": 475419988,
+      "word": "exile",
+      "slot": 475899062,
       "source": "blockhash"
     },
     {
-      "word": "essay",
-      "slot": 475419988,
+      "word": "cry",
+      "slot": 475899062,
       "source": "previousBlockhash"
     },
     {
-      "word": "minimum",
-      "slot": 475419988,
+      "word": "install",
+      "slot": 475899062,
       "source": "transaction"
     },
     {
-      "word": "auto",
-      "slot": 475401988,
+      "word": "slogan",
+      "slot": 475881062,
       "source": "blockhash"
     },
     {
-      "word": "burden",
-      "slot": 475401988,
+      "word": "ocean",
+      "slot": 475881062,
       "source": "previousBlockhash"
     },
     {
-      "word": "strong",
-      "slot": 475401988,
+      "word": "glance",
+      "slot": 475881062,
       "source": "transaction"
     },
     {
-      "word": "ginger",
-      "slot": 475383988,
+      "word": "sister",
+      "slot": 475863062,
       "source": "blockhash"
     },
     {
-      "word": "problem",
-      "slot": 475383988,
+      "word": "weasel",
+      "slot": 475863062,
       "source": "previousBlockhash"
     },
     {
-      "word": "steak",
-      "slot": 475383988,
+      "word": "hotel",
+      "slot": 475863062,
       "source": "transaction"
     },
     {
-      "word": "gadget",
-      "slot": 475365988,
+      "word": "crush",
+      "slot": 475845062,
       "source": "blockhash"
     },
     {
-      "word": "curtain",
-      "slot": 475365988,
+      "word": "grain",
+      "slot": 475845062,
       "source": "previousBlockhash"
     },
     {
-      "word": "produce",
-      "slot": 475365988,
+      "word": "inner",
+      "slot": 475845062,
       "source": "transaction"
     },
     {
-      "word": "maple",
-      "slot": 475347988,
+      "word": "ten",
+      "slot": 475827062,
       "source": "blockhash"
     }
   ],
-  "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n3hpo4ccqu2w",
+  "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n3kp7c2gjv2p",
   "poemReady": true,
   "keywordsCollected": 16,
   "keywordsNeeded": 8
