@@ -1,5 +1,98 @@
 [
   {
+    "date": "2026-12-03",
+    "poem": {
+      "content": "In the congress of thoughts, a slender voice \nwhispers of dreams yet to be chosen, \nthe weight of decisions, an unbearable toll, \nmaking it hard to enjoy the beauty outside, \nbarely visible through the veil of doubt.\n\nIn this divorce from reality, I float \nabove the world, a ghost in search of truth, \nunable to grasp the strings of fate, \ntied as I am to this fragile state.\n\nBut then I hear the stereo of my heartbeat, \na sound that resonates deep within, \nreminding me of life's simple, unassuming beat, \na rhythm that guides me through the darkest night, \nfuelling my soul with an inner light.\n\nLike a fantasy, my imagination takes flight, \nelevating me to a place where love and joy reside, \nwhere every sound, a symphony of pure delight, \nawakens hope, a sense of renewal inside.\n\nAs I sit at my desk, surrounded by the trappings of my day, \nthe clutter of papers, empty coffee cups, and dreams gone astray, \nI find a moment to clap my hands, \nto release the tension, to feel the spark within.\n\nAnd in that instant, a sense of peace descends, \na gentle rain of understanding, a calm, serene intent, \ngrace, a whispered promise: all will be well, \nif I simply allow myself to enjoy the journey's twist and turn, \nmore love, more light, more life – each step the key, \nunravelling the thread of my impossible, slender fate.",
+      "generatedAt": "2026-12-03T10:44:03.096Z"
+    },
+    "keywords": [
+      {
+        "word": "unable",
+        "slot": 476941731,
+        "source": "blockhash"
+      },
+      {
+        "word": "slender",
+        "slot": 476941731,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "congress",
+        "slot": 476941731,
+        "source": "transaction"
+      },
+      {
+        "word": "divorce",
+        "slot": 476923731,
+        "source": "blockhash"
+      },
+      {
+        "word": "enjoy",
+        "slot": 476923731,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "fuel",
+        "slot": 476923731,
+        "source": "transaction"
+      },
+      {
+        "word": "fantasy",
+        "slot": 476905731,
+        "source": "blockhash"
+      },
+      {
+        "word": "barely",
+        "slot": 476905731,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "float",
+        "slot": 476905731,
+        "source": "transaction"
+      },
+      {
+        "word": "stereo",
+        "slot": 476887731,
+        "source": "blockhash"
+      },
+      {
+        "word": "sound",
+        "slot": 476887731,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "simple",
+        "slot": 476887731,
+        "source": "transaction"
+      },
+      {
+        "word": "more",
+        "slot": 476869731,
+        "source": "blockhash"
+      },
+      {
+        "word": "desk",
+        "slot": 476869731,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "clap",
+        "slot": 476869731,
+        "source": "transaction"
+      },
+      {
+        "word": "grace",
+        "slot": 476851731,
+        "source": "blockhash"
+      }
+    ],
+    "blueskyUri": null,
+    "poemReady": true,
+    "keywordsCollected": 16,
+    "keywordsNeeded": 8
+  },
+  {
     "date": "2026-12-02",
     "poem": {
       "content": "In a digital world, where brands are born\nA picture perfect identity is sworn\nBut deep within, a restless monkey roams\nRefusing to behave, it destroys the known\n\nA cotton soft blanket of deception wraps the ground\nAs the siren's call of progress echoes all around\nA catalog of promises, a treasure to behold\nBut in the shallow waters of a virtual hold\n\nAn arrow of innovation pierces the sky\nA truck of change barrels down, leaving none to cry\nBut as the dust settles, a new era unfolds\nThe digital realm awaits, with secrets to be told\n\nReopen the doors to a world of endless possibility\nWhere the transfer of thought and idea flows with liberty\nBut in this vast expanse, a lone cyclist rides by\nA bicycle of freedom, with the wind as its guide\n\nIt patrols the roads of cyberspace with gentle care\nA guardian of the digital, with eyes that scan and share\nThe truck of progress rumbles on, a force so bold\nAs the monkey's cry of chaos grows faint, a new tale is told\n\nIn this realm of ones and zeros, a brand takes its stand\nA picture of perfection, in a world so carefully planned\nBut like the bicycle rider, we must learn to behave\nAnd navigate the digital seas, with hearts that love to explore and crave\n\nIn the digital night, a siren sounds its call\nAs the world awakens, to the promise of it all.",
@@ -2692,99 +2785,6 @@
       }
     ],
     "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3mzgbnhyn2q2a",
-    "poemReady": true,
-    "keywordsCollected": 16,
-    "keywordsNeeded": 8
-  },
-  {
-    "date": "2026-11-02",
-    "poem": {
-      "content": "In the canyon of the digital sea,\nA whale of a transaction, wild and free,\nTumbles forth, a mix of wealth and might,\nA pepper of promise, sizzling with delight.\n\nA stem of innovation, strong and true,\nGrows from the roots of code, anew,\nA fantasy of possibilities, unfurls,\nA hockey stick of progress, swift and whirls.\n\nIn this vacuum of uncertainty, we face,\nThe penalty of doubt, the weight of time and space,\nYet still we hold on to faith, a beacon bright,\nA safe haven from the darkness of endless night.\n\nThe sweet scent of success, a fragrance rare,\nWafts through the air, a treasure to share,\nBut as we tumble, reckless and insane,\nWe risk the penalty of our own mistakes' stain.\n\nIn this wild dance of finance, we take a chance,\nA leap of faith, a gamble with life's fragile chance,\nThe canyon's depths, a mystery we must explore,\nAnd in the vacuum of the unknown, we seek more.\n\nBut when the dust settles, and the fantasy fades,\nWe're left with the stem of reality, the harsher shades,\nOf a world that's not so sweet, not so divine,\nA world where faith is tested, and the safe haven's decline.\n\nYet still we dream, we hope, we strive to be,\nA mix of the old and new, a blend of fantasy and reality.",
-      "generatedAt": "2026-11-02T18:53:16.401Z"
-    },
-    "keywords": [
-      {
-        "word": "mix",
-        "slot": 464602764,
-        "source": "blockhash"
-      },
-      {
-        "word": "pepper",
-        "slot": 464602764,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "stem",
-        "slot": 464602764,
-        "source": "transaction"
-      },
-      {
-        "word": "whale",
-        "slot": 464584764,
-        "source": "blockhash"
-      },
-      {
-        "word": "insane",
-        "slot": 464584764,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "canyon",
-        "slot": 464584764,
-        "source": "transaction"
-      },
-      {
-        "word": "face",
-        "slot": 464566764,
-        "source": "blockhash"
-      },
-      {
-        "word": "sweet",
-        "slot": 464566764,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "tumble",
-        "slot": 464566764,
-        "source": "transaction"
-      },
-      {
-        "word": "fade",
-        "slot": 464548764,
-        "source": "blockhash"
-      },
-      {
-        "word": "penalty",
-        "slot": 464548764,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "vacuum",
-        "slot": 464548764,
-        "source": "transaction"
-      },
-      {
-        "word": "hockey",
-        "slot": 464530764,
-        "source": "blockhash"
-      },
-      {
-        "word": "fantasy",
-        "slot": 464530764,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "faith",
-        "slot": 464530764,
-        "source": "transaction"
-      },
-      {
-        "word": "safe",
-        "slot": 464512764,
-        "source": "blockhash"
-      }
-    ],
-    "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3mzdyobxgyz2z",
     "poemReady": true,
     "keywordsCollected": 16,
     "keywordsNeeded": 8

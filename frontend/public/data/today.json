@@ -1,92 +1,92 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "poem": {
-    "content": "In a digital world, where brands are born\nA picture perfect identity is sworn\nBut deep within, a restless monkey roams\nRefusing to behave, it destroys the known\n\nA cotton soft blanket of deception wraps the ground\nAs the siren's call of progress echoes all around\nA catalog of promises, a treasure to behold\nBut in the shallow waters of a virtual hold\n\nAn arrow of innovation pierces the sky\nA truck of change barrels down, leaving none to cry\nBut as the dust settles, a new era unfolds\nThe digital realm awaits, with secrets to be told\n\nReopen the doors to a world of endless possibility\nWhere the transfer of thought and idea flows with liberty\nBut in this vast expanse, a lone cyclist rides by\nA bicycle of freedom, with the wind as its guide\n\nIt patrols the roads of cyberspace with gentle care\nA guardian of the digital, with eyes that scan and share\nThe truck of progress rumbles on, a force so bold\nAs the monkey's cry of chaos grows faint, a new tale is told\n\nIn this realm of ones and zeros, a brand takes its stand\nA picture of perfection, in a world so carefully planned\nBut like the bicycle rider, we must learn to behave\nAnd navigate the digital seas, with hearts that love to explore and crave\n\nIn the digital night, a siren sounds its call\nAs the world awakens, to the promise of it all.",
-    "generatedAt": "2026-12-02T06:12:14.692Z"
+    "content": "In the congress of thoughts, a slender voice \nwhispers of dreams yet to be chosen, \nthe weight of decisions, an unbearable toll, \nmaking it hard to enjoy the beauty outside, \nbarely visible through the veil of doubt.\n\nIn this divorce from reality, I float \nabove the world, a ghost in search of truth, \nunable to grasp the strings of fate, \ntied as I am to this fragile state.\n\nBut then I hear the stereo of my heartbeat, \na sound that resonates deep within, \nreminding me of life's simple, unassuming beat, \na rhythm that guides me through the darkest night, \nfuelling my soul with an inner light.\n\nLike a fantasy, my imagination takes flight, \nelevating me to a place where love and joy reside, \nwhere every sound, a symphony of pure delight, \nawakens hope, a sense of renewal inside.\n\nAs I sit at my desk, surrounded by the trappings of my day, \nthe clutter of papers, empty coffee cups, and dreams gone astray, \nI find a moment to clap my hands, \nto release the tension, to feel the spark within.\n\nAnd in that instant, a sense of peace descends, \na gentle rain of understanding, a calm, serene intent, \ngrace, a whispered promise: all will be well, \nif I simply allow myself to enjoy the journey's twist and turn, \nmore love, more light, more life – each step the key, \nunravelling the thread of my impossible, slender fate.",
+    "generatedAt": "2026-12-03T10:44:03.096Z"
   },
   "keywords": [
     {
-      "word": "brand",
-      "slot": 476463116,
+      "word": "unable",
+      "slot": 476941731,
       "source": "blockhash"
     },
     {
-      "word": "digital",
-      "slot": 476463116,
+      "word": "slender",
+      "slot": 476941731,
       "source": "previousBlockhash"
     },
     {
-      "word": "picture",
-      "slot": 476463116,
+      "word": "congress",
+      "slot": 476941731,
       "source": "transaction"
     },
     {
-      "word": "behave",
-      "slot": 476445116,
+      "word": "divorce",
+      "slot": 476923731,
       "source": "blockhash"
     },
     {
-      "word": "cotton",
-      "slot": 476445116,
+      "word": "enjoy",
+      "slot": 476923731,
       "source": "previousBlockhash"
     },
     {
-      "word": "reopen",
-      "slot": 476445116,
+      "word": "fuel",
+      "slot": 476923731,
       "source": "transaction"
     },
     {
-      "word": "monkey",
-      "slot": 476427116,
+      "word": "fantasy",
+      "slot": 476905731,
       "source": "blockhash"
     },
     {
-      "word": "arrow",
-      "slot": 476427116,
+      "word": "barely",
+      "slot": 476905731,
       "source": "previousBlockhash"
     },
     {
-      "word": "catalog",
-      "slot": 476427116,
+      "word": "float",
+      "slot": 476905731,
       "source": "transaction"
     },
     {
-      "word": "transfer",
-      "slot": 476409116,
+      "word": "stereo",
+      "slot": 476887731,
       "source": "blockhash"
     },
     {
-      "word": "patrol",
-      "slot": 476409116,
+      "word": "sound",
+      "slot": 476887731,
       "source": "previousBlockhash"
     },
     {
-      "word": "truck",
-      "slot": 476409116,
+      "word": "simple",
+      "slot": 476887731,
       "source": "transaction"
     },
     {
-      "word": "destroy",
-      "slot": 476391116,
+      "word": "more",
+      "slot": 476869731,
       "source": "blockhash"
     },
     {
-      "word": "siren",
-      "slot": 476391116,
+      "word": "desk",
+      "slot": 476869731,
       "source": "previousBlockhash"
     },
     {
-      "word": "bicycle",
-      "slot": 476391116,
+      "word": "clap",
+      "slot": 476869731,
       "source": "transaction"
     },
     {
-      "word": "shallow",
-      "slot": 476373116,
+      "word": "grace",
+      "slot": 476851731,
       "source": "blockhash"
     }
   ],
-  "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n3o453elhf2v",
+  "blueskyUri": null,
   "poemReady": true,
   "keywordsCollected": 16,
   "keywordsNeeded": 8
