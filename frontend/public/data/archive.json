@@ -1,5 +1,98 @@
 [
   {
+    "date": "2026-12-04",
+    "poem": {
+      "content": "In the vacant streets of a forgotten land,\nA lone figure wanders, hand in hand,\nWith salt-tainted memories of love and pain,\nEroding like the waves that crash upon the plain.\n\nA funny echo of a laugh, now but a sigh,\nA melancholy tune that whispers goodbye,\nA primary color, faded to a gray,\nAs the capital of dreams begins to stray.\n\nIn this desolate landscape, I select a path,\nA road less traveled, worn by human hearts,\nWhere the volume of tears has carved a deep ravine,\nA topography of sorrow, a landscape divine.\n\nBut then, a glint of hope, a slice of light,\nA promise of renewal, banishing the endless night,\nFor in this vacant space, a new beginning takes hold,\nA chance for another love to unfold.\n\nA husband, a companion, a guiding light,\nA boss of the heart, leading through the dark of night,\nA kit of tools, forged from love and strife,\nHelping to mend the cracks, to make the heart whole again in life.\n\nIn this journey, we mean to make amends,\nTo fill the vacant spaces with love that transcends,\nFor every human touch, every laugh, every sigh,\nLeaves an indelible mark, a mark that touches the sky.\n\nAnd as the salt of tears is washed away,\nThe primary colors of hope begin to sway,\nA capital of dreams, a city of the heart,\nWhere love is the currency, that sets us apart.",
+      "generatedAt": "2026-12-04T17:28:55.027Z"
+    },
+    "keywords": [
+      {
+        "word": "select",
+        "slot": 477457808,
+        "source": "blockhash"
+      },
+      {
+        "word": "top",
+        "slot": 477457808,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "vacant",
+        "slot": 477457808,
+        "source": "transaction"
+      },
+      {
+        "word": "salt",
+        "slot": 477439808,
+        "source": "blockhash"
+      },
+      {
+        "word": "human",
+        "slot": 477439808,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "funny",
+        "slot": 477439808,
+        "source": "transaction"
+      },
+      {
+        "word": "primary",
+        "slot": 477421808,
+        "source": "blockhash"
+      },
+      {
+        "word": "capital",
+        "slot": 477421808,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "volume",
+        "slot": 477421808,
+        "source": "transaction"
+      },
+      {
+        "word": "allow",
+        "slot": 477403808,
+        "source": "blockhash"
+      },
+      {
+        "word": "mean",
+        "slot": 477403808,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "kit",
+        "slot": 477403808,
+        "source": "transaction"
+      },
+      {
+        "word": "another",
+        "slot": 477385808,
+        "source": "blockhash"
+      },
+      {
+        "word": "slice",
+        "slot": 477385808,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "husband",
+        "slot": 477385808,
+        "source": "transaction"
+      },
+      {
+        "word": "boss",
+        "slot": 477367808,
+        "source": "blockhash"
+      }
+    ],
+    "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n3ucuvnavb2w",
+    "poemReady": true,
+    "keywordsCollected": 16,
+    "keywordsNeeded": 8
+  },
+  {
     "date": "2026-12-03",
     "poem": {
       "content": "In the congress of thoughts, a slender voice \nwhispers of dreams yet to be chosen, \nthe weight of decisions, an unbearable toll, \nmaking it hard to enjoy the beauty outside, \nbarely visible through the veil of doubt.\n\nIn this divorce from reality, I float \nabove the world, a ghost in search of truth, \nunable to grasp the strings of fate, \ntied as I am to this fragile state.\n\nBut then I hear the stereo of my heartbeat, \na sound that resonates deep within, \nreminding me of life's simple, unassuming beat, \na rhythm that guides me through the darkest night, \nfuelling my soul with an inner light.\n\nLike a fantasy, my imagination takes flight, \nelevating me to a place where love and joy reside, \nwhere every sound, a symphony of pure delight, \nawakens hope, a sense of renewal inside.\n\nAs I sit at my desk, surrounded by the trappings of my day, \nthe clutter of papers, empty coffee cups, and dreams gone astray, \nI find a moment to clap my hands, \nto release the tension, to feel the spark within.\n\nAnd in that instant, a sense of peace descends, \na gentle rain of understanding, a calm, serene intent, \ngrace, a whispered promise: all will be well, \nif I simply allow myself to enjoy the journey's twist and turn, \nmore love, more light, more life – each step the key, \nunravelling the thread of my impossible, slender fate.",
@@ -2692,99 +2785,6 @@
       }
     ],
     "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3mzis25hpye2p",
-    "poemReady": true,
-    "keywordsCollected": 16,
-    "keywordsNeeded": 8
-  },
-  {
-    "date": "2026-11-03",
-    "poem": {
-      "content": "In the hour of dawn's golden glow,\nAmong the shadows, a spider's web does grow,\nA delicate dance, a wondrous sight,\nA testament to the intricate and the bright.\n\nBut as we wander, lost in the morning dew,\nWe stumble upon a baby, fragile and new,\nA tiny soul, barely taking its first breath,\nA miracle of life, a precious, fleeting death.\n\nThe world outside is vast and wide and fair,\nA place where disease and darkness lurk and stare,\nYet still we strive, young and strong and free,\nTo put the world right, to make it what it should be.\n\nWe praise the tortoise, slow and steady as it goes,\nA symbol of endurance, of the will to know,\nWe marvel at the giraffe, with its long, gentle face,\nA creature of wonder, a reminder of our own place.\n\nBut what of the hour, when the sun sets low and red?\nWhen the spider's web is broken, and its threads are dead?\nWhen the young and the old must face the dark and the cold?\nAnd the only light is the praise of the brave and the bold?\n\nThen we must feed our hearts with courage and with might,\nAnd invest our souls in the fight for what is right,\nFor in the large and the small, we find the strength to persevere,\nTo rise above the disease, to live and to survive.",
-      "generatedAt": "2026-11-03T16:39:12.401Z"
-    },
-    "keywords": [
-      {
-        "word": "hour",
-        "slot": 464968828,
-        "source": "blockhash"
-      },
-      {
-        "word": "among",
-        "slot": 464968828,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "disease",
-        "slot": 464968828,
-        "source": "transaction"
-      },
-      {
-        "word": "young",
-        "slot": 464950828,
-        "source": "blockhash"
-      },
-      {
-        "word": "put",
-        "slot": 464950828,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "attitude",
-        "slot": 464950828,
-        "source": "transaction"
-      },
-      {
-        "word": "baby",
-        "slot": 464932828,
-        "source": "blockhash"
-      },
-      {
-        "word": "barely",
-        "slot": 464932828,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "feed",
-        "slot": 464932828,
-        "source": "transaction"
-      },
-      {
-        "word": "right",
-        "slot": 464914828,
-        "source": "blockhash"
-      },
-      {
-        "word": "invest",
-        "slot": 464914828,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "large",
-        "slot": 464914828,
-        "source": "transaction"
-      },
-      {
-        "word": "spider",
-        "slot": 464896828,
-        "source": "blockhash"
-      },
-      {
-        "word": "praise",
-        "slot": 464896828,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "giraffe",
-        "slot": 464896828,
-        "source": "transaction"
-      },
-      {
-        "word": "tortoise",
-        "slot": 464878828,
-        "source": "blockhash"
-      }
-    ],
-    "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3mzgbnhyn2q2a",
     "poemReady": true,
     "keywordsCollected": 16,
     "keywordsNeeded": 8

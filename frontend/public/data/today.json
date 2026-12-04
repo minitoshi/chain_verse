@@ -1,92 +1,92 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "poem": {
-    "content": "In the congress of thoughts, a slender voice \nwhispers of dreams yet to be chosen, \nthe weight of decisions, an unbearable toll, \nmaking it hard to enjoy the beauty outside, \nbarely visible through the veil of doubt.\n\nIn this divorce from reality, I float \nabove the world, a ghost in search of truth, \nunable to grasp the strings of fate, \ntied as I am to this fragile state.\n\nBut then I hear the stereo of my heartbeat, \na sound that resonates deep within, \nreminding me of life's simple, unassuming beat, \na rhythm that guides me through the darkest night, \nfuelling my soul with an inner light.\n\nLike a fantasy, my imagination takes flight, \nelevating me to a place where love and joy reside, \nwhere every sound, a symphony of pure delight, \nawakens hope, a sense of renewal inside.\n\nAs I sit at my desk, surrounded by the trappings of my day, \nthe clutter of papers, empty coffee cups, and dreams gone astray, \nI find a moment to clap my hands, \nto release the tension, to feel the spark within.\n\nAnd in that instant, a sense of peace descends, \na gentle rain of understanding, a calm, serene intent, \ngrace, a whispered promise: all will be well, \nif I simply allow myself to enjoy the journey's twist and turn, \nmore love, more light, more life – each step the key, \nunravelling the thread of my impossible, slender fate.",
-    "generatedAt": "2026-12-03T10:44:03.096Z"
+    "content": "In the vacant streets of a forgotten land,\nA lone figure wanders, hand in hand,\nWith salt-tainted memories of love and pain,\nEroding like the waves that crash upon the plain.\n\nA funny echo of a laugh, now but a sigh,\nA melancholy tune that whispers goodbye,\nA primary color, faded to a gray,\nAs the capital of dreams begins to stray.\n\nIn this desolate landscape, I select a path,\nA road less traveled, worn by human hearts,\nWhere the volume of tears has carved a deep ravine,\nA topography of sorrow, a landscape divine.\n\nBut then, a glint of hope, a slice of light,\nA promise of renewal, banishing the endless night,\nFor in this vacant space, a new beginning takes hold,\nA chance for another love to unfold.\n\nA husband, a companion, a guiding light,\nA boss of the heart, leading through the dark of night,\nA kit of tools, forged from love and strife,\nHelping to mend the cracks, to make the heart whole again in life.\n\nIn this journey, we mean to make amends,\nTo fill the vacant spaces with love that transcends,\nFor every human touch, every laugh, every sigh,\nLeaves an indelible mark, a mark that touches the sky.\n\nAnd as the salt of tears is washed away,\nThe primary colors of hope begin to sway,\nA capital of dreams, a city of the heart,\nWhere love is the currency, that sets us apart.",
+    "generatedAt": "2026-12-04T17:28:55.027Z"
   },
   "keywords": [
     {
-      "word": "unable",
-      "slot": 476941731,
+      "word": "select",
+      "slot": 477457808,
       "source": "blockhash"
     },
     {
-      "word": "slender",
-      "slot": 476941731,
+      "word": "top",
+      "slot": 477457808,
       "source": "previousBlockhash"
     },
     {
-      "word": "congress",
-      "slot": 476941731,
+      "word": "vacant",
+      "slot": 477457808,
       "source": "transaction"
     },
     {
-      "word": "divorce",
-      "slot": 476923731,
+      "word": "salt",
+      "slot": 477439808,
       "source": "blockhash"
     },
     {
-      "word": "enjoy",
-      "slot": 476923731,
+      "word": "human",
+      "slot": 477439808,
       "source": "previousBlockhash"
     },
     {
-      "word": "fuel",
-      "slot": 476923731,
+      "word": "funny",
+      "slot": 477439808,
       "source": "transaction"
     },
     {
-      "word": "fantasy",
-      "slot": 476905731,
+      "word": "primary",
+      "slot": 477421808,
       "source": "blockhash"
     },
     {
-      "word": "barely",
-      "slot": 476905731,
+      "word": "capital",
+      "slot": 477421808,
       "source": "previousBlockhash"
     },
     {
-      "word": "float",
-      "slot": 476905731,
+      "word": "volume",
+      "slot": 477421808,
       "source": "transaction"
     },
     {
-      "word": "stereo",
-      "slot": 476887731,
+      "word": "allow",
+      "slot": 477403808,
       "source": "blockhash"
     },
     {
-      "word": "sound",
-      "slot": 476887731,
+      "word": "mean",
+      "slot": 477403808,
       "source": "previousBlockhash"
     },
     {
-      "word": "simple",
-      "slot": 476887731,
+      "word": "kit",
+      "slot": 477403808,
       "source": "transaction"
     },
     {
-      "word": "more",
-      "slot": 476869731,
+      "word": "another",
+      "slot": 477385808,
       "source": "blockhash"
     },
     {
-      "word": "desk",
-      "slot": 476869731,
+      "word": "slice",
+      "slot": 477385808,
       "source": "previousBlockhash"
     },
     {
-      "word": "clap",
-      "slot": 476869731,
+      "word": "husband",
+      "slot": 477385808,
       "source": "transaction"
     },
     {
-      "word": "grace",
-      "slot": 476851731,
+      "word": "boss",
+      "slot": 477367808,
       "source": "blockhash"
     }
   ],
-  "blueskyUri": null,
+  "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n3ucuvnavb2w",
   "poemReady": true,
   "keywordsCollected": 16,
   "keywordsNeeded": 8
