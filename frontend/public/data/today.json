@@ -1,92 +1,92 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "poem": {
-    "content": "In the vacant streets of a forgotten land,\nA lone figure wanders, hand in hand,\nWith salt-tainted memories of love and pain,\nEroding like the waves that crash upon the plain.\n\nA funny echo of a laugh, now but a sigh,\nA melancholy tune that whispers goodbye,\nA primary color, faded to a gray,\nAs the capital of dreams begins to stray.\n\nIn this desolate landscape, I select a path,\nA road less traveled, worn by human hearts,\nWhere the volume of tears has carved a deep ravine,\nA topography of sorrow, a landscape divine.\n\nBut then, a glint of hope, a slice of light,\nA promise of renewal, banishing the endless night,\nFor in this vacant space, a new beginning takes hold,\nA chance for another love to unfold.\n\nA husband, a companion, a guiding light,\nA boss of the heart, leading through the dark of night,\nA kit of tools, forged from love and strife,\nHelping to mend the cracks, to make the heart whole again in life.\n\nIn this journey, we mean to make amends,\nTo fill the vacant spaces with love that transcends,\nFor every human touch, every laugh, every sigh,\nLeaves an indelible mark, a mark that touches the sky.\n\nAnd as the salt of tears is washed away,\nThe primary colors of hope begin to sway,\nA capital of dreams, a city of the heart,\nWhere love is the currency, that sets us apart.",
-    "generatedAt": "2026-12-04T17:28:55.027Z"
+    "content": "In the land of Solana's golden light,\nWhere coffee flows like rivers bright,\nA crew of innovators set their aim,\nTo fortify the blockchain's sturdy frame.\n\nTheir legs, a testament to endless strife,\nBear witness to the long, arduous life,\nYet, faith in their mission still they hold,\nGuided by the gospel of a brighter fold.\n\nWith every node, a stick of strength is laid,\nA network of resilience, unafraid,\nTheir defense, a shield of intricate design,\nProtecting the wealth, like precious Dutch gold's shine.\n\nIn the vast expanse, a survey is made,\nTo gauge the depth of Solana's unyielding trade,\nBut carbon's footprint casts a somber hue,\nA reminder of the world's precarious view.\n\nFor in this dance of technology and might,\nMercy is needed, to guide the night,\nA balance of power, where all may stand,\nAnd Solana's volume, a beacon in this land.\n\nA gentle offer, of a safer space,\nIs extended to the users of this digital place,\nWhere trust is forged, like coffee's rich aroma,\nAnd faith in the crew, is the foundation's anchor.\n\nBecause in this world, of 1s and 0s we play,\nA game of give and take, each new day,\nThe aim is clear, to build a brighter shore,\nWhere mercy, wealth, and volume forever roar.",
+    "generatedAt": "2026-12-05T17:32:37.044Z"
   },
   "keywords": [
     {
-      "word": "select",
-      "slot": 477457808,
+      "word": "coffee",
+      "slot": 477862384,
       "source": "blockhash"
     },
     {
-      "word": "top",
-      "slot": 477457808,
+      "word": "leg",
+      "slot": 477862384,
       "source": "previousBlockhash"
     },
     {
-      "word": "vacant",
-      "slot": 477457808,
+      "word": "carbon",
+      "slot": 477862384,
       "source": "transaction"
-    },
-    {
-      "word": "salt",
-      "slot": 477439808,
-      "source": "blockhash"
-    },
-    {
-      "word": "human",
-      "slot": 477439808,
-      "source": "previousBlockhash"
-    },
-    {
-      "word": "funny",
-      "slot": 477439808,
-      "source": "transaction"
-    },
-    {
-      "word": "primary",
-      "slot": 477421808,
-      "source": "blockhash"
-    },
-    {
-      "word": "capital",
-      "slot": 477421808,
-      "source": "previousBlockhash"
     },
     {
       "word": "volume",
-      "slot": 477421808,
-      "source": "transaction"
-    },
-    {
-      "word": "allow",
-      "slot": 477403808,
+      "slot": 477844384,
       "source": "blockhash"
     },
     {
-      "word": "mean",
-      "slot": 477403808,
+      "word": "offer",
+      "slot": 477844384,
       "source": "previousBlockhash"
     },
     {
-      "word": "kit",
-      "slot": 477403808,
+      "word": "wealth",
+      "slot": 477844384,
       "source": "transaction"
     },
     {
-      "word": "another",
-      "slot": 477385808,
+      "word": "stick",
+      "slot": 477826384,
       "source": "blockhash"
     },
     {
-      "word": "slice",
-      "slot": 477385808,
+      "word": "faith",
+      "slot": 477826384,
       "source": "previousBlockhash"
     },
     {
-      "word": "husband",
-      "slot": 477385808,
+      "word": "crew",
+      "slot": 477826384,
       "source": "transaction"
     },
     {
-      "word": "boss",
-      "slot": 477367808,
+      "word": "gospel",
+      "slot": 477808384,
+      "source": "blockhash"
+    },
+    {
+      "word": "because",
+      "slot": 477808384,
+      "source": "previousBlockhash"
+    },
+    {
+      "word": "defense",
+      "slot": 477808384,
+      "source": "transaction"
+    },
+    {
+      "word": "dutch",
+      "slot": 477790384,
+      "source": "blockhash"
+    },
+    {
+      "word": "survey",
+      "slot": 477790384,
+      "source": "previousBlockhash"
+    },
+    {
+      "word": "mercy",
+      "slot": 477790384,
+      "source": "transaction"
+    },
+    {
+      "word": "aim",
+      "slot": 477772384,
       "source": "blockhash"
     }
   ],
-  "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n3ucuvnavb2w",
+  "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n3wtkh25jn2w",
   "poemReady": true,
   "keywordsCollected": 16,
   "keywordsNeeded": 8
