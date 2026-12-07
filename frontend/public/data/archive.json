@@ -1,5 +1,98 @@
 [
   {
+    "date": "2026-12-07",
+    "poem": {
+      "content": "In the realm of Solana's endless night,\nA bachelor's journey unfolds, a winding flight,\nHe travels through the pages of his past,\nHaunted by the ghosts that forever last.\n\nLike a train that chugs along a curve so fine,\nHe steers clear of the erosion of time,\nHis heart, a coral reef, resilient and old,\nWithstands the tides of love that often grow cold.\n\nIn a dimly lit café, a pink glow emanates,\nAs he sips his coffee, a flavor of banana dates,\nThe syrup drips like tears, a melancholy stream,\nAs he contemplates the undo of his wildest dreams.\n\nA congress of shadows whispers secrets in his ear,\nOf what could have been, had he dared to persevere,\nBut still he holds on to the robust flame,\nThat flickers within, a beacon in the darkness of his name.\n\nLike a coach who guides his team through the fray,\nHe must find the strength to push through the odor of decay,\nAnd rise above the nothing that would claim him whole,\nTo reclaim his place in the world, where he was once a soul.\n\nIn this fragile dance, he finds his way,\nThrough the labyrinth of his heart, to a brighter day,\nWhere love and hope entwine, a bond so true and strong,\nGuiding him onward, where the darkness cannot belong.",
+      "generatedAt": "2026-12-07T22:10:39.900Z"
+    },
+    "keywords": [
+      {
+        "word": "banana",
+        "slot": 478750638,
+        "source": "blockhash"
+      },
+      {
+        "word": "pink",
+        "slot": 478750638,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "page",
+        "slot": 478750638,
+        "source": "transaction"
+      },
+      {
+        "word": "erosion",
+        "slot": 478732638,
+        "source": "blockhash"
+      },
+      {
+        "word": "syrup",
+        "slot": 478732638,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "curve",
+        "slot": 478732638,
+        "source": "transaction"
+      },
+      {
+        "word": "old",
+        "slot": 478714638,
+        "source": "blockhash"
+      },
+      {
+        "word": "undo",
+        "slot": 478714638,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "odor",
+        "slot": 478714638,
+        "source": "transaction"
+      },
+      {
+        "word": "coral",
+        "slot": 478696638,
+        "source": "blockhash"
+      },
+      {
+        "word": "congress",
+        "slot": 478696638,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "bachelor",
+        "slot": 478696638,
+        "source": "transaction"
+      },
+      {
+        "word": "coach",
+        "slot": 478678638,
+        "source": "blockhash"
+      },
+      {
+        "word": "train",
+        "slot": 478678638,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "nothing",
+        "slot": 478678638,
+        "source": "transaction"
+      },
+      {
+        "word": "robust",
+        "slot": 478660638,
+        "source": "blockhash"
+      }
+    ],
+    "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n44dzhsirc2i",
+    "poemReady": true,
+    "keywordsCollected": 16,
+    "keywordsNeeded": 8
+  },
+  {
     "date": "2026-12-06",
     "poem": {
       "content": "In the brief, rapid dance of moments past,\nA matrix of memories forever lasts,\nLike a green tapestry woven by the hand,\nOf time itself, that weaves and unravels stand.\n\nSince that antique clock first ticked its beat,\nMarking the passage of moments sweet,\nI've searched for something that would satisfy,\nA gem in the rough, like a precious diamond's high.\n\nIn the marketplace of life, I tried to find,\nA valuable asset that on my heart would shine,\nA bike that would take me on winding roads of old,\nOr a phone that linked me to loved ones, young and bold.\n\nBut still, I sought a table where our paths would meet,\nA place for connection, where love's threads would greet,\nAnd rise above the ridge of loneliness so high,\nTo find a truth that would not say goodbye.\n\nLike a threadbare cloth, my soul had begun to fray,\nUntil I entered a world where love held sway,\nA realm where hearts did beat in harmony's sweet song,\nAnd in its rhythm, all my doubts and fears were wrong.\n\nThere, on a table worn by life's rough, loving use,\nWe sat, and hand in hand, our hearts did choose,\nTo ride the bike of life, with love as its clear guide,\nAnd together, in green forests of our love, we did reside.",
@@ -2692,99 +2785,6 @@
       }
     ],
     "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3mzq6r64hbg2p",
-    "poemReady": true,
-    "keywordsCollected": 16,
-    "keywordsNeeded": 8
-  },
-  {
-    "date": "2026-11-06",
-    "poem": {
-      "content": "In the fields of Solana's distant past,\nA donkey wore a patchwork hat,\nA portion of his fur worn thin and grey,\nFrom years of hauling timber, day by day.\n\nHe'd seen it all, from dawn till night,\nThe lottery of life, a harsh delight,\nWhere some drew winners, while others drew strife,\nAnd in the noise, the weary beast took flight.\n\nOne night, a note slipped from his pocket's worn crease,\nAnd in the darkness, he began to ease,\nHis weary shoulders, his aching back,\nInto the comfort of a well-worn track.\n\nBut as he walked, a patrol of shadows drew near,\nTheir footsteps silent as the trash they cleared,\nTheir presence unnerving, a constant, lurking threat,\nA reminder that in Solana's wild heart, the enemy's at our gate.\n\nThe donkey's weariness gave way to anxious fear,\nAs he thought of all the stuff he had to hold dear,\nThe memories, the moments, the hard-won gains,\nThe fragile threads that held his world from unraveling in vain.\n\nYet still he walked, through darkness and through strife,\nUrged on by a stubborn will to make it through the night,\nTo rise again with dawn, to face the light,\nTo conquer the noise, to banish the dark of night.\n\nAnd as he reached the edge of the Solana land,\nA stranger approached, a gentle hand,\nThat offered solace, that soothed his fears,\nAnd helped him hire a new resolve, to calm his doubts and dry his tears.\n\nFor even in the hard, wild days of Solana's life,\nThere's program in the darkness, a glimmer of hope and strife.",
-      "generatedAt": "2026-11-06T16:20:38.563Z"
-    },
-    "keywords": [
-      {
-        "word": "donkey",
-        "slot": 466174438,
-        "source": "blockhash"
-      },
-      {
-        "word": "portion",
-        "slot": 466174438,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "hard",
-        "slot": 466174438,
-        "source": "transaction"
-      },
-      {
-        "word": "lottery",
-        "slot": 466156438,
-        "source": "blockhash"
-      },
-      {
-        "word": "note",
-        "slot": 466156438,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "stuff",
-        "slot": 466156438,
-        "source": "transaction"
-      },
-      {
-        "word": "wear",
-        "slot": 466138438,
-        "source": "blockhash"
-      },
-      {
-        "word": "patrol",
-        "slot": 466138438,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "comfort",
-        "slot": 466138438,
-        "source": "transaction"
-      },
-      {
-        "word": "noise",
-        "slot": 466120438,
-        "source": "blockhash"
-      },
-      {
-        "word": "draw",
-        "slot": 466120438,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "enemy",
-        "slot": 466120438,
-        "source": "transaction"
-      },
-      {
-        "word": "timber",
-        "slot": 466102438,
-        "source": "blockhash"
-      },
-      {
-        "word": "hire",
-        "slot": 466102438,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "program",
-        "slot": 466102438,
-        "source": "transaction"
-      },
-      {
-        "word": "trash",
-        "slot": 466084438,
-        "source": "blockhash"
-      }
-    ],
-    "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3mznryzhktz2d",
     "poemReady": true,
     "keywordsCollected": 16,
     "keywordsNeeded": 8
