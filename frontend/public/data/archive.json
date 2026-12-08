@@ -1,5 +1,98 @@
 [
   {
+    "date": "2026-12-08",
+    "poem": {
+      "content": "In the heart of the forest, a ladder stands tall,\nA symbol of progress, for the ones who dare to call,\nThe name of the brave, who climb to the top so bright,\nLike a dog with a purpose, they strive through the night.\n\nTheir path is valid, forged by the fire of desire,\nBut guilt creeps in, like a gorilla in the mire,\nA weight that's hard to bear, a burden to confess,\nYet still they climb, through the thorns of their distress.\n\nIn the distance, a foster home beckons with care,\nA haven for those who've lost, a place to share,\nA mandate to love, to give and to receive,\nA chance to heal, to mend, to breathe.\n\nBut amidst the beauty, a tobacco haze remains,\nA reminder of the past, of the chains that still restrain,\nYet the soul's cry is heard, a call to be free,\nTo absorb the lessons, to learn from history.\n\nLike an apple, life is sweet, but also tart,\nA mix of joy and pain, a delicate art,\nTo find the smooth path, to navigate the test,\nTo demand the best, to be our truest guest.\n\nFor in the end, it's not about the luxury we've known,\nBut the bachelor's heart, that beats with love alone,\nThe pelican's cry, that echoes through the night,\nA call to remember, to hold on to what's right.\n\nAnd when we forget, when the darkness closes in,\nWe must recall, the love that we've given and received within,\nFor in that love, we find the strength to begin anew,\nTo climb the ladder, to rise, to shine, to renew.",
+      "generatedAt": "2026-12-08T21:04:47.114Z"
+    },
+    "keywords": [
+      {
+        "word": "ladder",
+        "slot": 479134772,
+        "source": "blockhash"
+      },
+      {
+        "word": "dog",
+        "slot": 479134772,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "valid",
+        "slot": 479134772,
+        "source": "transaction"
+      },
+      {
+        "word": "guilt",
+        "slot": 479116772,
+        "source": "blockhash"
+      },
+      {
+        "word": "gorilla",
+        "slot": 479116772,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "foster",
+        "slot": 479116772,
+        "source": "transaction"
+      },
+      {
+        "word": "mandate",
+        "slot": 479098772,
+        "source": "blockhash"
+      },
+      {
+        "word": "tobacco",
+        "slot": 479098772,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "absorb",
+        "slot": 479098772,
+        "source": "transaction"
+      },
+      {
+        "word": "apple",
+        "slot": 479080772,
+        "source": "blockhash"
+      },
+      {
+        "word": "smooth",
+        "slot": 479080772,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "pelican",
+        "slot": 479080772,
+        "source": "transaction"
+      },
+      {
+        "word": "forget",
+        "slot": 479062772,
+        "source": "blockhash"
+      },
+      {
+        "word": "demand",
+        "slot": 479062772,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "bachelor",
+        "slot": 479062772,
+        "source": "transaction"
+      },
+      {
+        "word": "luxury",
+        "slot": 479044772,
+        "source": "blockhash"
+      }
+    ],
+    "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n46qskxsnb24",
+    "poemReady": true,
+    "keywordsCollected": 16,
+    "keywordsNeeded": 8
+  },
+  {
     "date": "2026-12-07",
     "poem": {
       "content": "In the realm of Solana's endless night,\nA bachelor's journey unfolds, a winding flight,\nHe travels through the pages of his past,\nHaunted by the ghosts that forever last.\n\nLike a train that chugs along a curve so fine,\nHe steers clear of the erosion of time,\nHis heart, a coral reef, resilient and old,\nWithstands the tides of love that often grow cold.\n\nIn a dimly lit café, a pink glow emanates,\nAs he sips his coffee, a flavor of banana dates,\nThe syrup drips like tears, a melancholy stream,\nAs he contemplates the undo of his wildest dreams.\n\nA congress of shadows whispers secrets in his ear,\nOf what could have been, had he dared to persevere,\nBut still he holds on to the robust flame,\nThat flickers within, a beacon in the darkness of his name.\n\nLike a coach who guides his team through the fray,\nHe must find the strength to push through the odor of decay,\nAnd rise above the nothing that would claim him whole,\nTo reclaim his place in the world, where he was once a soul.\n\nIn this fragile dance, he finds his way,\nThrough the labyrinth of his heart, to a brighter day,\nWhere love and hope entwine, a bond so true and strong,\nGuiding him onward, where the darkness cannot belong.",
@@ -2692,99 +2785,6 @@
       }
     ],
     "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3mzsqkg4n242s",
-    "poemReady": true,
-    "keywordsCollected": 16,
-    "keywordsNeeded": 8
-  },
-  {
-    "date": "2026-11-07",
-    "poem": {
-      "content": "In the jungle of code, where transactions roam,\nA buddy awaits, a digital home.\nEither way, the network's vast and wide,\nA place where tokens bloom, and fortunes reside.\n\nBut beware, for in this realm of ones and zeros,\nRefuse to be fooled, by promises that spread,\nAmazing tales of riches, yet to be sown,\nAfford yourself caution, before the price is shown.\n\nIn this world of wonder, a thing of beauty lies,\nA gift of innovation, that opens eyes.\nA bachelor of code, with a heart so pure,\nBuilds a mansion of wealth, with each new allure.\n\nBut beware the wreck, of a market's darkest night,\nWhen fortunes falter, and the uniform of might,\nFades to a whisper, of a legend lost at sea,\nA tale of caution, for those who would be free.\n\nYet still, in this jungle, a cat purrs with glee,\nAs the network's strength, is a wonder to see,\nSpread wide and far, its reach and its might,\nA testament to innovation, in the digital light.",
-      "generatedAt": "2026-11-07T15:14:11.939Z"
-    },
-    "keywords": [
-      {
-        "word": "buddy",
-        "slot": 466558655,
-        "source": "blockhash"
-      },
-      {
-        "word": "either",
-        "slot": 466558655,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "jungle",
-        "slot": 466558655,
-        "source": "transaction"
-      },
-      {
-        "word": "refuse",
-        "slot": 466540655,
-        "source": "blockhash"
-      },
-      {
-        "word": "amazing",
-        "slot": 466540655,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "afford",
-        "slot": 466540655,
-        "source": "transaction"
-      },
-      {
-        "word": "price",
-        "slot": 466522655,
-        "source": "blockhash"
-      },
-      {
-        "word": "thing",
-        "slot": 466522655,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "gift",
-        "slot": 466522655,
-        "source": "transaction"
-      },
-      {
-        "word": "bachelor",
-        "slot": 466504655,
-        "source": "blockhash"
-      },
-      {
-        "word": "mansion",
-        "slot": 466504655,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "wreck",
-        "slot": 466504655,
-        "source": "transaction"
-      },
-      {
-        "word": "uniform",
-        "slot": 466486655,
-        "source": "blockhash"
-      },
-      {
-        "word": "cat",
-        "slot": 466486655,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "spread",
-        "slot": 466486655,
-        "source": "transaction"
-      },
-      {
-        "word": "legend",
-        "slot": 466468655,
-        "source": "blockhash"
-      }
-    ],
-    "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3mzq6r64hbg2p",
     "poemReady": true,
     "keywordsCollected": 16,
     "keywordsNeeded": 8
