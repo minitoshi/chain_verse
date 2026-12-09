@@ -1,92 +1,92 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "poem": {
-    "content": "In the heart of the forest, a ladder stands tall,\nA symbol of progress, for the ones who dare to call,\nThe name of the brave, who climb to the top so bright,\nLike a dog with a purpose, they strive through the night.\n\nTheir path is valid, forged by the fire of desire,\nBut guilt creeps in, like a gorilla in the mire,\nA weight that's hard to bear, a burden to confess,\nYet still they climb, through the thorns of their distress.\n\nIn the distance, a foster home beckons with care,\nA haven for those who've lost, a place to share,\nA mandate to love, to give and to receive,\nA chance to heal, to mend, to breathe.\n\nBut amidst the beauty, a tobacco haze remains,\nA reminder of the past, of the chains that still restrain,\nYet the soul's cry is heard, a call to be free,\nTo absorb the lessons, to learn from history.\n\nLike an apple, life is sweet, but also tart,\nA mix of joy and pain, a delicate art,\nTo find the smooth path, to navigate the test,\nTo demand the best, to be our truest guest.\n\nFor in the end, it's not about the luxury we've known,\nBut the bachelor's heart, that beats with love alone,\nThe pelican's cry, that echoes through the night,\nA call to remember, to hold on to what's right.\n\nAnd when we forget, when the darkness closes in,\nWe must recall, the love that we've given and received within,\nFor in that love, we find the strength to begin anew,\nTo climb the ladder, to rise, to shine, to renew.",
-    "generatedAt": "2026-12-08T21:04:47.114Z"
+    "content": "Among the shadows of a lazy dawn,\nThe city stirs, its duty unspun.\nA business of whispers, murmurs and sighs,\nThat fill the air, like autumn's leaves that die.\n\nOn streets lined with cafes, I sit and clarify,\nMy thought, a jumble of dreams and despair,\nAs I sip coffee, black as the night,\nTrying to receive the morning's gentle light.\n\nA nearby amateur artist sets up on the bench,\nHer turkey, a masterpiece, a vibrant sketch.\nShe decorates it with colors bright and bold,\nA reflection of her spirit, young and untold.\n\nI watch her paint, lost in her own world,\nAs I ponder mine, a sea of zero and unfurl.\nThe wall beside her bears a message clear,\nA reminder to live, to let go, to persevere.\n\nBut what of duty, of the responsibilities we share?\nThe weight that binds us, like a seat we cannot spare.\nGovern or be governed, the choice is ours to make,\nTo carry the burden, or to let it break.\n\nIn this liminal space, I find my peace,\nA moment's calm before the world's wild release.\nAmong the noise, I hear a whispered truth,\nA reminder to live, to love, to have my youth.",
+    "generatedAt": "2026-12-09T23:43:43.584Z"
   },
   "keywords": [
     {
-      "word": "ladder",
-      "slot": 479134772,
+      "word": "lazy",
+      "slot": 479585565,
       "source": "blockhash"
     },
     {
-      "word": "dog",
-      "slot": 479134772,
+      "word": "clarify",
+      "slot": 479585565,
       "source": "previousBlockhash"
     },
     {
-      "word": "valid",
-      "slot": 479134772,
+      "word": "among",
+      "slot": 479585565,
       "source": "transaction"
     },
     {
-      "word": "guilt",
-      "slot": 479116772,
+      "word": "duty",
+      "slot": 479567565,
       "source": "blockhash"
     },
     {
-      "word": "gorilla",
-      "slot": 479116772,
+      "word": "business",
+      "slot": 479567565,
       "source": "previousBlockhash"
     },
     {
-      "word": "foster",
-      "slot": 479116772,
+      "word": "amateur",
+      "slot": 479567565,
       "source": "transaction"
     },
     {
-      "word": "mandate",
-      "slot": 479098772,
+      "word": "turkey",
+      "slot": 479549565,
       "source": "blockhash"
     },
     {
-      "word": "tobacco",
-      "slot": 479098772,
+      "word": "decorate",
+      "slot": 479549565,
       "source": "previousBlockhash"
     },
     {
-      "word": "absorb",
-      "slot": 479098772,
+      "word": "carry",
+      "slot": 479549565,
       "source": "transaction"
     },
     {
-      "word": "apple",
-      "slot": 479080772,
+      "word": "bench",
+      "slot": 479531565,
       "source": "blockhash"
     },
     {
-      "word": "smooth",
-      "slot": 479080772,
+      "word": "thought",
+      "slot": 479531565,
       "source": "previousBlockhash"
     },
     {
-      "word": "pelican",
-      "slot": 479080772,
+      "word": "receive",
+      "slot": 479531565,
       "source": "transaction"
     },
     {
-      "word": "forget",
-      "slot": 479062772,
+      "word": "zero",
+      "slot": 479513565,
       "source": "blockhash"
     },
     {
-      "word": "demand",
-      "slot": 479062772,
+      "word": "seat",
+      "slot": 479513565,
       "source": "previousBlockhash"
     },
     {
-      "word": "bachelor",
-      "slot": 479062772,
+      "word": "wall",
+      "slot": 479513565,
       "source": "transaction"
     },
     {
-      "word": "luxury",
-      "slot": 479044772,
+      "word": "govern",
+      "slot": 479495565,
       "source": "blockhash"
     }
   ],
-  "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n46qskxsnb24",
+  "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n4bk5qbebv2q",
   "poemReady": true,
   "keywordsCollected": 16,
   "keywordsNeeded": 8

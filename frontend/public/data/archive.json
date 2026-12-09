@@ -1,5 +1,98 @@
 [
   {
+    "date": "2026-12-09",
+    "poem": {
+      "content": "Among the shadows of a lazy dawn,\nThe city stirs, its duty unspun.\nA business of whispers, murmurs and sighs,\nThat fill the air, like autumn's leaves that die.\n\nOn streets lined with cafes, I sit and clarify,\nMy thought, a jumble of dreams and despair,\nAs I sip coffee, black as the night,\nTrying to receive the morning's gentle light.\n\nA nearby amateur artist sets up on the bench,\nHer turkey, a masterpiece, a vibrant sketch.\nShe decorates it with colors bright and bold,\nA reflection of her spirit, young and untold.\n\nI watch her paint, lost in her own world,\nAs I ponder mine, a sea of zero and unfurl.\nThe wall beside her bears a message clear,\nA reminder to live, to let go, to persevere.\n\nBut what of duty, of the responsibilities we share?\nThe weight that binds us, like a seat we cannot spare.\nGovern or be governed, the choice is ours to make,\nTo carry the burden, or to let it break.\n\nIn this liminal space, I find my peace,\nA moment's calm before the world's wild release.\nAmong the noise, I hear a whispered truth,\nA reminder to live, to love, to have my youth.",
+      "generatedAt": "2026-12-09T23:43:43.584Z"
+    },
+    "keywords": [
+      {
+        "word": "lazy",
+        "slot": 479585565,
+        "source": "blockhash"
+      },
+      {
+        "word": "clarify",
+        "slot": 479585565,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "among",
+        "slot": 479585565,
+        "source": "transaction"
+      },
+      {
+        "word": "duty",
+        "slot": 479567565,
+        "source": "blockhash"
+      },
+      {
+        "word": "business",
+        "slot": 479567565,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "amateur",
+        "slot": 479567565,
+        "source": "transaction"
+      },
+      {
+        "word": "turkey",
+        "slot": 479549565,
+        "source": "blockhash"
+      },
+      {
+        "word": "decorate",
+        "slot": 479549565,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "carry",
+        "slot": 479549565,
+        "source": "transaction"
+      },
+      {
+        "word": "bench",
+        "slot": 479531565,
+        "source": "blockhash"
+      },
+      {
+        "word": "thought",
+        "slot": 479531565,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "receive",
+        "slot": 479531565,
+        "source": "transaction"
+      },
+      {
+        "word": "zero",
+        "slot": 479513565,
+        "source": "blockhash"
+      },
+      {
+        "word": "seat",
+        "slot": 479513565,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "wall",
+        "slot": 479513565,
+        "source": "transaction"
+      },
+      {
+        "word": "govern",
+        "slot": 479495565,
+        "source": "blockhash"
+      }
+    ],
+    "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n4bk5qbebv2q",
+    "poemReady": true,
+    "keywordsCollected": 16,
+    "keywordsNeeded": 8
+  },
+  {
     "date": "2026-12-08",
     "poem": {
       "content": "In the heart of the forest, a ladder stands tall,\nA symbol of progress, for the ones who dare to call,\nThe name of the brave, who climb to the top so bright,\nLike a dog with a purpose, they strive through the night.\n\nTheir path is valid, forged by the fire of desire,\nBut guilt creeps in, like a gorilla in the mire,\nA weight that's hard to bear, a burden to confess,\nYet still they climb, through the thorns of their distress.\n\nIn the distance, a foster home beckons with care,\nA haven for those who've lost, a place to share,\nA mandate to love, to give and to receive,\nA chance to heal, to mend, to breathe.\n\nBut amidst the beauty, a tobacco haze remains,\nA reminder of the past, of the chains that still restrain,\nYet the soul's cry is heard, a call to be free,\nTo absorb the lessons, to learn from history.\n\nLike an apple, life is sweet, but also tart,\nA mix of joy and pain, a delicate art,\nTo find the smooth path, to navigate the test,\nTo demand the best, to be our truest guest.\n\nFor in the end, it's not about the luxury we've known,\nBut the bachelor's heart, that beats with love alone,\nThe pelican's cry, that echoes through the night,\nA call to remember, to hold on to what's right.\n\nAnd when we forget, when the darkness closes in,\nWe must recall, the love that we've given and received within,\nFor in that love, we find the strength to begin anew,\nTo climb the ladder, to rise, to shine, to renew.",
@@ -2692,99 +2785,6 @@
       }
     ],
     "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3mzvn54bkfp2z",
-    "poemReady": true,
-    "keywordsCollected": 16,
-    "keywordsNeeded": 8
-  },
-  {
-    "date": "2026-11-08",
-    "poem": {
-      "content": "In the vault of solitude, a soul resides\nAn orphan of the world, with dignity as guide\nA stranger to the world, with heart full of pride\nYet, in its darkness, a spark begins to reside\n\nA response to the void, a whisper in the night\nA call to rise above, to shine with all its light\nBut like a fan that stirs the air, yet brings no breeze\nIt struggles to find its voice, in the silence it freezes\n\nLike a dolphin lost in the depths, it searches for a shore\nA place to rest its head, to avoid the waves' wild roar\nA place to call its own, where it can be free to roam\nBut like an inmate in a cell, it's trapped, with no place to call home\n\nThe odor of despair clings to its skin like a shroud\nA reminder of the pain, that it's tried to avoid\nBut like a shoe that's lost its mate, it's incomplete, a part\nA sibling to the world, yet separate, a lonely heart\n\nIt's angry at the world, for its indifference and pain\nFor the hub of humanity, that's left it to suffer and strain\nBut like a fan that blows away the dust, it's slowly clearing\nThe fog of doubt and fear, that's shrouded its heart, now disappearing\n\nIn this newfound light, it finds its voice, its strength, its might\nA response to the darkness, a beacon in the night\nA place to call its own, where it can be free to roam\nA place to rest its head, where it can be home.",
-      "generatedAt": "2026-11-08T15:37:52.709Z"
-    },
-    "keywords": [
-      {
-        "word": "inmate",
-        "slot": 466967935,
-        "source": "blockhash"
-      },
-      {
-        "word": "orphan",
-        "slot": 466967935,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "avoid",
-        "slot": 466967935,
-        "source": "transaction"
-      },
-      {
-        "word": "wash",
-        "slot": 466949935,
-        "source": "blockhash"
-      },
-      {
-        "word": "sibling",
-        "slot": 466949935,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "dignity",
-        "slot": 466949935,
-        "source": "transaction"
-      },
-      {
-        "word": "response",
-        "slot": 466931935,
-        "source": "blockhash"
-      },
-      {
-        "word": "hub",
-        "slot": 466931935,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "panic",
-        "slot": 466931935,
-        "source": "transaction"
-      },
-      {
-        "word": "nephew",
-        "slot": 466913935,
-        "source": "blockhash"
-      },
-      {
-        "word": "shoe",
-        "slot": 466913935,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "vault",
-        "slot": 466913935,
-        "source": "transaction"
-      },
-      {
-        "word": "angry",
-        "slot": 466895935,
-        "source": "blockhash"
-      },
-      {
-        "word": "fan",
-        "slot": 466895935,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "dolphin",
-        "slot": 466895935,
-        "source": "transaction"
-      },
-      {
-        "word": "odor",
-        "slot": 466877935,
-        "source": "blockhash"
-      }
-    ],
-    "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3mzsqkg4n242s",
     "poemReady": true,
     "keywordsCollected": 16,
     "keywordsNeeded": 8
