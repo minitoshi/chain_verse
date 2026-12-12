@@ -1,5 +1,98 @@
 [
   {
+    "date": "2026-12-12",
+    "poem": {
+      "content": "In an open lounge where time is free,\nA pulsating beat echoes wild and carefree,\nA zebra in the distance, its stripes shine bright,\nAs we embark on a picnic, beneath the orange light.\n\nThe air is filled with amateur laughter and glee,\nAs we sit on a hill, wildflowers swaying free,\nBut amidst the joy, a pistol echoes in my mind,\nA reminder of the danger that's always left behind.\n\nIn a world where reform is needed, and change is a test,\nWe search for answers, but sometimes we're possessed,\nBy the wrong path that we follow, a path that's hard to see,\nYet in the darkness, there's a spark that can set us free.\n\nLike a tank that's been broken, our heart can be mended too,\nFrequent mistakes can teach us, to grow and break through,\nThe cycle of pain and fear, can be replaced with love and light,\nAs we rise above the trash, and shine like a beacon in flight.\n\nIn this world of uncertainty, where we often take a chance,\nWe must switch our perspective, and look at life in a new dance,\nFor every step we take, is a step towards the top,\nWhere we can find our true scale, and never be trapped in the stop.\n\nThe pulse of life beats strong, a rhythm that guides us home,\nA signal that our heart is beating, and we are never alone,\nSo let's rise above the noise, and find our own unique voice,\nAnd in the silence, we'll discover, a truth that will rejoice.",
+      "generatedAt": "2026-12-12T01:56:57.443Z"
+    },
+    "keywords": [
+      {
+        "word": "pulse",
+        "slot": 480428286,
+        "source": "blockhash"
+      },
+      {
+        "word": "lounge",
+        "slot": 480428286,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "amateur",
+        "slot": 480428286,
+        "source": "transaction"
+      },
+      {
+        "word": "evoke",
+        "slot": 480410286,
+        "source": "blockhash"
+      },
+      {
+        "word": "picnic",
+        "slot": 480410286,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "trash",
+        "slot": 480410286,
+        "source": "transaction"
+      },
+      {
+        "word": "zebra",
+        "slot": 480392286,
+        "source": "blockhash"
+      },
+      {
+        "word": "pistol",
+        "slot": 480392286,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "reform",
+        "slot": 480392286,
+        "source": "transaction"
+      },
+      {
+        "word": "tank",
+        "slot": 480374286,
+        "source": "blockhash"
+      },
+      {
+        "word": "frequent",
+        "slot": 480374286,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "orange",
+        "slot": 480374286,
+        "source": "transaction"
+      },
+      {
+        "word": "wrong",
+        "slot": 480356286,
+        "source": "blockhash"
+      },
+      {
+        "word": "upgrade",
+        "slot": 480356286,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "scale",
+        "slot": 480356286,
+        "source": "transaction"
+      },
+      {
+        "word": "switch",
+        "slot": 480338286,
+        "source": "blockhash"
+      }
+    ],
+    "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n4gsjrlqvh2g",
+    "poemReady": true,
+    "keywordsCollected": 16,
+    "keywordsNeeded": 8
+  },
+  {
     "date": "2026-12-11",
     "poem": {
       "content": "In cryptic realms, where myth and code entwine,\nA giraffe of innovation towers high in design,\nIts spot-patterned back a theme of strength and might,\nA satisfy ing beacon in the dark of night.\n\nWith noble spirit, it strides across the land,\nLeaving behind a trail of innovation's hand,\nIts legend grows, a myth of speed and power,\nAs developers converge, their eyes aglow like hour.\n\nEither side of the blockchain's ledger, it resides,\nA person of vision, with a heart full of pride,\nA defense against the slow and the tedious,\nA guardian of the future, with a mission to impress.\n\nBut as the scheme unfolds, a potato crop is found,\nA treasure hidden beneath the surface, unbound,\nThe soil of imagination yields its secrets sweet,\nAs the giraffe's stride quickens, the exit beckons to meet.\n\nYet, in the distance, whispers of a boring fate,\nEcho through the trees, a nagging, hollow state,\nBut still the giraffe presses on, unbound and free,\nIts mythic power coursing, an unstoppable spree.\n\nIn this world of code and dreams, a fix is found,\nA new reality, where innovation's bounds are unbound,\nThe giraffe's theme shines bright, a guiding light,\nAs the Solana chain unfolds, a wondrous, mythic sight.",
@@ -2692,99 +2785,6 @@
       }
     ],
     "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n22fjnnj362b",
-    "poemReady": true,
-    "keywordsCollected": 16,
-    "keywordsNeeded": 8
-  },
-  {
-    "date": "2026-11-10",
-    "poem": {
-      "content": "In the south, where sunbeams warm the ground,\nA new domain unfolds, a world unbound.\nI enroll my heart, a student of the earth,\nSeeking relief from the weight of mortal birth.\n\nA shift occurs, a change of pace,\nAs I leave behind the habits of a bygone age.\nThe goose that honked its warning cry,\nNow leads me through the uncertain sky.\n\nI find myself on a journey long,\nWith a dinosaur's spirit, strong and free to roam.\nThe world, a vast and wondrous oval sea,\n Beckons me to prosper, to be all I can be.\n\nBut to depend on others, to rely on their might,\nWould be to lose my way, to succumb to endless night.\nNo, I must charge ahead, with courage as my guide,\nAnd trust that the universe will be my ally, side by side.\n\nIn this age of wonder, where the unknown unfolds,\nI'll sign my name to the page, with a heart full of gold.\nFor I am jelly-like, a shape-shifter, free to roam,\nAnd in this domain, I'll find my true home.\n\nThe relief I seek, the peace I've long pursued,\nWill be mine to claim, when I've learned to trust and renew.\nAnd as I look back on the path I've trod,\nI'll see the world anew, with a heart full of love and nod.",
-      "generatedAt": "2026-11-10T16:38:24.852Z"
-    },
-    "keywords": [
-      {
-        "word": "enroll",
-        "slot": 467790379,
-        "source": "blockhash"
-      },
-      {
-        "word": "south",
-        "slot": 467790379,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "relief",
-        "slot": 467790379,
-        "source": "transaction"
-      },
-      {
-        "word": "shift",
-        "slot": 467772379,
-        "source": "blockhash"
-      },
-      {
-        "word": "domain",
-        "slot": 467772379,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "habit",
-        "slot": 467772379,
-        "source": "transaction"
-      },
-      {
-        "word": "goose",
-        "slot": 467754379,
-        "source": "blockhash"
-      },
-      {
-        "word": "myself",
-        "slot": 467754379,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "dinosaur",
-        "slot": 467754379,
-        "source": "transaction"
-      },
-      {
-        "word": "prosper",
-        "slot": 467736379,
-        "source": "blockhash"
-      },
-      {
-        "word": "depend",
-        "slot": 467736379,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "charge",
-        "slot": 467736379,
-        "source": "transaction"
-      },
-      {
-        "word": "age",
-        "slot": 467718379,
-        "source": "blockhash"
-      },
-      {
-        "word": "oval",
-        "slot": 467718379,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "sign",
-        "slot": 467718379,
-        "source": "transaction"
-      },
-      {
-        "word": "jelly",
-        "slot": 467700379,
-        "source": "blockhash"
-      }
-    ],
-    "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3mzxuuitzpe2g",
     "poemReady": true,
     "keywordsCollected": 16,
     "keywordsNeeded": 8
