@@ -1,5 +1,98 @@
 [
   {
+    "date": "2026-12-14",
+    "poem": {
+      "content": "In a land where time is currency, I stand as judge,\nWhere every decision echoes, like a coyote's wild tune.\nTo equip the future's uncertain path, I must prepare,\nFor in its actual form, lies a test I must declare.\n\nLike skin that stretches with the rise of a volcano's might,\nThe world is ever-changing, where errors ignite.\nYet, in its vast and mysterious field, I search for a clue,\nA glimpse of what lies ahead, where my true self can break through.\n\nTo embody this quest, I must find my inner master,\nWhere reason and heart converge, a harmonious balance to discover.\nAmidst the orchard's bounty, where limbs stretch towards the sky,\nA sense of peace awakens, as the world's wild turmoil passes by.\n\nBut, like a swarm of insects, my doubts still hover near,\nA reminder of my limitations, my fears, my errors clear.\nI must feed my soul with each small victory, with every test won,\nAnd let the true self rise, like a volume filled to its utmost.\n\nIn this vast, ever-changing landscape, I wander and roam,\nSeeking the perfect harmony, where I can truly call home.\nAnd though the world may seem unforgiving, with errors left untamed,\nI'll rise with each mistake, where the beauty of growth is the aim.",
+      "generatedAt": "2026-12-14T00:13:09.523Z"
+    },
+    "keywords": [
+      {
+        "word": "judge",
+        "slot": 481204604,
+        "source": "blockhash"
+      },
+      {
+        "word": "coyote",
+        "slot": 481204604,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "equip",
+        "slot": 481204604,
+        "source": "transaction"
+      },
+      {
+        "word": "actual",
+        "slot": 481186604,
+        "source": "blockhash"
+      },
+      {
+        "word": "skin",
+        "slot": 481186604,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "volcano",
+        "slot": 481186604,
+        "source": "transaction"
+      },
+      {
+        "word": "error",
+        "slot": 481168604,
+        "source": "blockhash"
+      },
+      {
+        "word": "field",
+        "slot": 481168604,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "embody",
+        "slot": 481168604,
+        "source": "transaction"
+      },
+      {
+        "word": "master",
+        "slot": 481150604,
+        "source": "blockhash"
+      },
+      {
+        "word": "orchard",
+        "slot": 481150604,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "limb",
+        "slot": 481150604,
+        "source": "transaction"
+      },
+      {
+        "word": "glimpse",
+        "slot": 481132604,
+        "source": "blockhash"
+      },
+      {
+        "word": "volume",
+        "slot": 481132604,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "feed",
+        "slot": 481132604,
+        "source": "transaction"
+      },
+      {
+        "word": "swarm",
+        "slot": 481114604,
+        "source": "blockhash"
+      }
+    ],
+    "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n4lnnzr7os2x",
+    "poemReady": true,
+    "keywordsCollected": 16,
+    "keywordsNeeded": 8
+  },
+  {
     "date": "2026-12-13",
     "poem": {
       "content": "In realms of Solana, where ledgers unfold,\nA valve creaks, releasing secrets told.\nIn hidden rooms, a secret owner keeps,\nGuarding the keys that whispers in its sleep.\n\nA world of real transactions, swift and bright,\nFlows through the network, night and day's light.\nYet security is not just a digital guise,\nFor in the darkness, thieves and hackers rise.\n\nBut one remains calm, okay with the test,\nTheir identity hidden, protected, at its best.\nUntil a malicious eye sets out to upset,\nThe delicate balance, where trust is set.\n\nIn virtual rooms, a digital cake is baked,\nA feast of code, where fortunes are at stake.\nAnd print upon this cake, a message so bold,\nA warning to those who would seek to unfold.\n\nThe clock ticks on, as transactions unfold,\nA never-ending cycle, of money to be told.\nBut alone in this realm, I find my place,\nAmong the stones that form the solid base.\n\nFor every transaction, debris is left behind,\nA residue of data, forever locked in time.\nYet from this chaos, something new can grow,\nA garden of possibility, as the hours go.\n\nA snack of time, a moment to recharge,\nBefore the journey resumes, with every step and every charge.\nFor in Solana's realm, I find my peaceful nest,\nAmong the codes that flow, like endless streams, at rest.",
@@ -2692,99 +2785,6 @@
       }
     ],
     "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n27gtnfej52s",
-    "poemReady": true,
-    "keywordsCollected": 16,
-    "keywordsNeeded": 8
-  },
-  {
-    "date": "2026-11-12",
-    "poem": {
-      "content": "In the early hours, when dawn's first light\nCreeps over the horizon, pale and bright,\nYou rise, and with each step, a new path's found,\nA weekend's promise, like a secret unbound.\n\nYou join the crew, a merry band of friends,\nBound for the museum, where art and dreams ascend.\nA comic book collector, you browse the shelves,\nWhere stories of old meet the whispers of the elves.\n\nSomeone whispers in your ear, a secret shared,\nOf a rocket ship, where dreams are dared.\nYou hover, suspended, as the words take flight,\nAnd the world's vast canvas, painted with delight.\n\nA dwarf star twinkles, like a firefly's spark,\nAs the crew announces their next, bold embark.\nYou blush, yet eager, to join the quest,\nTo explore the unknown, and test your inner best.\n\nA trip to the cosmos, where the brave and bold,\nWill leave their mark, like the moon's pale gold.\nYou hire the rocket, a vessel true and bright,\nAnd with each step, the journey takes flight.\n\nIn the early hours, when dawn's first light,\nCreeps over the horizon, pale and bright,\nYou rise, and with each step, a new path's found,\nA weekend's promise, like a secret unbound.",
-      "generatedAt": "2026-11-12T17:09:15.622Z"
-    },
-    "keywords": [
-      {
-        "word": "you",
-        "slot": 468603481,
-        "source": "blockhash"
-      },
-      {
-        "word": "weekend",
-        "slot": 468603481,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "early",
-        "slot": 468603481,
-        "source": "transaction"
-      },
-      {
-        "word": "column",
-        "slot": 468585481,
-        "source": "blockhash"
-      },
-      {
-        "word": "museum",
-        "slot": 468585481,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "comic",
-        "slot": 468585481,
-        "source": "transaction"
-      },
-      {
-        "word": "someone",
-        "slot": 468567481,
-        "source": "blockhash"
-      },
-      {
-        "word": "crew",
-        "slot": 468567481,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "join",
-        "slot": 468567481,
-        "source": "transaction"
-      },
-      {
-        "word": "blush",
-        "slot": 468549481,
-        "source": "blockhash"
-      },
-      {
-        "word": "hover",
-        "slot": 468549481,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "announce",
-        "slot": 468549481,
-        "source": "transaction"
-      },
-      {
-        "word": "dwarf",
-        "slot": 468531481,
-        "source": "blockhash"
-      },
-      {
-        "word": "rocket",
-        "slot": 468531481,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "trip",
-        "slot": 468531481,
-        "source": "transaction"
-      },
-      {
-        "word": "hire",
-        "slot": 468513481,
-        "source": "blockhash"
-      }
-    ],
-    "blueskyUri": null,
     "poemReady": true,
     "keywordsCollected": 16,
     "keywordsNeeded": 8
