@@ -1,5 +1,98 @@
 [
   {
+    "date": "2026-12-15",
+    "poem": {
+      "content": "In a world of code and ciphered might,\nA short thread weaves through the digital night,\nWhere dice are cast and futures sealed with fate,\nAnd every move may be the final state.\n\nBeneath the surface, thoughts are locked away,\nIn a vault of secrecy, where no one dare stray,\nBut those who dare to think, to ponder and unfold,\nUncover truths that others may never behold.\n\nLike a pupil in the darkness, I seek the light,\nA ladder of stars to guide me through the night,\nAnd when the machine, a monster, starts to roar,\nI know that I must upgrade, to something more.\n\nFor in a world of ones and zeroes, I am free,\nA rebellious thumb, pushing boundaries with glee,\nBut the police are close, with vicious intent to seize,\nAnd in their general disdain, my heart loses its ease.\n\nA garment of fear, it wraps around my soul,\nA shackle to my limb, that once was whole,\nThe type of courage, I once had in my heart,\nNow seems a distant memory, a fading work of art.\n\nI try to dance, to move with reckless abandon free,\nBut the weight of secrets, holds me fast in misery,\nThe machines they hum, the code it unfolds,\nA labyrinth of deception, where truth is lost in gold.",
+      "generatedAt": "2026-12-15T05:44:52.832Z"
+    },
+    "keywords": [
+      {
+        "word": "short",
+        "slot": 481695762,
+        "source": "blockhash"
+      },
+      {
+        "word": "dice",
+        "slot": 481695762,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "uncover",
+        "slot": 481695762,
+        "source": "transaction"
+      },
+      {
+        "word": "thought",
+        "slot": 481677762,
+        "source": "blockhash"
+      },
+      {
+        "word": "ladder",
+        "slot": 481677762,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "pupil",
+        "slot": 481677762,
+        "source": "transaction"
+      },
+      {
+        "word": "upgrade",
+        "slot": 481659762,
+        "source": "blockhash"
+      },
+      {
+        "word": "machine",
+        "slot": 481659762,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "police",
+        "slot": 481659762,
+        "source": "transaction"
+      },
+      {
+        "word": "vicious",
+        "slot": 481641762,
+        "source": "blockhash"
+      },
+      {
+        "word": "general",
+        "slot": 481641762,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "limb",
+        "slot": 481641762,
+        "source": "transaction"
+      },
+      {
+        "word": "thumb",
+        "slot": 481623762,
+        "source": "blockhash"
+      },
+      {
+        "word": "garment",
+        "slot": 481623762,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "type",
+        "slot": 481623762,
+        "source": "transaction"
+      },
+      {
+        "word": "dance",
+        "slot": 481605762,
+        "source": "blockhash"
+      }
+    ],
+    "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n4oqo4hex62r",
+    "poemReady": true,
+    "keywordsCollected": 16,
+    "keywordsNeeded": 8
+  },
+  {
     "date": "2026-12-14",
     "poem": {
       "content": "In a land where time is currency, I stand as judge,\nWhere every decision echoes, like a coyote's wild tune.\nTo equip the future's uncertain path, I must prepare,\nFor in its actual form, lies a test I must declare.\n\nLike skin that stretches with the rise of a volcano's might,\nThe world is ever-changing, where errors ignite.\nYet, in its vast and mysterious field, I search for a clue,\nA glimpse of what lies ahead, where my true self can break through.\n\nTo embody this quest, I must find my inner master,\nWhere reason and heart converge, a harmonious balance to discover.\nAmidst the orchard's bounty, where limbs stretch towards the sky,\nA sense of peace awakens, as the world's wild turmoil passes by.\n\nBut, like a swarm of insects, my doubts still hover near,\nA reminder of my limitations, my fears, my errors clear.\nI must feed my soul with each small victory, with every test won,\nAnd let the true self rise, like a volume filled to its utmost.\n\nIn this vast, ever-changing landscape, I wander and roam,\nSeeking the perfect harmony, where I can truly call home.\nAnd though the world may seem unforgiving, with errors left untamed,\nI'll rise with each mistake, where the beauty of growth is the aim.",
@@ -2692,99 +2785,6 @@
       }
     ],
     "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n2bsiznizf2r",
-    "poemReady": true,
-    "keywordsCollected": 16,
-    "keywordsNeeded": 8
-  },
-  {
-    "date": "2026-11-13",
-    "poem": {
-      "content": "In the kingdom of Solana's burning fire,\nA world of transactions, hearts do conspire.\nLike a shrimp in the depths, we scurry and play,\nCollecting tokens, in a digital way.\n\nBut amidst the noise, a solitary face,\nA member of the community, takes a lonely pace.\nThey shrug at the refuse, of a world in disarray,\nA narrow path, that leads them astray.\n\nThey long to build, a boat to sail the seas,\nA kingdom of dreams, where freedom's breeze.\nBut the drill of doubt, and the dust of fear,\nMake it hard to progress, and bring a tear.\n\nThey disagree, with the index of time,\nA constant reminder, of what's left behind.\nThey yearn to segment, their life from the crowd,\nTo find a sense of self, in a world so proud.\n\nIn the oven of progress, they're heated and molded,\nA fragile vessel, that's easily broken and folded.\nYet still they strive, to build a new way,\nTo collect the shards, of a broken day.\n\nTheir heart beats with fire, a flame that won't cease,\nA passion that drives, through the darkness and freeze.\nAnd though they may disagree, with the world outside,\nTheir spirit remains unbroken, a member of the tide.",
-      "generatedAt": "2026-11-13T16:48:41.681Z"
-    },
-    "keywords": [
-      {
-        "word": "oven",
-        "slot": 468998610,
-        "source": "blockhash"
-      },
-      {
-        "word": "refuse",
-        "slot": 468998610,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "kingdom",
-        "slot": 468998610,
-        "source": "transaction"
-      },
-      {
-        "word": "boat",
-        "slot": 468980610,
-        "source": "blockhash"
-      },
-      {
-        "word": "shrug",
-        "slot": 468980610,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "shrimp",
-        "slot": 468980610,
-        "source": "transaction"
-      },
-      {
-        "word": "drill",
-        "slot": 468962610,
-        "source": "blockhash"
-      },
-      {
-        "word": "face",
-        "slot": 468962610,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "dust",
-        "slot": 468962610,
-        "source": "transaction"
-      },
-      {
-        "word": "fire",
-        "slot": 468944610,
-        "source": "blockhash"
-      },
-      {
-        "word": "disagree",
-        "slot": 468944610,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "segment",
-        "slot": 468944610,
-        "source": "transaction"
-      },
-      {
-        "word": "member",
-        "slot": 468926610,
-        "source": "blockhash"
-      },
-      {
-        "word": "index",
-        "slot": 468926610,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "narrow",
-        "slot": 468926610,
-        "source": "transaction"
-      },
-      {
-        "word": "collect",
-        "slot": 468908610,
-        "source": "blockhash"
-      }
-    ],
-    "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n27gtnfej52s",
     "poemReady": true,
     "keywordsCollected": 16,
     "keywordsNeeded": 8

@@ -1,92 +1,92 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "poem": {
-    "content": "In a land where time is currency, I stand as judge,\nWhere every decision echoes, like a coyote's wild tune.\nTo equip the future's uncertain path, I must prepare,\nFor in its actual form, lies a test I must declare.\n\nLike skin that stretches with the rise of a volcano's might,\nThe world is ever-changing, where errors ignite.\nYet, in its vast and mysterious field, I search for a clue,\nA glimpse of what lies ahead, where my true self can break through.\n\nTo embody this quest, I must find my inner master,\nWhere reason and heart converge, a harmonious balance to discover.\nAmidst the orchard's bounty, where limbs stretch towards the sky,\nA sense of peace awakens, as the world's wild turmoil passes by.\n\nBut, like a swarm of insects, my doubts still hover near,\nA reminder of my limitations, my fears, my errors clear.\nI must feed my soul with each small victory, with every test won,\nAnd let the true self rise, like a volume filled to its utmost.\n\nIn this vast, ever-changing landscape, I wander and roam,\nSeeking the perfect harmony, where I can truly call home.\nAnd though the world may seem unforgiving, with errors left untamed,\nI'll rise with each mistake, where the beauty of growth is the aim.",
-    "generatedAt": "2026-12-14T00:13:09.523Z"
+    "content": "In a world of code and ciphered might,\nA short thread weaves through the digital night,\nWhere dice are cast and futures sealed with fate,\nAnd every move may be the final state.\n\nBeneath the surface, thoughts are locked away,\nIn a vault of secrecy, where no one dare stray,\nBut those who dare to think, to ponder and unfold,\nUncover truths that others may never behold.\n\nLike a pupil in the darkness, I seek the light,\nA ladder of stars to guide me through the night,\nAnd when the machine, a monster, starts to roar,\nI know that I must upgrade, to something more.\n\nFor in a world of ones and zeroes, I am free,\nA rebellious thumb, pushing boundaries with glee,\nBut the police are close, with vicious intent to seize,\nAnd in their general disdain, my heart loses its ease.\n\nA garment of fear, it wraps around my soul,\nA shackle to my limb, that once was whole,\nThe type of courage, I once had in my heart,\nNow seems a distant memory, a fading work of art.\n\nI try to dance, to move with reckless abandon free,\nBut the weight of secrets, holds me fast in misery,\nThe machines they hum, the code it unfolds,\nA labyrinth of deception, where truth is lost in gold.",
+    "generatedAt": "2026-12-15T05:44:52.832Z"
   },
   "keywords": [
     {
-      "word": "judge",
-      "slot": 481204604,
+      "word": "short",
+      "slot": 481695762,
       "source": "blockhash"
     },
     {
-      "word": "coyote",
-      "slot": 481204604,
+      "word": "dice",
+      "slot": 481695762,
       "source": "previousBlockhash"
     },
     {
-      "word": "equip",
-      "slot": 481204604,
+      "word": "uncover",
+      "slot": 481695762,
       "source": "transaction"
     },
     {
-      "word": "actual",
-      "slot": 481186604,
+      "word": "thought",
+      "slot": 481677762,
       "source": "blockhash"
     },
     {
-      "word": "skin",
-      "slot": 481186604,
+      "word": "ladder",
+      "slot": 481677762,
       "source": "previousBlockhash"
     },
     {
-      "word": "volcano",
-      "slot": 481186604,
+      "word": "pupil",
+      "slot": 481677762,
       "source": "transaction"
     },
     {
-      "word": "error",
-      "slot": 481168604,
+      "word": "upgrade",
+      "slot": 481659762,
       "source": "blockhash"
     },
     {
-      "word": "field",
-      "slot": 481168604,
+      "word": "machine",
+      "slot": 481659762,
       "source": "previousBlockhash"
     },
     {
-      "word": "embody",
-      "slot": 481168604,
+      "word": "police",
+      "slot": 481659762,
       "source": "transaction"
     },
     {
-      "word": "master",
-      "slot": 481150604,
+      "word": "vicious",
+      "slot": 481641762,
       "source": "blockhash"
     },
     {
-      "word": "orchard",
-      "slot": 481150604,
+      "word": "general",
+      "slot": 481641762,
       "source": "previousBlockhash"
     },
     {
       "word": "limb",
-      "slot": 481150604,
+      "slot": 481641762,
       "source": "transaction"
     },
     {
-      "word": "glimpse",
-      "slot": 481132604,
+      "word": "thumb",
+      "slot": 481623762,
       "source": "blockhash"
     },
     {
-      "word": "volume",
-      "slot": 481132604,
+      "word": "garment",
+      "slot": 481623762,
       "source": "previousBlockhash"
     },
     {
-      "word": "feed",
-      "slot": 481132604,
+      "word": "type",
+      "slot": 481623762,
       "source": "transaction"
     },
     {
-      "word": "swarm",
-      "slot": 481114604,
+      "word": "dance",
+      "slot": 481605762,
       "source": "blockhash"
     }
   ],
-  "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n4lnnzr7os2x",
+  "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n4oqo4hex62r",
   "poemReady": true,
   "keywordsCollected": 16,
   "keywordsNeeded": 8
