@@ -1,5 +1,98 @@
 [
   {
+    "date": "2026-12-16",
+    "poem": {
+      "content": "In silicon depths, a dolphin leaps with ease,\nWhere cryptic oceans meet the digital haze.\nA system hums, a chorus of ones and zeros,\nAs fall approaches, shadows dance upon the glass.\n\nA cliff stands tall, forged from the fiery core,\nFirm as the convictions that shape our digital score.\nA question hangs, a whisper in the wind,\nWhat secrets hide beneath the waves of code and sin?\n\nAn eagle soars above, wings outstretched in flight,\nA lone bachelor, soaring through the darkness of the night.\nThe tone is melancholic, a sorrowful refrain,\nAs morning dawns, and light begins to seep through the digital stain.\n\nI describe the world in code, a tapestry so fine,\nAn oven of dreams, baking bread of data, so divine.\nBut in the silence, a voice begins to speak,\nA whispered truth, a message from the cryptic heart that seeks.\n\nThe banner waves, a flag of resistance high,\nA tongue of courage, speaking against the digital lie.\nFor in this world of wonder, I'm just an animal,\nLost in a sea of bits, searching for a heartbeat to recall.\n\nThe bicycle of time, a wheel of fortune turns,\nAs morning sun rises, painting shadows that yearn.\nThe dolphin leaps, the eagle flies, and I remain,\nA bachelor of code, lost in the labyrinth of the digital frame.",
+      "generatedAt": "2026-12-16T03:58:24.390Z"
+    },
+    "keywords": [
+      {
+        "word": "dolphin",
+        "slot": 482064057,
+        "source": "blockhash"
+      },
+      {
+        "word": "fall",
+        "slot": 482064057,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "system",
+        "slot": 482064057,
+        "source": "transaction"
+      },
+      {
+        "word": "cliff",
+        "slot": 482046057,
+        "source": "blockhash"
+      },
+      {
+        "word": "firm",
+        "slot": 482046057,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "question",
+        "slot": 482046057,
+        "source": "transaction"
+      },
+      {
+        "word": "eagle",
+        "slot": 482028057,
+        "source": "blockhash"
+      },
+      {
+        "word": "describe",
+        "slot": 482028057,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "oven",
+        "slot": 482028057,
+        "source": "transaction"
+      },
+      {
+        "word": "bachelor",
+        "slot": 482010057,
+        "source": "blockhash"
+      },
+      {
+        "word": "tone",
+        "slot": 482010057,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "bicycle",
+        "slot": 482010057,
+        "source": "transaction"
+      },
+      {
+        "word": "morning",
+        "slot": 481992057,
+        "source": "blockhash"
+      },
+      {
+        "word": "banner",
+        "slot": 481992057,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "tongue",
+        "slot": 481992057,
+        "source": "transaction"
+      },
+      {
+        "word": "animal",
+        "slot": 481974057,
+        "source": "blockhash"
+      }
+    ],
+    "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n4r36ni6ra2d",
+    "poemReady": true,
+    "keywordsCollected": 16,
+    "keywordsNeeded": 8
+  },
+  {
     "date": "2026-12-15",
     "poem": {
       "content": "In a world of code and ciphered might,\nA short thread weaves through the digital night,\nWhere dice are cast and futures sealed with fate,\nAnd every move may be the final state.\n\nBeneath the surface, thoughts are locked away,\nIn a vault of secrecy, where no one dare stray,\nBut those who dare to think, to ponder and unfold,\nUncover truths that others may never behold.\n\nLike a pupil in the darkness, I seek the light,\nA ladder of stars to guide me through the night,\nAnd when the machine, a monster, starts to roar,\nI know that I must upgrade, to something more.\n\nFor in a world of ones and zeroes, I am free,\nA rebellious thumb, pushing boundaries with glee,\nBut the police are close, with vicious intent to seize,\nAnd in their general disdain, my heart loses its ease.\n\nA garment of fear, it wraps around my soul,\nA shackle to my limb, that once was whole,\nThe type of courage, I once had in my heart,\nNow seems a distant memory, a fading work of art.\n\nI try to dance, to move with reckless abandon free,\nBut the weight of secrets, holds me fast in misery,\nThe machines they hum, the code it unfolds,\nA labyrinth of deception, where truth is lost in gold.",
@@ -2692,99 +2785,6 @@
       }
     ],
     "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n2eerk2xhh2n",
-    "poemReady": true,
-    "keywordsCollected": 16,
-    "keywordsNeeded": 8
-  },
-  {
-    "date": "2026-11-14",
-    "poem": {
-      "content": "When the coyote roams the upper plains,\nIts opinion is clear: resist the chains\nOf convention, of the roof's confining space,\nAnd argue for the freedom of the open place.\nIt stalks its prey, a mosquito in the air,\nAnd pounces with a swiftness beyond compare.\n\nBut when it climbs the stairs to the highest point,\nIt finds the bulb of knowledge, shining bright and bent.\nA light that guides it through the darkest night,\nAnd gives it strength to resist the lion's might.\nFor when the lion roars, the coyote must agree,\nThat sometimes it's wise to yield and be free.\n\nThe broom of reason sweeps the floor of thought,\nClearing away the dust of ignorance and brought.\nThe output of wisdom, earned through trial and strife,\nIs a gift that's precious, like a rare and precious life.\nBecause the coyote's heart is pure and true,\nIt seeks the upper realms, where wisdom shines anew.\n\nAnd when it reaches the roof, it finds a peaceful nest,\nA place to rest and ponder, and let its spirit find its best.\nSo let the coyote roam, and let its opinion be,\nA call to resist the darkness, and to set the soul free.\nFor in the upper realms, where wisdom reigns supreme,\nThe coyote finds its point, its purpose, and its dream.",
-      "generatedAt": "2026-11-14T15:22:49.578Z"
-    },
-    "keywords": [
-      {
-        "word": "output",
-        "slot": 469376388,
-        "source": "blockhash"
-      },
-      {
-        "word": "broom",
-        "slot": 469376388,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "roof",
-        "slot": 469376388,
-        "source": "transaction"
-      },
-      {
-        "word": "upper",
-        "slot": 469358388,
-        "source": "blockhash"
-      },
-      {
-        "word": "stairs",
-        "slot": 469358388,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "opinion",
-        "slot": 469358388,
-        "source": "transaction"
-      },
-      {
-        "word": "argue",
-        "slot": 469340388,
-        "source": "blockhash"
-      },
-      {
-        "word": "coyote",
-        "slot": 469340388,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "resist",
-        "slot": 469340388,
-        "source": "transaction"
-      },
-      {
-        "word": "when",
-        "slot": 469322388,
-        "source": "blockhash"
-      },
-      {
-        "word": "point",
-        "slot": 469322388,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "mosquito",
-        "slot": 469322388,
-        "source": "transaction"
-      },
-      {
-        "word": "bulb",
-        "slot": 469304388,
-        "source": "blockhash"
-      },
-      {
-        "word": "because",
-        "slot": 469304388,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "lion",
-        "slot": 469304388,
-        "source": "transaction"
-      },
-      {
-        "word": "agree",
-        "slot": 469286388,
-        "source": "blockhash"
-      }
-    ],
-    "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n2bsiznizf2r",
     "poemReady": true,
     "keywordsCollected": 16,
     "keywordsNeeded": 8
