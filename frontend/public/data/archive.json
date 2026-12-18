@@ -1,5 +1,98 @@
 [
   {
+    "date": "2026-12-18",
+    "poem": {
+      "content": "In whispered hours, where dawn's first light does creep,\nI find solace on my wrist, where time does keep.\nA secret heartbeat, pulsing strong and free,\nA reminder that despair's dark wings won't stay with me.\n\nIn measures of the night, I search for my way,\nA guiding force to bless the path I've strayed.\nI give myself the gift of every passing test,\nA challenge to face, and rise above the rest.\n\nLike a motor humming, life begins to thrive,\nA rhythm that awakens, and lifts me alive.\nI spread my wings, and in flight, I find my might,\nA soaring youth that soars, without the weight of night.\n\nIn vivid hues, I describe the world outside,\nA kaleidoscope of color, where hope does reside.\nBut then, the alarm of doubt begins to creep,\nA whispered warning, that maybe I'll not succeed.\n\nYet still, I know that in this gym of life I'll fight,\nFor every test is a chance, to ignite my inner light.\nNeither will I be held back, by fears that do reside,\nFor in the depths of my soul, a fire burns, and won't subside.\n\nI draw from ancient pipes, a wisdom that's been passed down,\nA joke of the ages, that the universe has worn a crown.\nIt's but a sample, of the secrets yet to come,\nA preview of the magic, that's hidden deep within the sum.\n\nAnd as I breathe in, this breath of life and air,\nI know that I am blessed, to be alive, and beyond compare.\nFor in this world of wonder, where darkness meets the sun,\nI find the strength to carry on, and have just begun.",
+      "generatedAt": "2026-12-18T15:26:55.433Z"
+    },
+    "keywords": [
+      {
+        "word": "wrist",
+        "slot": 483053251,
+        "source": "blockhash"
+      },
+      {
+        "word": "despair",
+        "slot": 483053251,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "measure",
+        "slot": 483053251,
+        "source": "transaction"
+      },
+      {
+        "word": "bless",
+        "slot": 483035251,
+        "source": "blockhash"
+      },
+      {
+        "word": "give",
+        "slot": 483035251,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "motor",
+        "slot": 483035251,
+        "source": "transaction"
+      },
+      {
+        "word": "flight",
+        "slot": 483017251,
+        "source": "blockhash"
+      },
+      {
+        "word": "youth",
+        "slot": 483017251,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "describe",
+        "slot": 483017251,
+        "source": "transaction"
+      },
+      {
+        "word": "alarm",
+        "slot": 482999251,
+        "source": "blockhash"
+      },
+      {
+        "word": "know",
+        "slot": 482999251,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "gym",
+        "slot": 482999251,
+        "source": "transaction"
+      },
+      {
+        "word": "neither",
+        "slot": 482981251,
+        "source": "blockhash"
+      },
+      {
+        "word": "pipe",
+        "slot": 482981251,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "joke",
+        "slot": 482981251,
+        "source": "transaction"
+      },
+      {
+        "word": "sample",
+        "slot": 482963251,
+        "source": "blockhash"
+      }
+    ],
+    "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n4xclmytvd2r",
+    "poemReady": true,
+    "keywordsCollected": 16,
+    "keywordsNeeded": 8
+  },
+  {
     "date": "2026-12-17",
     "poem": {
       "content": "In the dimly lit cellar, I sit alone at a weathered table,\nThe weight of a thousand midnights resting heavy on its frame,\nI've come to learn the secrets of this ancient wooden soul,\nThe stories etched upon its surface, a world of knowledge to unfold.\n\nRather than grasp, I listen, allowing the whispers to resound,\nA firm resolve in my heart, like the curve of a bowstring unbound,\nI close my eyes and breathe, the scent of age and dust filling my lungs,\nAnd from the silence, a grunt echoes – the growl of a restless song.\n\nFor I've come to know the truth of this place – a realm where dreams take flight,\nWhere shadows dance upon the walls and the blackness is a guiding light,\nBut like a tooth worn smooth by time, my heart has grown calloused and worn,\nAn amateur's mistake – to think I could ever leave this place undone.\n\nFlush with the memories of yesterday, I sit and stare into space,\nThe rhythm of the world above me a distant hum, a muffled, mournful pace,\nExistence is a fleeting thing – a whispered secret, lost in time,\nYet, in this dimly lit cellar, I find a strange, eerie peace that's mine.\n\nA tuna can, half-empty, sits on the table, a symbol of what's spent,\nA reminder that time is a limited resource, like a finite, burning light that's rented,\nI reach out and grasp it, feeling the cool metal against my palm,\nAnd for a moment, I'm transported to a world where every moment's a precious calm.\n\nBut like the switch that flips the lights, reality snaps back into place,\nAnd I'm left with the darkness, the stillness, the echoes of a forgotten space,\nMy chest heavy with the weight of time, I sit and stare into the night,\nA stranger in a familiar land, searching for a glimmer of hope, a guiding light.",
@@ -2692,99 +2785,6 @@
       }
     ],
     "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n2jmifncyt2o",
-    "poemReady": true,
-    "keywordsCollected": 16,
-    "keywordsNeeded": 8
-  },
-  {
-    "date": "2026-11-16",
-    "poem": {
-      "content": "In the opera's grand, velvet halls,\nA vintage blouse whispers secrets to all,\nA horse's gentle eyes, a sorrowful gaze,\nReflecting the grief that in hearts amaze.\n\nA mistake was made, a choice to regret,\nA path that wound, like a squirrel's nest,\nEmpty and bare, where love should reside,\nLeaving an infant's heart to wonder and hide.\n\nIn the media's glare, a false trail is laid,\nTo indicate a truth that's yet to be swayed,\nA vehicle of deceit, a chariot of pain,\nSupplies the world with a toxic refrain.\n\nBut there, in the silence, a voice is heard,\nA gentle whisper, a love that's yet unswayed,\nA supply of kindness, a river that flows,\nTo soothe the wounds, and calm the troubled souls.\n\nIn this vintage world, where hearts are on display,\nA squirrel's wisdom, a lesson to convey,\nTo glide through life, with a gentle, easy pace,\nTo let go of grief, and find a peaceful place.\n\nAnd so, like a horse, we must learn to roam,\nFree from the chains of a sorrowful home,\nTo swim against the tide, to find our way,\nTo indicate a love that's real, that's here to stay.\n\nIn the empty spaces, where grief once did reside,\nA new supply of hope, a love that will not subside,\nA blouse of silk, a gentle, soothing hue,\nA vintage heart, that's been renewed.",
-      "generatedAt": "2026-11-16T18:58:12.871Z"
-    },
-    "keywords": [
-      {
-        "word": "horse",
-        "slot": 470240376,
-        "source": "blockhash"
-      },
-      {
-        "word": "blouse",
-        "slot": 470240376,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "mistake",
-        "slot": 470240376,
-        "source": "transaction"
-      },
-      {
-        "word": "opera",
-        "slot": 470222376,
-        "source": "blockhash"
-      },
-      {
-        "word": "there",
-        "slot": 470222376,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "indicate",
-        "slot": 470222376,
-        "source": "transaction"
-      },
-      {
-        "word": "media",
-        "slot": 470204376,
-        "source": "blockhash"
-      },
-      {
-        "word": "vintage",
-        "slot": 470204376,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "glide",
-        "slot": 470204376,
-        "source": "transaction"
-      },
-      {
-        "word": "infant",
-        "slot": 470186376,
-        "source": "blockhash"
-      },
-      {
-        "word": "grief",
-        "slot": 470186376,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "swim",
-        "slot": 470186376,
-        "source": "transaction"
-      },
-      {
-        "word": "squirrel",
-        "slot": 470168376,
-        "source": "blockhash"
-      },
-      {
-        "word": "empty",
-        "slot": 470168376,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "vehicle",
-        "slot": 470168376,
-        "source": "transaction"
-      },
-      {
-        "word": "supply",
-        "slot": 470150376,
-        "source": "blockhash"
-      }
-    ],
-    "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n2h7hz6vsi2n",
     "poemReady": true,
     "keywordsCollected": 16,
     "keywordsNeeded": 8

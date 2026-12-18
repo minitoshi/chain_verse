@@ -1,92 +1,92 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "poem": {
-    "content": "In the dimly lit cellar, I sit alone at a weathered table,\nThe weight of a thousand midnights resting heavy on its frame,\nI've come to learn the secrets of this ancient wooden soul,\nThe stories etched upon its surface, a world of knowledge to unfold.\n\nRather than grasp, I listen, allowing the whispers to resound,\nA firm resolve in my heart, like the curve of a bowstring unbound,\nI close my eyes and breathe, the scent of age and dust filling my lungs,\nAnd from the silence, a grunt echoes – the growl of a restless song.\n\nFor I've come to know the truth of this place – a realm where dreams take flight,\nWhere shadows dance upon the walls and the blackness is a guiding light,\nBut like a tooth worn smooth by time, my heart has grown calloused and worn,\nAn amateur's mistake – to think I could ever leave this place undone.\n\nFlush with the memories of yesterday, I sit and stare into space,\nThe rhythm of the world above me a distant hum, a muffled, mournful pace,\nExistence is a fleeting thing – a whispered secret, lost in time,\nYet, in this dimly lit cellar, I find a strange, eerie peace that's mine.\n\nA tuna can, half-empty, sits on the table, a symbol of what's spent,\nA reminder that time is a limited resource, like a finite, burning light that's rented,\nI reach out and grasp it, feeling the cool metal against my palm,\nAnd for a moment, I'm transported to a world where every moment's a precious calm.\n\nBut like the switch that flips the lights, reality snaps back into place,\nAnd I'm left with the darkness, the stillness, the echoes of a forgotten space,\nMy chest heavy with the weight of time, I sit and stare into the night,\nA stranger in a familiar land, searching for a glimmer of hope, a guiding light.",
-    "generatedAt": "2026-12-17T15:27:08.482Z"
+    "content": "In whispered hours, where dawn's first light does creep,\nI find solace on my wrist, where time does keep.\nA secret heartbeat, pulsing strong and free,\nA reminder that despair's dark wings won't stay with me.\n\nIn measures of the night, I search for my way,\nA guiding force to bless the path I've strayed.\nI give myself the gift of every passing test,\nA challenge to face, and rise above the rest.\n\nLike a motor humming, life begins to thrive,\nA rhythm that awakens, and lifts me alive.\nI spread my wings, and in flight, I find my might,\nA soaring youth that soars, without the weight of night.\n\nIn vivid hues, I describe the world outside,\nA kaleidoscope of color, where hope does reside.\nBut then, the alarm of doubt begins to creep,\nA whispered warning, that maybe I'll not succeed.\n\nYet still, I know that in this gym of life I'll fight,\nFor every test is a chance, to ignite my inner light.\nNeither will I be held back, by fears that do reside,\nFor in the depths of my soul, a fire burns, and won't subside.\n\nI draw from ancient pipes, a wisdom that's been passed down,\nA joke of the ages, that the universe has worn a crown.\nIt's but a sample, of the secrets yet to come,\nA preview of the magic, that's hidden deep within the sum.\n\nAnd as I breathe in, this breath of life and air,\nI know that I am blessed, to be alive, and beyond compare.\nFor in this world of wonder, where darkness meets the sun,\nI find the strength to carry on, and have just begun.",
+    "generatedAt": "2026-12-18T15:26:55.433Z"
   },
   "keywords": [
     {
-      "word": "table",
-      "slot": 482655429,
+      "word": "wrist",
+      "slot": 483053251,
       "source": "blockhash"
     },
     {
-      "word": "learn",
-      "slot": 482655429,
+      "word": "despair",
+      "slot": 483053251,
       "source": "previousBlockhash"
     },
     {
-      "word": "rather",
-      "slot": 482655429,
+      "word": "measure",
+      "slot": 483053251,
       "source": "transaction"
     },
     {
-      "word": "firm",
-      "slot": 482637429,
+      "word": "bless",
+      "slot": 483035251,
       "source": "blockhash"
     },
     {
-      "word": "grunt",
-      "slot": 482637429,
+      "word": "give",
+      "slot": 483035251,
       "source": "previousBlockhash"
+    },
+    {
+      "word": "motor",
+      "slot": 483035251,
+      "source": "transaction"
+    },
+    {
+      "word": "flight",
+      "slot": 483017251,
+      "source": "blockhash"
+    },
+    {
+      "word": "youth",
+      "slot": 483017251,
+      "source": "previousBlockhash"
+    },
+    {
+      "word": "describe",
+      "slot": 483017251,
+      "source": "transaction"
+    },
+    {
+      "word": "alarm",
+      "slot": 482999251,
+      "source": "blockhash"
     },
     {
       "word": "know",
-      "slot": 482637429,
-      "source": "transaction"
-    },
-    {
-      "word": "black",
-      "slot": 482619429,
-      "source": "blockhash"
-    },
-    {
-      "word": "tooth",
-      "slot": 482619429,
+      "slot": 482999251,
       "source": "previousBlockhash"
     },
     {
-      "word": "amateur",
-      "slot": 482619429,
+      "word": "gym",
+      "slot": 482999251,
       "source": "transaction"
     },
     {
-      "word": "flush",
-      "slot": 482601429,
+      "word": "neither",
+      "slot": 482981251,
       "source": "blockhash"
     },
     {
-      "word": "curve",
-      "slot": 482601429,
+      "word": "pipe",
+      "slot": 482981251,
       "source": "previousBlockhash"
     },
     {
-      "word": "rhythm",
-      "slot": 482601429,
+      "word": "joke",
+      "slot": 482981251,
       "source": "transaction"
     },
     {
-      "word": "exist",
-      "slot": 482583429,
-      "source": "blockhash"
-    },
-    {
-      "word": "switch",
-      "slot": 482583429,
-      "source": "previousBlockhash"
-    },
-    {
-      "word": "chest",
-      "slot": 482583429,
-      "source": "transaction"
-    },
-    {
-      "word": "tuna",
-      "slot": 482565429,
+      "word": "sample",
+      "slot": 482963251,
       "source": "blockhash"
     }
   ],
-  "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n4us53isne2d",
+  "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n4xclmytvd2r",
   "poemReady": true,
   "keywordsCollected": 16,
   "keywordsNeeded": 8
