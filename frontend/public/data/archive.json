@@ -1,5 +1,98 @@
 [
   {
+    "date": "2026-12-20",
+    "poem": {
+      "content": "In twilight's hush, where shadows doth play,\nA mysterious figure slips away,\nThrough streets of stone, where ancient tales reside,\nTo a lone museum, where memories abide.\n\nIn hidden rooms, a secret art unfolds,\nOf delicate truffles, like mushrooms, old,\nForgotten relics of a bygone age,\nThat whisper Latin incantations in a secret stage.\n\nBehind a tattered curtain, whispers shared,\nAmidst whispers of a great love, now impaired,\nA summer's day, where sunbeams danced with glee,\nNow dim and distant, as a faded memory.\n\nA dial's click, like heartbeats, measured time,\nEach precious moment, in an endless rhyme.\nA sibling's voice, like an echo, still did sound,\nAs they slam the door, leaving me profound.\n\nLike a candy box, their smiles once did lie,\nTempting the senses, with sweetness passing by,\nNow shattered dreams, a hollow candy shell,\nA reminder of what's lost, forever to compel.\n\nThrough forgotten episodes, memories doth stray,\nAnd in the silence, I'm left to carry the weight,\nFor in the stillness, I found what's true,\nA love so great, it can break and renew.\n\nI'll hire the wind, to scatter away the pain,\nAnd as it disappears, I'll find my heart again,\nAnd though it's fragile, it's mine to carry on,\nAnd when the dawn comes, it will shine like a golden sun.",
+      "generatedAt": "2026-12-20T14:55:05.031Z"
+    },
+    "keywords": [
+      {
+        "word": "museum",
+        "slot": 483842070,
+        "source": "blockhash"
+      },
+      {
+        "word": "mushroom",
+        "slot": 483842070,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "latin",
+        "slot": 483842070,
+        "source": "transaction"
+      },
+      {
+        "word": "curtain",
+        "slot": 483824070,
+        "source": "blockhash"
+      },
+      {
+        "word": "summer",
+        "slot": 483824070,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "dial",
+        "slot": 483824070,
+        "source": "transaction"
+      },
+      {
+        "word": "slam",
+        "slot": 483806070,
+        "source": "blockhash"
+      },
+      {
+        "word": "kit",
+        "slot": 483806070,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "candy",
+        "slot": 483806070,
+        "source": "transaction"
+      },
+      {
+        "word": "hire",
+        "slot": 483788070,
+        "source": "blockhash"
+      },
+      {
+        "word": "great",
+        "slot": 483788070,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "sibling",
+        "slot": 483788070,
+        "source": "transaction"
+      },
+      {
+        "word": "found",
+        "slot": 483770070,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "remind",
+        "slot": 483770070,
+        "source": "transaction"
+      },
+      {
+        "word": "episode",
+        "slot": 483752070,
+        "source": "blockhash"
+      },
+      {
+        "word": "carry",
+        "slot": 483752070,
+        "source": "previousBlockhash"
+      }
+    ],
+    "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n54bqknkjr2n",
+    "poemReady": true,
+    "keywordsCollected": 16,
+    "keywordsNeeded": 8
+  },
+  {
     "date": "2026-12-19",
     "poem": {
       "content": "In twilight's hush, where shadows curve and sway,\nI walk the aisle of love, where hearts are made.\nThe blind moon rises, a silver glow,\nA beacon guiding me, to a place to call my own.\n\nBehind a fence of memories, I used to reside,\nA property of the past, where love and sorrow abide.\nBut now I exit the cage, that held me tight,\nAnd step into the light, where freedom takes flight.\n\nIn this new landscape, three paths unfold,\nEach one beckoning me, with secrets yet untold.\nThe curve of a smile, the giggle of a friend,\nA symphony of joy, that never ends.\n\nI dance through the arch, of a doorway so bright,\nWhere love and laughter merge, in a beautiful sight.\nBut then I see a punch, of sorrow in the air,\nA reminder that life, can be cruel and unfair.\n\nIn the silence, I correct the past,\nAnd find solace in the present, at last.\nFor love, it is a body, that can be broken and worn,\nBut still it can heal, and rise again, reborn.\n\nThrough the window of my soul, I see a love so true,\nA reflection of what's real, and what I hold anew.\nIn this moment, all seems right,\nAs I arrange the pieces, of my heart and my life tonight.",
@@ -2692,99 +2785,6 @@
       }
     ],
     "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n2omse2fof2n",
-    "poemReady": true,
-    "keywordsCollected": 16,
-    "keywordsNeeded": 8
-  },
-  {
-    "date": "2026-11-18",
-    "poem": {
-      "content": "In a nation blind to its own plight,\nWhere hope's a lottery, and few ignite,\nThe spark that guides us through the darkest night,\nWe search for a stable hand to hold tight.\nA general whisper of a better way,\nEchoes through the land, yet fades away.\n\nIn alleys worn, where unknown faces roam,\nThe city's pulse beats strong, a melancholy tone,\nWhere only the strong can afford to call it home,\nThe rest are shadows, mere silhouettes of stone.\n\nIn abandoned lots, a skull stands tall,\nA symbol of the lives that did not flourish at all,\nA bullet marks the spot, a reminder of the past,\nA legacy of pain, forever cast.\nBut still we hold on, a thread of love that lasts,\nA popular anthem, sung in hope's thin grasp.\n\nIn hooded crowds, we find a silent scream,\nA plea to listen, to hear the heart's deep dream,\nTo speak the truth, though fear may silence us in sleep,\nAnd hold on tight to life, as it begins to creep.\n\nA sock lost in the wash, a symbol of the way,\nWe lose ourselves, in the chaos of the day,\nA glove, a symbol of protection, cast aside,\nA reminder of the mercy we often cannot provide.\n\nIn a world driven by profit, where our souls are sold,\nWe must find a glimmer of hope, before we grow old.",
-      "generatedAt": "2026-11-18T17:38:01.406Z"
-    },
-    "keywords": [
-      {
-        "word": "nation",
-        "slot": 471020610,
-        "source": "blockhash"
-      },
-      {
-        "word": "lottery",
-        "slot": 471020610,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "stable",
-        "slot": 471020610,
-        "source": "transaction"
-      },
-      {
-        "word": "general",
-        "slot": 471002610,
-        "source": "blockhash"
-      },
-      {
-        "word": "unknown",
-        "slot": 471002610,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "afford",
-        "slot": 471002610,
-        "source": "transaction"
-      },
-      {
-        "word": "skull",
-        "slot": 470984610,
-        "source": "blockhash"
-      },
-      {
-        "word": "bullet",
-        "slot": 470984610,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "popular",
-        "slot": 470984610,
-        "source": "transaction"
-      },
-      {
-        "word": "speak",
-        "slot": 470966610,
-        "source": "blockhash"
-      },
-      {
-        "word": "life",
-        "slot": 470966610,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "sock",
-        "slot": 470966610,
-        "source": "transaction"
-      },
-      {
-        "word": "mercy",
-        "slot": 470948610,
-        "source": "blockhash"
-      },
-      {
-        "word": "hood",
-        "slot": 470948610,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "profit",
-        "slot": 470948610,
-        "source": "transaction"
-      },
-      {
-        "word": "glove",
-        "slot": 470930610,
-        "source": "blockhash"
-      }
-    ],
-    "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n2m3whgcyk2n",
     "poemReady": true,
     "keywordsCollected": 16,
     "keywordsNeeded": 8
