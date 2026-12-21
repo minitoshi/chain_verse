@@ -1,5 +1,98 @@
 [
   {
+    "date": "2026-12-21",
+    "poem": {
+      "content": "On the beach, where sunbeams dance and play,\nA chat with the waves, in a soothing way.\nThis moment's peace, a treasure to draw,\nA fleeting calm, before the day's dark draw.\n\nThe knife of time cuts through, with each passing hour,\nLeaving scars, like the waves' gentle power.\nThe flavor of salt and seaweed, a taste so fine,\nA wish to stay, in this serene design.\n\nBut like a bonus, the tide retreats to the shore,\nLeaving behind, a treasure to explore.\nIn the vault of memories, a secret's stored,\nA story of love, that I've yet to adore.\n\nI stand with elbow deep, in the ocean's sway,\nLearning to let go, with each wave's gentle way.\nThe virus of doubt, that once consumed my soul,\nIs washed away, like the foam on the shore's role.\n\nIn the aisle of freedom, I find my way,\nA path unwinding, to a brighter day.\nThe liberty to roam, to explore and to see,\nA world of wonder, waiting there for me.\n\nThe deposit of love, that's been made in my heart,\nA treasure to cherish, a work of art.\nA nice surprise, a gift from above,\nA reminder to live, in this endless love.",
+      "generatedAt": "2026-12-21T18:16:59.599Z"
+    },
+    "keywords": [
+      {
+        "word": "beach",
+        "slot": 484297395,
+        "source": "blockhash"
+      },
+      {
+        "word": "chat",
+        "slot": 484297395,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "this",
+        "slot": 484297395,
+        "source": "transaction"
+      },
+      {
+        "word": "draw",
+        "slot": 484279395,
+        "source": "blockhash"
+      },
+      {
+        "word": "knife",
+        "slot": 484279395,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "flavor",
+        "slot": 484279395,
+        "source": "transaction"
+      },
+      {
+        "word": "wish",
+        "slot": 484261395,
+        "source": "blockhash"
+      },
+      {
+        "word": "bonus",
+        "slot": 484261395,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "vault",
+        "slot": 484261395,
+        "source": "transaction"
+      },
+      {
+        "word": "elbow",
+        "slot": 484243395,
+        "source": "blockhash"
+      },
+      {
+        "word": "learn",
+        "slot": 484243395,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "liberty",
+        "slot": 484243395,
+        "source": "transaction"
+      },
+      {
+        "word": "virus",
+        "slot": 484225395,
+        "source": "blockhash"
+      },
+      {
+        "word": "aisle",
+        "slot": 484225395,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "nice",
+        "slot": 484225395,
+        "source": "transaction"
+      },
+      {
+        "word": "deposit",
+        "slot": 484207395,
+        "source": "blockhash"
+      }
+    ],
+    "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n575ijxe7s2c",
+    "poemReady": true,
+    "keywordsCollected": 16,
+    "keywordsNeeded": 8
+  },
+  {
     "date": "2026-12-20",
     "poem": {
       "content": "In twilight's hush, where shadows doth play,\nA mysterious figure slips away,\nThrough streets of stone, where ancient tales reside,\nTo a lone museum, where memories abide.\n\nIn hidden rooms, a secret art unfolds,\nOf delicate truffles, like mushrooms, old,\nForgotten relics of a bygone age,\nThat whisper Latin incantations in a secret stage.\n\nBehind a tattered curtain, whispers shared,\nAmidst whispers of a great love, now impaired,\nA summer's day, where sunbeams danced with glee,\nNow dim and distant, as a faded memory.\n\nA dial's click, like heartbeats, measured time,\nEach precious moment, in an endless rhyme.\nA sibling's voice, like an echo, still did sound,\nAs they slam the door, leaving me profound.\n\nLike a candy box, their smiles once did lie,\nTempting the senses, with sweetness passing by,\nNow shattered dreams, a hollow candy shell,\nA reminder of what's lost, forever to compel.\n\nThrough forgotten episodes, memories doth stray,\nAnd in the silence, I'm left to carry the weight,\nFor in the stillness, I found what's true,\nA love so great, it can break and renew.\n\nI'll hire the wind, to scatter away the pain,\nAnd as it disappears, I'll find my heart again,\nAnd though it's fragile, it's mine to carry on,\nAnd when the dawn comes, it will shine like a golden sun.",
@@ -2692,99 +2785,6 @@
       }
     ],
     "blueskyUri": null,
-    "poemReady": true,
-    "keywordsCollected": 16,
-    "keywordsNeeded": 8
-  },
-  {
-    "date": "2026-11-19",
-    "poem": {
-      "content": "In twilight's hush, where timber forests sway,\nA secret domain, where ancient wisdom stays,\nA place where skill and sauce entwine, like vines,\nAnd the pulse of progress beats, a steady, thrumming chime.\n\nHere, the cook of fate stirs the marinades of time,\nAdding flavor to the spoil of yesterday's crime,\nA suit of armor, forged in the fire's flame,\nProtects the heart of the team, where love and trust remain.\n\nIn this sacred space, the wire of doubt is cut,\nAnd the blind spots of the past are left to rust,\nThe tool of reason sharpens, like a scalpel's edge,\nTo cut through the dirt of ignorance, and the darkness of the ledge.\n\nThe marine breeze whispers secrets, of a world unseen,\nWhere the skill of the craft is woven, like a tapestry so fine and serene,\nThe sauce of passion flows, like a river's stream,\nNourishing the soil of dreams, where the heart's deepest longings beam.\n\nIn this domain of the soul, the flame of courage burns,\nA beacon in the darkness, where the heart's deepest fears learn,\nTo leave the past behind, like a withered leaf, that's lost its prime,\nAnd find the strength to rise, like a phoenix, from the ashes of the crime.\n\nThe team of visionaries, with hearts full of fire and light,\nMarch forward, into the unknown, with the sauce of hope in sight,\nTheir skill and craft, a shield of protection, against the spoil of doubt,\nA suit of armor, forged in the fire of the heart, without a single rout.",
-      "generatedAt": "2026-11-19T17:45:17.353Z"
-    },
-    "keywords": [
-      {
-        "word": "spoil",
-        "slot": 471423991,
-        "source": "blockhash"
-      },
-      {
-        "word": "suit",
-        "slot": 471423991,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "sauce",
-        "slot": 471423991,
-        "source": "transaction"
-      },
-      {
-        "word": "cook",
-        "slot": 471405991,
-        "source": "blockhash"
-      },
-      {
-        "word": "domain",
-        "slot": 471405991,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "skill",
-        "slot": 471405991,
-        "source": "transaction"
-      },
-      {
-        "word": "flame",
-        "slot": 471387991,
-        "source": "blockhash"
-      },
-      {
-        "word": "timber",
-        "slot": 471387991,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "team",
-        "slot": 471387991,
-        "source": "transaction"
-      },
-      {
-        "word": "leave",
-        "slot": 471369991,
-        "source": "blockhash"
-      },
-      {
-        "word": "blind",
-        "slot": 471369991,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "pulse",
-        "slot": 471369991,
-        "source": "transaction"
-      },
-      {
-        "word": "tool",
-        "slot": 471351991,
-        "source": "blockhash"
-      },
-      {
-        "word": "dirt",
-        "slot": 471351991,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "wire",
-        "slot": 471351991,
-        "source": "transaction"
-      },
-      {
-        "word": "marine",
-        "slot": 471333991,
-        "source": "blockhash"
-      }
-    ],
-    "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n2omse2fof2n",
     "poemReady": true,
     "keywordsCollected": 16,
     "keywordsNeeded": 8
