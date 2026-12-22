@@ -1,92 +1,92 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "poem": {
-    "content": "On the beach, where sunbeams dance and play,\nA chat with the waves, in a soothing way.\nThis moment's peace, a treasure to draw,\nA fleeting calm, before the day's dark draw.\n\nThe knife of time cuts through, with each passing hour,\nLeaving scars, like the waves' gentle power.\nThe flavor of salt and seaweed, a taste so fine,\nA wish to stay, in this serene design.\n\nBut like a bonus, the tide retreats to the shore,\nLeaving behind, a treasure to explore.\nIn the vault of memories, a secret's stored,\nA story of love, that I've yet to adore.\n\nI stand with elbow deep, in the ocean's sway,\nLearning to let go, with each wave's gentle way.\nThe virus of doubt, that once consumed my soul,\nIs washed away, like the foam on the shore's role.\n\nIn the aisle of freedom, I find my way,\nA path unwinding, to a brighter day.\nThe liberty to roam, to explore and to see,\nA world of wonder, waiting there for me.\n\nThe deposit of love, that's been made in my heart,\nA treasure to cherish, a work of art.\nA nice surprise, a gift from above,\nA reminder to live, in this endless love.",
-    "generatedAt": "2026-12-21T18:16:59.599Z"
+    "content": "In the depths of a maze, where shadows play,\nA trigger whispers secrets, come what may.\nA noble heart, with a patient pace,\nSteps forward, into a uncertain space.\n\nLike a soap that cleanses and anoints,\nThe mechanic's hands, with precision, anoints\nThe delicate balance, of a scale so fine,\nWhere every gesture, is a calculated design.\n\nWith an eyebrow raised, in curiosity and wit,\nI watch the group, as they navigate the pit.\nTheir steps, like a script, so carefully planned,\nYet, in the labyrinth, no clear path is hand.\n\nBut still they move, with a determined stride,\nThrough the twists and turns, where fears reside.\nFor in this journey, they seek to acquire,\nA truth, a wisdom, that sets their souls on fire.\n\nLike a trumpet's call, that echoes through the night,\nTheir hearts resound, with a noble, courageous light.\nA step, a gesture, and the path begins to clear,\nAs they rise above, the doubts and the fear.\n\nAnd when the journey ends, and the maze is left behind,\nA slab of stone, marks the passage, of their noble mind.\nFor in the depths, they found, a wisdom rare and true,\nAnd emerged, with hearts, now strong, and spirits anew.",
+    "generatedAt": "2026-12-22T16:15:38.151Z"
   },
   "keywords": [
     {
-      "word": "beach",
-      "slot": 484297395,
+      "word": "trigger",
+      "slot": 484662713,
       "source": "blockhash"
     },
     {
-      "word": "chat",
-      "slot": 484297395,
+      "word": "scale",
+      "slot": 484662713,
       "source": "previousBlockhash"
     },
     {
-      "word": "this",
-      "slot": 484297395,
+      "word": "mechanic",
+      "slot": 484662713,
       "source": "transaction"
     },
     {
-      "word": "draw",
-      "slot": 484279395,
+      "word": "eyebrow",
+      "slot": 484644713,
       "source": "blockhash"
     },
     {
-      "word": "knife",
-      "slot": 484279395,
+      "word": "acquire",
+      "slot": 484644713,
       "source": "previousBlockhash"
     },
     {
-      "word": "flavor",
-      "slot": 484279395,
+      "word": "section",
+      "slot": 484644713,
       "source": "transaction"
     },
     {
-      "word": "wish",
-      "slot": 484261395,
+      "word": "soap",
+      "slot": 484626713,
       "source": "blockhash"
     },
     {
-      "word": "bonus",
-      "slot": 484261395,
+      "word": "maze",
+      "slot": 484626713,
       "source": "previousBlockhash"
     },
     {
-      "word": "vault",
-      "slot": 484261395,
+      "word": "noble",
+      "slot": 484626713,
       "source": "transaction"
     },
     {
-      "word": "elbow",
-      "slot": 484243395,
+      "word": "group",
+      "slot": 484608713,
       "source": "blockhash"
     },
     {
-      "word": "learn",
-      "slot": 484243395,
+      "word": "step",
+      "slot": 484608713,
       "source": "previousBlockhash"
     },
     {
-      "word": "liberty",
-      "slot": 484243395,
+      "word": "trumpet",
+      "slot": 484608713,
       "source": "transaction"
     },
     {
-      "word": "virus",
-      "slot": 484225395,
+      "word": "patient",
+      "slot": 484590713,
       "source": "blockhash"
     },
     {
-      "word": "aisle",
-      "slot": 484225395,
+      "word": "script",
+      "slot": 484590713,
       "source": "previousBlockhash"
     },
     {
-      "word": "nice",
-      "slot": 484225395,
+      "word": "slab",
+      "slot": 484590713,
       "source": "transaction"
     },
     {
-      "word": "deposit",
-      "slot": 484207395,
+      "word": "gesture",
+      "slot": 484572713,
       "source": "blockhash"
     }
   ],
-  "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n575ijxe7s2c",
+  "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n5bh6gtqgv2r",
   "poemReady": true,
   "keywordsCollected": 16,
   "keywordsNeeded": 8
