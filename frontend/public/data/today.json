@@ -1,92 +1,92 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "poem": {
-    "content": "In the depths of a maze, where shadows play,\nA trigger whispers secrets, come what may.\nA noble heart, with a patient pace,\nSteps forward, into a uncertain space.\n\nLike a soap that cleanses and anoints,\nThe mechanic's hands, with precision, anoints\nThe delicate balance, of a scale so fine,\nWhere every gesture, is a calculated design.\n\nWith an eyebrow raised, in curiosity and wit,\nI watch the group, as they navigate the pit.\nTheir steps, like a script, so carefully planned,\nYet, in the labyrinth, no clear path is hand.\n\nBut still they move, with a determined stride,\nThrough the twists and turns, where fears reside.\nFor in this journey, they seek to acquire,\nA truth, a wisdom, that sets their souls on fire.\n\nLike a trumpet's call, that echoes through the night,\nTheir hearts resound, with a noble, courageous light.\nA step, a gesture, and the path begins to clear,\nAs they rise above, the doubts and the fear.\n\nAnd when the journey ends, and the maze is left behind,\nA slab of stone, marks the passage, of their noble mind.\nFor in the depths, they found, a wisdom rare and true,\nAnd emerged, with hearts, now strong, and spirits anew.",
-    "generatedAt": "2026-12-22T16:15:38.151Z"
+    "content": "On the olive-lined horizon, I stand \nA lone figure, in a world so grand \nThe ranch lies before me, a canvas so wide \nA cradle for dreams, where I once would reside \n\nIn the ancient hills, roses bloom and fade \nA symbol of hope, in a world often dismayed \nTheir petals red as my heart, beating with pain \nUnhappy memories, like a camera's lingering stain \n\nI try to start anew, to shatter the chain \nThat binds me to sorrow, to break free from the pain \nBut the doctor's diagnosis, a harsh reality's might \nLeaves me crippled, with a leg that's lost its light \n\nIn the zone of denial, I wander lost and free \nRefusing to admit, the truth that's staring at me \nBut the fiber of my soul, begins to break apart \nAs the weight of my secrets, begins to tear at my heart \n\nA rose in the olive grove, a fragile, tender thing \nReminds me of life's beauty, of love that makes me sing \nBut it's hard to cherish, when the world's harsh words deny \nThe truth I hold within, and the love I've left to die \n\nYet still I hold on, to the hope that's yet to be \nA slogan that resonates, in the depths of me \nOf a world where love conquers, and heartache is undone \nWhere the immense beauty, of life's tapestry is just begun \n\nIn this zone of transformation, I start to mend \nTo heal the wounds of my past, to let love be my friend .",
+    "generatedAt": "2026-12-23T16:02:41.968Z"
   },
   "keywords": [
     {
-      "word": "trigger",
-      "slot": 484662713,
+      "word": "olive",
+      "slot": 485058070,
       "source": "blockhash"
     },
     {
-      "word": "scale",
-      "slot": 484662713,
+      "word": "rose",
+      "slot": 485058070,
       "source": "previousBlockhash"
     },
     {
-      "word": "mechanic",
-      "slot": 484662713,
+      "word": "ranch",
+      "slot": 485058070,
       "source": "transaction"
     },
     {
-      "word": "eyebrow",
-      "slot": 484644713,
+      "word": "cradle",
+      "slot": 485040070,
       "source": "blockhash"
     },
     {
-      "word": "acquire",
-      "slot": 484644713,
+      "word": "ancient",
+      "slot": 485040070,
       "source": "previousBlockhash"
     },
     {
-      "word": "section",
-      "slot": 484644713,
+      "word": "start",
+      "slot": 485040070,
       "source": "transaction"
     },
     {
-      "word": "soap",
-      "slot": 484626713,
+      "word": "leg",
+      "slot": 485022070,
       "source": "blockhash"
     },
     {
-      "word": "maze",
-      "slot": 484626713,
+      "word": "doctor",
+      "slot": 485022070,
       "source": "previousBlockhash"
     },
     {
-      "word": "noble",
-      "slot": 484626713,
+      "word": "unhappy",
+      "slot": 485022070,
       "source": "transaction"
     },
     {
-      "word": "group",
-      "slot": 484608713,
+      "word": "fiber",
+      "slot": 485004070,
       "source": "blockhash"
     },
     {
-      "word": "step",
-      "slot": 484608713,
+      "word": "camera",
+      "slot": 485004070,
+      "source": "transaction"
+    },
+    {
+      "word": "subject",
+      "slot": 484986070,
+      "source": "blockhash"
+    },
+    {
+      "word": "slogan",
+      "slot": 484986070,
       "source": "previousBlockhash"
     },
     {
-      "word": "trumpet",
-      "slot": 484608713,
+      "word": "zone",
+      "slot": 484986070,
       "source": "transaction"
     },
     {
-      "word": "patient",
-      "slot": 484590713,
+      "word": "immense",
+      "slot": 484968070,
       "source": "blockhash"
     },
     {
-      "word": "script",
-      "slot": 484590713,
+      "word": "deny",
+      "slot": 484968070,
       "source": "previousBlockhash"
-    },
-    {
-      "word": "slab",
-      "slot": 484590713,
-      "source": "transaction"
-    },
-    {
-      "word": "gesture",
-      "slot": 484572713,
-      "source": "blockhash"
     }
   ],
-  "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n5bh6gtqgv2r",
+  "blueskyUri": null,
   "poemReady": true,
   "keywordsCollected": 16,
   "keywordsNeeded": 8
