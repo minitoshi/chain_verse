@@ -1,5 +1,98 @@
 [
   {
+    "date": "2026-12-24",
+    "poem": {
+      "content": "In twilight's hush, where creek waters flow,\nA lonely man stood, his heart as low,\nLike a tool worn by seasons, worn and grey,\nHe yearned for romance, to drive the shadows away.\n\n Memories of love danced, like autumn leaves,\nFresh as the dawn, a fleeting breeze,\nBulked up in dreams, a treasure rare,\nBut now, like a sausage left, forgotten, there.\n\nAn elder's smile, a guiding light,\nHad long since faded, lost in endless night,\nThe door of hope, once slightly ajar,\nWas now a barrier, locking secrets, hidden like a star.\n\nA squirrel's gentle chatter, a soothing sound,\nFailed to calm his soul, for heartache had bound,\nTo this place, where once love bloomed with ease,\nNow, like tobacco smoke, lingered, causing unease.\n\nA flame, like embers, flickered on the stove,\nA reminder of warmth, now, forever to love,\nSimilar scenes, played out, like a recurring refrain,\nA battle within, to reignite the heart's deep pain.\n\nYet, in this desolate landscape, a glimmer remained,\nOf love's sweet fragrance, an essence, unafraid,\nFor in the darkness, a spark still glowed like a coal,\nA reminder of memories that would forever unfold.",
+      "generatedAt": "2026-12-24T15:58:20.839Z"
+    },
+    "keywords": [
+      {
+        "word": "romance",
+        "slot": 485456054,
+        "source": "blockhash"
+      },
+      {
+        "word": "fresh",
+        "slot": 485456054,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "bulk",
+        "slot": 485456054,
+        "source": "transaction"
+      },
+      {
+        "word": "tool",
+        "slot": 485438054,
+        "source": "blockhash"
+      },
+      {
+        "word": "squirrel",
+        "slot": 485438054,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "elder",
+        "slot": 485438054,
+        "source": "transaction"
+      },
+      {
+        "word": "door",
+        "slot": 485420054,
+        "source": "blockhash"
+      },
+      {
+        "word": "creek",
+        "slot": 485420054,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "similar",
+        "slot": 485420054,
+        "source": "transaction"
+      },
+      {
+        "word": "man",
+        "slot": 485402054,
+        "source": "blockhash"
+      },
+      {
+        "word": "sausage",
+        "slot": 485402054,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "stove",
+        "slot": 485402054,
+        "source": "transaction"
+      },
+      {
+        "word": "lonely",
+        "slot": 485384054,
+        "source": "blockhash"
+      },
+      {
+        "word": "tobacco",
+        "slot": 485384054,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "flame",
+        "slot": 485384054,
+        "source": "transaction"
+      },
+      {
+        "word": "battle",
+        "slot": 485366054,
+        "source": "blockhash"
+      }
+    ],
+    "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n5gh5eirka2v",
+    "poemReady": true,
+    "keywordsCollected": 16,
+    "keywordsNeeded": 8
+  },
+  {
     "date": "2026-12-23",
     "poem": {
       "content": "On the olive-lined horizon, I stand \nA lone figure, in a world so grand \nThe ranch lies before me, a canvas so wide \nA cradle for dreams, where I once would reside \n\nIn the ancient hills, roses bloom and fade \nA symbol of hope, in a world often dismayed \nTheir petals red as my heart, beating with pain \nUnhappy memories, like a camera's lingering stain \n\nI try to start anew, to shatter the chain \nThat binds me to sorrow, to break free from the pain \nBut the doctor's diagnosis, a harsh reality's might \nLeaves me crippled, with a leg that's lost its light \n\nIn the zone of denial, I wander lost and free \nRefusing to admit, the truth that's staring at me \nBut the fiber of my soul, begins to break apart \nAs the weight of my secrets, begins to tear at my heart \n\nA rose in the olive grove, a fragile, tender thing \nReminds me of life's beauty, of love that makes me sing \nBut it's hard to cherish, when the world's harsh words deny \nThe truth I hold within, and the love I've left to die \n\nYet still I hold on, to the hope that's yet to be \nA slogan that resonates, in the depths of me \nOf a world where love conquers, and heartache is undone \nWhere the immense beauty, of life's tapestry is just begun \n\nIn this zone of transformation, I start to mend \nTo heal the wounds of my past, to let love be my friend .",
@@ -2692,99 +2785,6 @@
       }
     ],
     "blueskyUri": null,
-    "poemReady": true,
-    "keywordsCollected": 16,
-    "keywordsNeeded": 8
-  },
-  {
-    "date": "2026-11-22",
-    "poem": {
-      "content": "On the horizon, a sail unfurls,\nA canvas of wind and waves that whirl,\nA pirate's quest for treasure and lore,\nWhere culture meets the open floor,\nA battleground of dreams and desire,\nWhere evidence of the past does conspire.\n\nIn this realm of digital delight,\nA marketplace of online exchange takes flight,\nWhere errors are made, and rules are bent,\nAnd horror lurks within each unguarded bent,\nA world of artistry and digital might,\nWhere a pig of a transaction takes flight.\n\nBut beneath the surface, a sadness creeps,\nA sense of despair, where hearts do weep,\nFor in this world of ones and zeroes cold,\nA battle rages, young and old,\nWhere clean code is the key to the throne,\nAnd the artwork of the digital dawn is shown.\n\nBut as the sun sets on this digital sea,\nA new dawn breaks, and error is set free,\nThe sail is raised, and emerge we do,\nInto a world of beauty, pure and true,\nWhere culture and art collide in sweet design,\nAnd evidence of the past is left behind.\n\nIn this strange new world, where horror and fright,\nGive way to joy and clean delight,\nThe online marketplace takes to the air,\nA realm of wonder, beyond compare.",
-      "generatedAt": "2026-11-22T16:43:35.661Z"
-    },
-    "keywords": [
-      {
-        "word": "evidence",
-        "slot": 472611994,
-        "source": "blockhash"
-      },
-      {
-        "word": "culture",
-        "slot": 472611994,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "sail",
-        "slot": 472611994,
-        "source": "transaction"
-      },
-      {
-        "word": "sadness",
-        "slot": 472593994,
-        "source": "blockhash"
-      },
-      {
-        "word": "floor",
-        "slot": 472593994,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "horror",
-        "slot": 472593994,
-        "source": "transaction"
-      },
-      {
-        "word": "error",
-        "slot": 472575994,
-        "source": "blockhash"
-      },
-      {
-        "word": "emerge",
-        "slot": 472575994,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "clean",
-        "slot": 472575994,
-        "source": "transaction"
-      },
-      {
-        "word": "exchange",
-        "slot": 472557994,
-        "source": "blockhash"
-      },
-      {
-        "word": "rule",
-        "slot": 472557994,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "battle",
-        "slot": 472557994,
-        "source": "transaction"
-      },
-      {
-        "word": "turn",
-        "slot": 472539994,
-        "source": "blockhash"
-      },
-      {
-        "word": "artwork",
-        "slot": 472539994,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "pig",
-        "slot": 472539994,
-        "source": "transaction"
-      },
-      {
-        "word": "online",
-        "slot": 472521994,
-        "source": "blockhash"
-      }
-    ],
-    "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n2w2qsxhlk2d",
     "poemReady": true,
     "keywordsCollected": 16,
     "keywordsNeeded": 8
