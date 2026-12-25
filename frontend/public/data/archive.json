@@ -1,5 +1,98 @@
 [
   {
+    "date": "2026-12-25",
+    "poem": {
+      "content": "In a bleak landscape of digital dreams,\nA motor hums, its beat a solemn theme.\nA pelican soars, a majestic sight,\nAbove the code, where blame and faults take flight.\n\nIn this cyber realm, a cube of steel,\nA fortress stands, where hearts and data reveal.\nA fit and nimble hand, a doctor so grand,\nTends to the system, with a steady hand.\n\nA venture bold, a journey starts anew,\nThrough endless expanses, where connections accrue.\nA wide and wondrous field, of possibilities lies,\nWhere middle ground dissolves, and hope arrives.\n\nA letter from the past, a missive so rare,\nEchoes through the void, a whispered prayer.\nSay what you must, to the silence of the night,\nAnd hope that your words, will bring a gentle light.\n\nBut darkness gathers, like a stormy sea,\nAnd flat and barren lands, stretch out to me.\nYet still we venture, through the black and endless night,\nSeeking a guiding star, to illuminate our plight.\n\nThe pelican watches, with wise and knowing eyes,\nAs we trip and stumble, through the trials and sighs.\nAnd though we blame, ourselves and the universe too,\nWe rise again, our motor beating strong and true.",
+      "generatedAt": "2026-12-25T16:01:32.030Z"
+    },
+    "keywords": [
+      {
+        "word": "blame",
+        "slot": 485856258,
+        "source": "blockhash"
+      },
+      {
+        "word": "bleak",
+        "slot": 485856258,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "motor",
+        "slot": 485856258,
+        "source": "transaction"
+      },
+      {
+        "word": "pelican",
+        "slot": 485838258,
+        "source": "blockhash"
+      },
+      {
+        "word": "fit",
+        "slot": 485838258,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "venture",
+        "slot": 485838258,
+        "source": "transaction"
+      },
+      {
+        "word": "cube",
+        "slot": 485820258,
+        "source": "blockhash"
+      },
+      {
+        "word": "trip",
+        "slot": 485820258,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "wide",
+        "slot": 485820258,
+        "source": "transaction"
+      },
+      {
+        "word": "letter",
+        "slot": 485802258,
+        "source": "blockhash"
+      },
+      {
+        "word": "say",
+        "slot": 485802258,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "flat",
+        "slot": 485802258,
+        "source": "transaction"
+      },
+      {
+        "word": "doctor",
+        "slot": 485784258,
+        "source": "blockhash"
+      },
+      {
+        "word": "field",
+        "slot": 485784258,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "endless",
+        "slot": 485784258,
+        "source": "transaction"
+      },
+      {
+        "word": "middle",
+        "slot": 485766258,
+        "source": "blockhash"
+      }
+    ],
+    "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n5ixrya4k42h",
+    "poemReady": true,
+    "keywordsCollected": 16,
+    "keywordsNeeded": 8
+  },
+  {
     "date": "2026-12-24",
     "poem": {
       "content": "In twilight's hush, where creek waters flow,\nA lonely man stood, his heart as low,\nLike a tool worn by seasons, worn and grey,\nHe yearned for romance, to drive the shadows away.\n\n Memories of love danced, like autumn leaves,\nFresh as the dawn, a fleeting breeze,\nBulked up in dreams, a treasure rare,\nBut now, like a sausage left, forgotten, there.\n\nAn elder's smile, a guiding light,\nHad long since faded, lost in endless night,\nThe door of hope, once slightly ajar,\nWas now a barrier, locking secrets, hidden like a star.\n\nA squirrel's gentle chatter, a soothing sound,\nFailed to calm his soul, for heartache had bound,\nTo this place, where once love bloomed with ease,\nNow, like tobacco smoke, lingered, causing unease.\n\nA flame, like embers, flickered on the stove,\nA reminder of warmth, now, forever to love,\nSimilar scenes, played out, like a recurring refrain,\nA battle within, to reignite the heart's deep pain.\n\nYet, in this desolate landscape, a glimmer remained,\nOf love's sweet fragrance, an essence, unafraid,\nFor in the darkness, a spark still glowed like a coal,\nA reminder of memories that would forever unfold.",
@@ -2692,99 +2785,6 @@
       }
     ],
     "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n33fs6eksd2n",
-    "poemReady": true,
-    "keywordsCollected": 16,
-    "keywordsNeeded": 8
-  },
-  {
-    "date": "2026-11-23",
-    "poem": {
-      "content": "In summer's heat, where vibrant streets thrive\nA royal scheme unfolds, a spectacle alive\nThe parrot perches high, a splash of colors bright\nAs drumbeats echo through the night\n\nA doorman greets you warm, by the hotel's lamp aglow\nA welcoming smile, to guide you where to go\nBut in the diet of excess, some find a popular fate\nA world where more is never enough, an endless, hollow weight\n\nDuring these warm and languid nights, the roast of stories shared\nOf dreams unmet and chances dared, a whispered air\nIt's hard to have a heart of stone, amidst the festive cheer\nBut I've seen the neck that holds the weight of what's to fear\n\nA dose of reality, a bitter pill to swallow whole\nA wake-up call to leave the scheme, to take control\nChurn the waters, let the truth arise, and face the test\nOr let the currents sweep you under, and let the darkness rest\n\nIn the summer's heat, where vibrant streets thrive\nI search for answers, a way to break the tie\nTo escape the diet of excess, and find a simpler way to roam\nTo have a heart that beats for more, than just a fleeting fame.",
-      "generatedAt": "2026-11-23T20:37:48.711Z"
-    },
-    "keywords": [
-      {
-        "word": "summer",
-        "slot": 473079108,
-        "source": "blockhash"
-      },
-      {
-        "word": "drum",
-        "slot": 473079108,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "parrot",
-        "slot": 473079108,
-        "source": "transaction"
-      },
-      {
-        "word": "dose",
-        "slot": 473061108,
-        "source": "blockhash"
-      },
-      {
-        "word": "thrive",
-        "slot": 473061108,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "have",
-        "slot": 473061108,
-        "source": "transaction"
-      },
-      {
-        "word": "lamp",
-        "slot": 473043108,
-        "source": "blockhash"
-      },
-      {
-        "word": "diet",
-        "slot": 473043108,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "popular",
-        "slot": 473043108,
-        "source": "transaction"
-      },
-      {
-        "word": "royal",
-        "slot": 473025108,
-        "source": "blockhash"
-      },
-      {
-        "word": "scheme",
-        "slot": 473025108,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "roast",
-        "slot": 473025108,
-        "source": "transaction"
-      },
-      {
-        "word": "neck",
-        "slot": 473007108,
-        "source": "blockhash"
-      },
-      {
-        "word": "churn",
-        "slot": 473007108,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "hotel",
-        "slot": 473007108,
-        "source": "transaction"
-      },
-      {
-        "word": "during",
-        "slot": 472989108,
-        "source": "blockhash"
-      }
-    ],
-    "blueskyUri": null,
     "poemReady": true,
     "keywordsCollected": 16,
     "keywordsNeeded": 8
