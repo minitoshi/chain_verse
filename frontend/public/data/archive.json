@@ -1,5 +1,98 @@
 [
   {
+    "date": "2026-12-26",
+    "poem": {
+      "content": "In silicon canals, secrets unfold,\nA duck swims solo, with no tales to hold.\nBehind a mask, a learner stands tall,\nSeeking knowledge that echoes through the fall.\n\nA crowd gathers, like ripples on the shore,\nAs outer boundaries blur and wisdom is sought no more.\nWith every step, a new ability unfolds,\nTo gauge the depths of a universe untold.\n\nIn this industry of innovation's thrall,\nA seed is sown, where freedom's spirit enthralls.\nA new zone takes shape, a realm of pure design,\nWhere the globe's vast tapestry is rewoven, line by line.\n\nBut like a ship on a stormy sea, the status quo,\nMust topple, yielding to the tides of time's own quote.\nFor when the world is right, the future is clear,\nA beacon in the night, dispelling doubt and fear.\n\nYet, in this dance of progress, we must not forget,\nTo honor the past, where knowledge was first set.\nFor in the silence, a whispered truth is found,\nA gauge of our hearts, the measure of our sound.\n\nIn this grand experiment, we weave our own fate,\nA tapestry of dreams, an ever-changing create.\nAnd though the path unwinds, like a serpent in the grass,\nOur ability to learn, and stand, will forever last.",
+      "generatedAt": "2026-12-26T15:22:36.167Z"
+    },
+    "keywords": [
+      {
+        "word": "learn",
+        "slot": 486245370,
+        "source": "blockhash"
+      },
+      {
+        "word": "mask",
+        "slot": 486245370,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "duck",
+        "slot": 486245370,
+        "source": "transaction"
+      },
+      {
+        "word": "crowd",
+        "slot": 486227370,
+        "source": "blockhash"
+      },
+      {
+        "word": "outer",
+        "slot": 486227370,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "ability",
+        "slot": 486227370,
+        "source": "transaction"
+      },
+      {
+        "word": "stand",
+        "slot": 486209370,
+        "source": "blockhash"
+      },
+      {
+        "word": "gauge",
+        "slot": 486209370,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "industry",
+        "slot": 486209370,
+        "source": "transaction"
+      },
+      {
+        "word": "zone",
+        "slot": 486191370,
+        "source": "blockhash"
+      },
+      {
+        "word": "seed",
+        "slot": 486191370,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "canal",
+        "slot": 486191370,
+        "source": "transaction"
+      },
+      {
+        "word": "right",
+        "slot": 486173370,
+        "source": "blockhash"
+      },
+      {
+        "word": "globe",
+        "slot": 486173370,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "topple",
+        "slot": 486173370,
+        "source": "transaction"
+      },
+      {
+        "word": "quote",
+        "slot": 486155370,
+        "source": "blockhash"
+      }
+    ],
+    "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n5lg3bynux2y",
+    "poemReady": true,
+    "keywordsCollected": 16,
+    "keywordsNeeded": 8
+  },
+  {
     "date": "2026-12-25",
     "poem": {
       "content": "In a bleak landscape of digital dreams,\nA motor hums, its beat a solemn theme.\nA pelican soars, a majestic sight,\nAbove the code, where blame and faults take flight.\n\nIn this cyber realm, a cube of steel,\nA fortress stands, where hearts and data reveal.\nA fit and nimble hand, a doctor so grand,\nTends to the system, with a steady hand.\n\nA venture bold, a journey starts anew,\nThrough endless expanses, where connections accrue.\nA wide and wondrous field, of possibilities lies,\nWhere middle ground dissolves, and hope arrives.\n\nA letter from the past, a missive so rare,\nEchoes through the void, a whispered prayer.\nSay what you must, to the silence of the night,\nAnd hope that your words, will bring a gentle light.\n\nBut darkness gathers, like a stormy sea,\nAnd flat and barren lands, stretch out to me.\nYet still we venture, through the black and endless night,\nSeeking a guiding star, to illuminate our plight.\n\nThe pelican watches, with wise and knowing eyes,\nAs we trip and stumble, through the trials and sighs.\nAnd though we blame, ourselves and the universe too,\nWe rise again, our motor beating strong and true.",
@@ -2692,99 +2785,6 @@
       }
     ],
     "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n35tcxfv2n2y",
-    "poemReady": true,
-    "keywordsCollected": 16,
-    "keywordsNeeded": 8
-  },
-  {
-    "date": "2026-11-24",
-    "poem": {
-      "content": "In the mountain's shadow, where the air is crisp and thin,\nA lone wolf howls out its lament, a haunting serenade within,\nA cry that echoes through the grain, a sorrow that will spin,\nA tale of loss and longing, forever tied to the wind.\n\nLike a bird set free, I soar on eagle's wings,\nBut my heart remains earthbound, anchored to life's strings,\nThe antenna of my soul, attuned to the unknown,\nReceives whispers of a legend, yet to be sown.\n\nIn the orchard of my dreams, where crystal waters flow,\nI search for answers to the question that I've yet to know,\nA topic of inquiry, one that haunts me every night,\nA mystery that beckons me, with an otherworldly light.\n\nBut to develop the truth, I must own my darkest fears,\nFace the shadows that I've hidden, and wipe away my tears,\nFor only then can I begin to grasp the income of my heart,\nAnd know the value of the love that we must never depart.\n\nIn the circle of life, where birth and death entwine,\nI find a sense of belonging, a connection that's divine,\nA reminder that I'm part of a greater whole, a mystery vast and wide,\nA thread in the intricate web of life, where every strand resides.\n\nSo I'll spin the tale of my journey, a story yet untold,\nOf trials and tribulations, of moments when I was bold,\nFor in the quiet of the mountain, I've discovered a truth profound,\nThat to quit the fear of not knowing, is to find my heart's true sound.",
-      "generatedAt": "2026-11-24T19:44:31.764Z"
-    },
-    "keywords": [
-      {
-        "word": "own",
-        "slot": 473465989,
-        "source": "blockhash"
-      },
-      {
-        "word": "mountain",
-        "slot": 473465989,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "bird",
-        "slot": 473465989,
-        "source": "transaction"
-      },
-      {
-        "word": "wolf",
-        "slot": 473447989,
-        "source": "blockhash"
-      },
-      {
-        "word": "spin",
-        "slot": 473447989,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "legend",
-        "slot": 473447989,
-        "source": "transaction"
-      },
-      {
-        "word": "grain",
-        "slot": 473429989,
-        "source": "blockhash"
-      },
-      {
-        "word": "develop",
-        "slot": 473429989,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "inquiry",
-        "slot": 473429989,
-        "source": "transaction"
-      },
-      {
-        "word": "antenna",
-        "slot": 473411989,
-        "source": "blockhash"
-      },
-      {
-        "word": "topic",
-        "slot": 473411989,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "crystal",
-        "slot": 473411989,
-        "source": "transaction"
-      },
-      {
-        "word": "orchard",
-        "slot": 473393989,
-        "source": "blockhash"
-      },
-      {
-        "word": "income",
-        "slot": 473393989,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "circle",
-        "slot": 473393989,
-        "source": "transaction"
-      },
-      {
-        "word": "quit",
-        "slot": 473375989,
-        "source": "blockhash"
-      }
-    ],
-    "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n33fs6eksd2n",
     "poemReady": true,
     "keywordsCollected": 16,
     "keywordsNeeded": 8
