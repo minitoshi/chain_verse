@@ -1,5 +1,98 @@
 [
   {
+    "date": "2026-12-28",
+    "poem": {
+      "content": "In the great hall of innovation's might,\nA radio broadcast echoes through the night,\nA robot's voice, a siren's call to rise,\nTo raise the stakes, to challenge the skies.\n\nIn a clinic of the mind, where thoughts are made,\nA sister of science tends the fragile shade,\nShe weaves a tapestry of reason and design,\nTo tame the wild and bring the insane in line.\n\nBut in the shadows, a weapon lies in wait,\nA tool of chaos, forged in a darker state,\nIt seeks to disrupt the harmony of the air,\nTo shatter the crisp clarity of music's care.\n\nYet, in the indoor gardens of the soul,\nA prize is hidden, a treasure to unfold,\nA prize of self-discovery, of growth and might,\nA prize that shines like a beacon in the night.\n\nLater, when the battle's won, and the fight's at an end,\nThe sister's music echoes, a gentle friend,\nThat soothes the wounds, and calms the savage breast,\nAnd in its melody, the heart finds rest.\n\nFor in the great hall of innovation's might,\nThe radio broadcast whispers a gentle light,\nThat guides us forward, through the darkest night,\nAnd fills our hearts with praise, and a sense of delight.",
+      "generatedAt": "2026-12-28T19:30:02.350Z"
+    },
+    "keywords": [
+      {
+        "word": "great",
+        "slot": 487113013,
+        "source": "blockhash"
+      },
+      {
+        "word": "radio",
+        "slot": 487113013,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "robot",
+        "slot": 487113013,
+        "source": "transaction"
+      },
+      {
+        "word": "clinic",
+        "slot": 487095013,
+        "source": "blockhash"
+      },
+      {
+        "word": "raise",
+        "slot": 487095013,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "praise",
+        "slot": 487095013,
+        "source": "transaction"
+      },
+      {
+        "word": "insane",
+        "slot": 487077013,
+        "source": "blockhash"
+      },
+      {
+        "word": "later",
+        "slot": 487077013,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "end",
+        "slot": 487077013,
+        "source": "transaction"
+      },
+      {
+        "word": "crisp",
+        "slot": 487059013,
+        "source": "blockhash"
+      },
+      {
+        "word": "weapon",
+        "slot": 487059013,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "prize",
+        "slot": 487059013,
+        "source": "transaction"
+      },
+      {
+        "word": "indoor",
+        "slot": 487041013,
+        "source": "blockhash"
+      },
+      {
+        "word": "sister",
+        "slot": 487041013,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "music",
+        "slot": 487041013,
+        "source": "transaction"
+      },
+      {
+        "word": "effort",
+        "slot": 487023013,
+        "source": "blockhash"
+      }
+    ],
+    "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n5qutlhdfp25",
+    "poemReady": true,
+    "keywordsCollected": 16,
+    "keywordsNeeded": 8
+  },
+  {
     "date": "2026-12-27",
     "poem": {
       "content": "Behind the lava's fiery veil,\nA brave heart beats with steady hail,\nNeither fear nor doubt can sway,\nAs it dances, come what may.\n\nIn a realm of Solana's keen design,\nWhere transactions weave a intricate shrine,\nI thank the system for its guiding hand,\nThat brings order to this digital land.\n\nLike vibrant threads on a rich carpet laid,\nConnections bloom, and stories are displayed,\nBut not all paths exclude the pain and strife,\nFor in the rubble of debris, we find our life.\n\n Memories of my aunt's wise, loving thought,\nEcho through the years, like a melody often sought,\nIn vivid dreams, we meet again,\nAt a reunion of forgotten joys and love that remains.\n\nAround the circle, we give and we share,\nOur gifts and tales of laughter and of care,\nIn this sacred space, all hearts are seen,\nNo secrets hide, no sorrow unclean.\n\nAs we thank this system, we thank life's might,\nFor bringing us to this moment, bathed in light,\nAnd in the ashes of what's past, we find a new beginning,\nA brave and vibrant start, a love forever spinning.",
@@ -2688,99 +2781,6 @@
       {
         "word": "vivid",
         "slot": 474561195,
-        "source": "blockhash"
-      }
-    ],
-    "blueskyUri": null,
-    "poemReady": true,
-    "keywordsCollected": 16,
-    "keywordsNeeded": 8
-  },
-  {
-    "date": "2026-11-26",
-    "poem": {
-      "content": "In the dawn of a new day's rise\nA buddy stands beside, a steadfast guise\nThe world awakens from a dusty sleep\nAs the water's soothing melody begins to creep\n\nAmidst the whispering winds and morning dew\nI find myself with a burden, a weight anew\nA Latin phrase echoes in my mind's ear\n\"Astra descendit, lux emergit\" - Star falls, light appears\n\nWith each step forward, the path narrows still\nAs if the universe itself would test one's will\nBut I press on, through trials and strife\nFor in the face of darkness, I find a glimmer of life\n\nI collect the shards of shattered dreams\nAnd weave them into a tapestry of themes\nA soup of emotions, a mix of pain and cheer\nA reminder that the price of growth is always near\n\nIn this vast galaxy, where stars and planets spin\nI feel a sense of restlessness, a need to enlist within\nA quest to rise above the dust and din\nTo find a home, a sense of belonging where I can begin\n\nThe dice are cast, the universe decides\nAnd I stand firm, with heart and soul as my guide\nAlmost within reach, a shining light ahead\nBut the journey's far from over, the burdens still unsaid.",
-      "generatedAt": "2026-11-26T18:40:51.558Z"
-    },
-    "keywords": [
-      {
-        "word": "dawn",
-        "slot": 474251883,
-        "source": "blockhash"
-      },
-      {
-        "word": "water",
-        "slot": 474251883,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "dust",
-        "slot": 474251883,
-        "source": "transaction"
-      },
-      {
-        "word": "one",
-        "slot": 474233883,
-        "source": "blockhash"
-      },
-      {
-        "word": "buddy",
-        "slot": 474233883,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "latin",
-        "slot": 474233883,
-        "source": "transaction"
-      },
-      {
-        "word": "almost",
-        "slot": 474215883,
-        "source": "blockhash"
-      },
-      {
-        "word": "narrow",
-        "slot": 474215883,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "price",
-        "slot": 474215883,
-        "source": "transaction"
-      },
-      {
-        "word": "galaxy",
-        "slot": 474197883,
-        "source": "blockhash"
-      },
-      {
-        "word": "burden",
-        "slot": 474197883,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "ceiling",
-        "slot": 474197883,
-        "source": "transaction"
-      },
-      {
-        "word": "enlist",
-        "slot": 474179883,
-        "source": "blockhash"
-      },
-      {
-        "word": "dice",
-        "slot": 474179883,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "collect",
-        "slot": 474179883,
-        "source": "transaction"
-      },
-      {
-        "word": "soup",
-        "slot": 474161883,
         "source": "blockhash"
       }
     ],

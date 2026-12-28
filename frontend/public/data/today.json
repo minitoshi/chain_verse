@@ -1,92 +1,92 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "poem": {
-    "content": "Behind the lava's fiery veil,\nA brave heart beats with steady hail,\nNeither fear nor doubt can sway,\nAs it dances, come what may.\n\nIn a realm of Solana's keen design,\nWhere transactions weave a intricate shrine,\nI thank the system for its guiding hand,\nThat brings order to this digital land.\n\nLike vibrant threads on a rich carpet laid,\nConnections bloom, and stories are displayed,\nBut not all paths exclude the pain and strife,\nFor in the rubble of debris, we find our life.\n\n Memories of my aunt's wise, loving thought,\nEcho through the years, like a melody often sought,\nIn vivid dreams, we meet again,\nAt a reunion of forgotten joys and love that remains.\n\nAround the circle, we give and we share,\nOur gifts and tales of laughter and of care,\nIn this sacred space, all hearts are seen,\nNo secrets hide, no sorrow unclean.\n\nAs we thank this system, we thank life's might,\nFor bringing us to this moment, bathed in light,\nAnd in the ashes of what's past, we find a new beginning,\nA brave and vibrant start, a love forever spinning.",
-    "generatedAt": "2026-12-27T15:45:10.452Z"
+    "content": "In the great hall of innovation's might,\nA radio broadcast echoes through the night,\nA robot's voice, a siren's call to rise,\nTo raise the stakes, to challenge the skies.\n\nIn a clinic of the mind, where thoughts are made,\nA sister of science tends the fragile shade,\nShe weaves a tapestry of reason and design,\nTo tame the wild and bring the insane in line.\n\nBut in the shadows, a weapon lies in wait,\nA tool of chaos, forged in a darker state,\nIt seeks to disrupt the harmony of the air,\nTo shatter the crisp clarity of music's care.\n\nYet, in the indoor gardens of the soul,\nA prize is hidden, a treasure to unfold,\nA prize of self-discovery, of growth and might,\nA prize that shines like a beacon in the night.\n\nLater, when the battle's won, and the fight's at an end,\nThe sister's music echoes, a gentle friend,\nThat soothes the wounds, and calms the savage breast,\nAnd in its melody, the heart finds rest.\n\nFor in the great hall of innovation's might,\nThe radio broadcast whispers a gentle light,\nThat guides us forward, through the darkest night,\nAnd fills our hearts with praise, and a sense of delight.",
+    "generatedAt": "2026-12-28T19:30:02.350Z"
   },
   "keywords": [
     {
-      "word": "keen",
-      "slot": 486651455,
+      "word": "great",
+      "slot": 487113013,
       "source": "blockhash"
     },
     {
-      "word": "thank",
-      "slot": 486651455,
+      "word": "radio",
+      "slot": 487113013,
       "source": "previousBlockhash"
     },
     {
-      "word": "neither",
-      "slot": 486651455,
+      "word": "robot",
+      "slot": 487113013,
       "source": "transaction"
     },
     {
-      "word": "system",
-      "slot": 486633455,
+      "word": "clinic",
+      "slot": 487095013,
       "source": "blockhash"
     },
     {
-      "word": "carpet",
-      "slot": 486633455,
+      "word": "raise",
+      "slot": 487095013,
       "source": "previousBlockhash"
     },
     {
-      "word": "exclude",
-      "slot": 486633455,
+      "word": "praise",
+      "slot": 487095013,
       "source": "transaction"
     },
     {
-      "word": "lava",
-      "slot": 486615455,
+      "word": "insane",
+      "slot": 487077013,
       "source": "blockhash"
     },
     {
-      "word": "brave",
-      "slot": 486615455,
+      "word": "later",
+      "slot": 487077013,
       "source": "previousBlockhash"
     },
     {
-      "word": "behind",
-      "slot": 486615455,
+      "word": "end",
+      "slot": 487077013,
       "source": "transaction"
     },
     {
-      "word": "debris",
-      "slot": 486597455,
+      "word": "crisp",
+      "slot": 487059013,
       "source": "blockhash"
     },
     {
-      "word": "give",
-      "slot": 486597455,
+      "word": "weapon",
+      "slot": 487059013,
       "source": "previousBlockhash"
     },
     {
-      "word": "reunion",
-      "slot": 486597455,
+      "word": "prize",
+      "slot": 487059013,
       "source": "transaction"
     },
     {
-      "word": "around",
-      "slot": 486579455,
+      "word": "indoor",
+      "slot": 487041013,
       "source": "blockhash"
     },
     {
-      "word": "aunt",
-      "slot": 486579455,
+      "word": "sister",
+      "slot": 487041013,
       "source": "previousBlockhash"
     },
     {
-      "word": "vivid",
-      "slot": 486579455,
+      "word": "music",
+      "slot": 487041013,
       "source": "transaction"
     },
     {
-      "word": "thought",
-      "slot": 486561455,
+      "word": "effort",
+      "slot": 487023013,
       "source": "blockhash"
     }
   ],
-  "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n5nxslkwnm2n",
+  "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n5qutlhdfp25",
   "poemReady": true,
   "keywordsCollected": 16,
   "keywordsNeeded": 8
