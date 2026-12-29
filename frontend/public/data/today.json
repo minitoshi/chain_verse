@@ -1,92 +1,92 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "poem": {
-    "content": "In the great hall of innovation's might,\nA radio broadcast echoes through the night,\nA robot's voice, a siren's call to rise,\nTo raise the stakes, to challenge the skies.\n\nIn a clinic of the mind, where thoughts are made,\nA sister of science tends the fragile shade,\nShe weaves a tapestry of reason and design,\nTo tame the wild and bring the insane in line.\n\nBut in the shadows, a weapon lies in wait,\nA tool of chaos, forged in a darker state,\nIt seeks to disrupt the harmony of the air,\nTo shatter the crisp clarity of music's care.\n\nYet, in the indoor gardens of the soul,\nA prize is hidden, a treasure to unfold,\nA prize of self-discovery, of growth and might,\nA prize that shines like a beacon in the night.\n\nLater, when the battle's won, and the fight's at an end,\nThe sister's music echoes, a gentle friend,\nThat soothes the wounds, and calms the savage breast,\nAnd in its melody, the heart finds rest.\n\nFor in the great hall of innovation's might,\nThe radio broadcast whispers a gentle light,\nThat guides us forward, through the darkest night,\nAnd fills our hearts with praise, and a sense of delight.",
-    "generatedAt": "2026-12-28T19:30:02.350Z"
+    "content": "In the depths of Solana's digital sea,\nA bird takes flight, with wings of liberty,\nShe soars above the crypto's troubled tide,\nA dash of hope, in a world where value's divide.\n\nHer feathers soft, like feathers in the breeze,\nShe rides the waves of speculation's cruel seas,\nBut she holds fast, to a perfect plan,\nA cruise amidst the turbulence, with a steady hand.\n\nBelow, the lava flows, a burning core,\nWhere transactions boil and fortunes are made once more,\nShe watches from above, as investors throw,\nTheir money down, with a reckless, fatal glow.\n\nBut she knows better, for she's measured the risk,\nAnd seen the beauty, in a series of swift tricks,\nAnd when the storm subsides, and the calm descends,\nShe'll take a victory lap, where her peers all blend.\n\nHer gaze falls on the page, where numbers dance and play,\nA ledger of their secrets, kept in a digital sway,\nShe knows the sort, of traders who will rise and fall,\nFor in this world of crypto, only the brave will have it all.\n\nAnd when the darkness falls, and the market is unkind,\nShe'll hide her head, and let the beauty be her mind,\nFor in the depths of Solana's digital night,\nShe'll know the perfect moment, to take flight, and shine with all her light.",
+    "generatedAt": "2026-12-29T16:50:06.891Z"
   },
   "keywords": [
     {
-      "word": "great",
-      "slot": 487113013,
+      "word": "bird",
+      "slot": 487467413,
       "source": "blockhash"
     },
     {
-      "word": "radio",
-      "slot": 487113013,
+      "word": "cruise",
+      "slot": 487467413,
       "source": "previousBlockhash"
     },
     {
-      "word": "robot",
-      "slot": 487113013,
+      "word": "lava",
+      "slot": 487467413,
       "source": "transaction"
     },
     {
-      "word": "clinic",
-      "slot": 487095013,
+      "word": "dash",
+      "slot": 487449413,
       "source": "blockhash"
     },
     {
-      "word": "raise",
-      "slot": 487095013,
+      "word": "measure",
+      "slot": 487449413,
       "source": "previousBlockhash"
     },
     {
-      "word": "praise",
-      "slot": 487095013,
+      "word": "throw",
+      "slot": 487449413,
       "source": "transaction"
     },
     {
-      "word": "insane",
-      "slot": 487077013,
+      "word": "flat",
+      "slot": 487431413,
       "source": "blockhash"
     },
     {
-      "word": "later",
-      "slot": 487077013,
+      "word": "series",
+      "slot": 487431413,
       "source": "previousBlockhash"
     },
     {
-      "word": "end",
-      "slot": 487077013,
+      "word": "perfect",
+      "slot": 487431413,
       "source": "transaction"
     },
     {
-      "word": "crisp",
-      "slot": 487059013,
+      "word": "page",
+      "slot": 487413413,
       "source": "blockhash"
     },
     {
-      "word": "weapon",
-      "slot": 487059013,
+      "word": "sort",
+      "slot": 487413413,
       "source": "previousBlockhash"
     },
     {
-      "word": "prize",
-      "slot": 487059013,
+      "word": "victory",
+      "slot": 487413413,
       "source": "transaction"
     },
     {
-      "word": "indoor",
-      "slot": 487041013,
+      "word": "beauty",
+      "slot": 487395413,
       "source": "blockhash"
     },
     {
-      "word": "sister",
-      "slot": 487041013,
+      "word": "when",
+      "slot": 487395413,
       "source": "previousBlockhash"
     },
     {
-      "word": "music",
-      "slot": 487041013,
+      "word": "soft",
+      "slot": 487395413,
       "source": "transaction"
     },
     {
-      "word": "effort",
-      "slot": 487023013,
+      "word": "glimpse",
+      "slot": 487377413,
       "source": "blockhash"
     }
   ],
-  "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n5qutlhdfp25",
+  "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n5t4ejsdqq2v",
   "poemReady": true,
   "keywordsCollected": 16,
   "keywordsNeeded": 8

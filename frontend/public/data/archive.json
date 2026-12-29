@@ -1,5 +1,98 @@
 [
   {
+    "date": "2026-12-29",
+    "poem": {
+      "content": "In the depths of Solana's digital sea,\nA bird takes flight, with wings of liberty,\nShe soars above the crypto's troubled tide,\nA dash of hope, in a world where value's divide.\n\nHer feathers soft, like feathers in the breeze,\nShe rides the waves of speculation's cruel seas,\nBut she holds fast, to a perfect plan,\nA cruise amidst the turbulence, with a steady hand.\n\nBelow, the lava flows, a burning core,\nWhere transactions boil and fortunes are made once more,\nShe watches from above, as investors throw,\nTheir money down, with a reckless, fatal glow.\n\nBut she knows better, for she's measured the risk,\nAnd seen the beauty, in a series of swift tricks,\nAnd when the storm subsides, and the calm descends,\nShe'll take a victory lap, where her peers all blend.\n\nHer gaze falls on the page, where numbers dance and play,\nA ledger of their secrets, kept in a digital sway,\nShe knows the sort, of traders who will rise and fall,\nFor in this world of crypto, only the brave will have it all.\n\nAnd when the darkness falls, and the market is unkind,\nShe'll hide her head, and let the beauty be her mind,\nFor in the depths of Solana's digital night,\nShe'll know the perfect moment, to take flight, and shine with all her light.",
+      "generatedAt": "2026-12-29T16:50:06.891Z"
+    },
+    "keywords": [
+      {
+        "word": "bird",
+        "slot": 487467413,
+        "source": "blockhash"
+      },
+      {
+        "word": "cruise",
+        "slot": 487467413,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "lava",
+        "slot": 487467413,
+        "source": "transaction"
+      },
+      {
+        "word": "dash",
+        "slot": 487449413,
+        "source": "blockhash"
+      },
+      {
+        "word": "measure",
+        "slot": 487449413,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "throw",
+        "slot": 487449413,
+        "source": "transaction"
+      },
+      {
+        "word": "flat",
+        "slot": 487431413,
+        "source": "blockhash"
+      },
+      {
+        "word": "series",
+        "slot": 487431413,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "perfect",
+        "slot": 487431413,
+        "source": "transaction"
+      },
+      {
+        "word": "page",
+        "slot": 487413413,
+        "source": "blockhash"
+      },
+      {
+        "word": "sort",
+        "slot": 487413413,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "victory",
+        "slot": 487413413,
+        "source": "transaction"
+      },
+      {
+        "word": "beauty",
+        "slot": 487395413,
+        "source": "blockhash"
+      },
+      {
+        "word": "when",
+        "slot": 487395413,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "soft",
+        "slot": 487395413,
+        "source": "transaction"
+      },
+      {
+        "word": "glimpse",
+        "slot": 487377413,
+        "source": "blockhash"
+      }
+    ],
+    "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n5t4ejsdqq2v",
+    "poemReady": true,
+    "keywordsCollected": 16,
+    "keywordsNeeded": 8
+  },
+  {
     "date": "2026-12-28",
     "poem": {
       "content": "In the great hall of innovation's might,\nA radio broadcast echoes through the night,\nA robot's voice, a siren's call to rise,\nTo raise the stakes, to challenge the skies.\n\nIn a clinic of the mind, where thoughts are made,\nA sister of science tends the fragile shade,\nShe weaves a tapestry of reason and design,\nTo tame the wild and bring the insane in line.\n\nBut in the shadows, a weapon lies in wait,\nA tool of chaos, forged in a darker state,\nIt seeks to disrupt the harmony of the air,\nTo shatter the crisp clarity of music's care.\n\nYet, in the indoor gardens of the soul,\nA prize is hidden, a treasure to unfold,\nA prize of self-discovery, of growth and might,\nA prize that shines like a beacon in the night.\n\nLater, when the battle's won, and the fight's at an end,\nThe sister's music echoes, a gentle friend,\nThat soothes the wounds, and calms the savage breast,\nAnd in its melody, the heart finds rest.\n\nFor in the great hall of innovation's might,\nThe radio broadcast whispers a gentle light,\nThat guides us forward, through the darkest night,\nAnd fills our hearts with praise, and a sense of delight.",
@@ -2692,99 +2785,6 @@
       }
     ],
     "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n3f77zykuh2q",
-    "poemReady": true,
-    "keywordsCollected": 16,
-    "keywordsNeeded": 8
-  },
-  {
-    "date": "2026-11-27",
-    "poem": {
-      "content": "In crypto's dark past, a tragic tale unfold\nOf cattle ranchers, who gambled with gold\nTheir private herds, traded on a virtual field\nWhere smart investors, with each punch, yield\n\nTheir fortunes rose, as the image took hold\nA tuna of wealth, in waters yet untold\nBut beneath the surface, a drama did brew\nAs young traders, with wild hearts, took the view\n\nTheir vivid dreams, of cryptocurrency's might\n Led them to invest, with all their sight\nBut the market's punch, came with a bitter taste\nLeaving them with regret, and a private waste\n\nTheir picture perfect, was now a tragic sight\nTheir cattle, once strong, now lost in the night\nTheir kit, once sharp, now dull and gray\nAs the truth dawned, they'd been led astray\n\nIn this post-apocalyptic, virtual land\nTheir animals, once tame, now ran amok, hand in hand\nWith the black market's, sinister, hidden sway\nTheir once bright future, now faded away\n\nThe smart money, had run, with every pace\nLeaving the young, to face the dark, lonely space\nTheir tuna of wealth, now nothing but a distant dream\nA tragic reminder, of their crypto scheme",
-      "generatedAt": "2026-11-27T18:30:19.772Z"
-    },
-    "keywords": [
-      {
-        "word": "cattle",
-        "slot": 474651195,
-        "source": "blockhash"
-      },
-      {
-        "word": "tragic",
-        "slot": 474651195,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "young",
-        "slot": 474651195,
-        "source": "transaction"
-      },
-      {
-        "word": "post",
-        "slot": 474633195,
-        "source": "blockhash"
-      },
-      {
-        "word": "black",
-        "slot": 474633195,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "punch",
-        "slot": 474633195,
-        "source": "transaction"
-      },
-      {
-        "word": "image",
-        "slot": 474615195,
-        "source": "blockhash"
-      },
-      {
-        "word": "smart",
-        "slot": 474615195,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "kit",
-        "slot": 474615195,
-        "source": "transaction"
-      },
-      {
-        "word": "private",
-        "slot": 474597195,
-        "source": "blockhash"
-      },
-      {
-        "word": "tuna",
-        "slot": 474597195,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "drama",
-        "slot": 474597195,
-        "source": "transaction"
-      },
-      {
-        "word": "picture",
-        "slot": 474579195,
-        "source": "blockhash"
-      },
-      {
-        "word": "animal",
-        "slot": 474579195,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "regret",
-        "slot": 474579195,
-        "source": "transaction"
-      },
-      {
-        "word": "vivid",
-        "slot": 474561195,
-        "source": "blockhash"
-      }
-    ],
-    "blueskyUri": null,
     "poemReady": true,
     "keywordsCollected": 16,
     "keywordsNeeded": 8
