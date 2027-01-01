@@ -1,92 +1,92 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "poem": {
-    "content": "In a soccer stadium of dreams, where sunbeams play,\nA genre of freedom beckons, every single day.\nEager hearts in the stands, a symphony so loud,\nAs the ball dances across the grass, our spirits avowed.\n\nBut then a clown emerged, with a painted-on frown,\nDeny the joy we feel, as it spins the world around.\nLike a pig in mire, we're trapped, our hopes astray,\nAs the carbon footprint of doubt creeps in and stays.\n\nYet a young girl holds a seed, a promise of the year,\nWhen our inner light will shine, and our hearts will clear.\nLike a super bloom that bursts, our joy will unfold,\nAnd in the stillness of the month, our true selves will be told.\n\nBut for now, it's a trap of fear, that holds us in its grasp,\nA prison of our doubts, from which we struggle to pass.\nStill, a glimmer of hope, like a ray of golden light,\nLures us onward, a guiding force, through the dark of night.\n\nWe search for the stuff of dreams, where our hearts can roam,\nFree from the chains that bind, in a world that's not our home.\nAnd though it's almost too late, to turn back from this path,\nWe'll find the courage to begin, to plant the seeds of our wrath.\n\nAnd as we walk this inner road, our science will unfold,\nA tapestry of wonder, where our deepest truths are told.\nSo let us seize this moment, with all the heart we can,\nAnd let the music of the spheres, our spirits lift and expand.",
-    "generatedAt": "2026-12-31T16:49:44.707Z"
+    "content": "In the era of ledgered tales,\nA merit system rose, and wisdom prevailed.\nAmidst the figure of trust, a new era's born,\nWhere tokens flow like rivers to the form.\n\nInside the network, a world unfolds,\nA farm of innovation, where ideas are sown.\nA middle ground for truth and freedom's call,\nWhere those who gather share in the digital thrall.\n\nIn secret gardens of the blockchain's heart,\nI sing of progress, a symphony to start.\nYet, in this virtual realm, a case is made,\nFor those who dream, their vision will be displayed.\n\nThe era of the unknown now starts to reveal,\nA world of possibilities, where all can heal.\nTo embody change, we must join as one,\nTogether standing strong, till the dawn is won.\n\nThe digital landscape, a tapestry so grand,\nSurrounds us all, a work of art to expand.\nA gentle breeze on a warm digital shore,\nPetals of innovation bloom, forever more.\n\nIn this world of wonder, I find peaceful nest,\nA refuge from the storm, where love finds rest.\nAnother dream takes flight, as the wind whispers low,\nOf a future brighter, where love will surely grow.\n\nAnd so I'll stay, inside this digital heart,\nWhere merit is the currency, that sets us apart.\nA place of wonder, where the world's so new,\nA middle ground, where love shines bright and true.",
+    "generatedAt": "2027-01-01T16:57:41.277Z"
   },
   "keywords": [
     {
-      "word": "genre",
-      "slot": 488266120,
+      "word": "merit",
+      "slot": 488667934,
       "source": "blockhash"
     },
     {
-      "word": "pig",
-      "slot": 488266120,
+      "word": "figure",
+      "slot": 488667934,
       "source": "previousBlockhash"
     },
     {
-      "word": "month",
-      "slot": 488266120,
+      "word": "middle",
+      "slot": 488667934,
       "source": "transaction"
     },
     {
-      "word": "deny",
-      "slot": 488248120,
+      "word": "inside",
+      "slot": 488649934,
       "source": "blockhash"
     },
     {
-      "word": "carbon",
-      "slot": 488248120,
+      "word": "farm",
+      "slot": 488649934,
       "source": "previousBlockhash"
     },
     {
-      "word": "year",
-      "slot": 488248120,
+      "word": "era",
+      "slot": 488649934,
       "source": "transaction"
     },
     {
-      "word": "stuff",
-      "slot": 488230120,
+      "word": "gather",
+      "slot": 488631934,
       "source": "blockhash"
     },
     {
-      "word": "super",
-      "slot": 488230120,
+      "word": "sing",
+      "slot": 488631934,
       "source": "previousBlockhash"
     },
     {
-      "word": "eager",
-      "slot": 488230120,
+      "word": "case",
+      "slot": 488631934,
       "source": "transaction"
     },
     {
-      "word": "trap",
-      "slot": 488212120,
+      "word": "dream",
+      "slot": 488613934,
       "source": "blockhash"
     },
     {
-      "word": "seed",
-      "slot": 488212120,
+      "word": "reveal",
+      "slot": 488613934,
       "source": "previousBlockhash"
     },
     {
-      "word": "soccer",
-      "slot": 488212120,
+      "word": "embody",
+      "slot": 488613934,
       "source": "transaction"
     },
     {
-      "word": "almost",
-      "slot": 488194120,
+      "word": "join",
+      "slot": 488595934,
       "source": "blockhash"
     },
     {
-      "word": "clown",
-      "slot": 488194120,
+      "word": "surround",
+      "slot": 488595934,
       "source": "previousBlockhash"
     },
     {
-      "word": "inner",
-      "slot": 488194120,
+      "word": "pet",
+      "slot": 488595934,
       "source": "transaction"
     },
     {
-      "word": "science",
-      "slot": 488176120,
+      "word": "another",
+      "slot": 488577934,
       "source": "blockhash"
     }
   ],
-  "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n5y5bp2h3n2m",
+  "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n62o6tmjvz25",
   "poemReady": true,
   "keywordsCollected": 16,
   "keywordsNeeded": 8

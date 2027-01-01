@@ -1,5 +1,98 @@
 [
   {
+    "date": "2027-01-01",
+    "poem": {
+      "content": "In the era of ledgered tales,\nA merit system rose, and wisdom prevailed.\nAmidst the figure of trust, a new era's born,\nWhere tokens flow like rivers to the form.\n\nInside the network, a world unfolds,\nA farm of innovation, where ideas are sown.\nA middle ground for truth and freedom's call,\nWhere those who gather share in the digital thrall.\n\nIn secret gardens of the blockchain's heart,\nI sing of progress, a symphony to start.\nYet, in this virtual realm, a case is made,\nFor those who dream, their vision will be displayed.\n\nThe era of the unknown now starts to reveal,\nA world of possibilities, where all can heal.\nTo embody change, we must join as one,\nTogether standing strong, till the dawn is won.\n\nThe digital landscape, a tapestry so grand,\nSurrounds us all, a work of art to expand.\nA gentle breeze on a warm digital shore,\nPetals of innovation bloom, forever more.\n\nIn this world of wonder, I find peaceful nest,\nA refuge from the storm, where love finds rest.\nAnother dream takes flight, as the wind whispers low,\nOf a future brighter, where love will surely grow.\n\nAnd so I'll stay, inside this digital heart,\nWhere merit is the currency, that sets us apart.\nA place of wonder, where the world's so new,\nA middle ground, where love shines bright and true.",
+      "generatedAt": "2027-01-01T16:57:41.277Z"
+    },
+    "keywords": [
+      {
+        "word": "merit",
+        "slot": 488667934,
+        "source": "blockhash"
+      },
+      {
+        "word": "figure",
+        "slot": 488667934,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "middle",
+        "slot": 488667934,
+        "source": "transaction"
+      },
+      {
+        "word": "inside",
+        "slot": 488649934,
+        "source": "blockhash"
+      },
+      {
+        "word": "farm",
+        "slot": 488649934,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "era",
+        "slot": 488649934,
+        "source": "transaction"
+      },
+      {
+        "word": "gather",
+        "slot": 488631934,
+        "source": "blockhash"
+      },
+      {
+        "word": "sing",
+        "slot": 488631934,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "case",
+        "slot": 488631934,
+        "source": "transaction"
+      },
+      {
+        "word": "dream",
+        "slot": 488613934,
+        "source": "blockhash"
+      },
+      {
+        "word": "reveal",
+        "slot": 488613934,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "embody",
+        "slot": 488613934,
+        "source": "transaction"
+      },
+      {
+        "word": "join",
+        "slot": 488595934,
+        "source": "blockhash"
+      },
+      {
+        "word": "surround",
+        "slot": 488595934,
+        "source": "previousBlockhash"
+      },
+      {
+        "word": "pet",
+        "slot": 488595934,
+        "source": "transaction"
+      },
+      {
+        "word": "another",
+        "slot": 488577934,
+        "source": "blockhash"
+      }
+    ],
+    "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n62o6tmjvz25",
+    "poemReady": true,
+    "keywordsCollected": 16,
+    "keywordsNeeded": 8
+  },
+  {
     "date": "2026-12-31",
     "poem": {
       "content": "In a soccer stadium of dreams, where sunbeams play,\nA genre of freedom beckons, every single day.\nEager hearts in the stands, a symphony so loud,\nAs the ball dances across the grass, our spirits avowed.\n\nBut then a clown emerged, with a painted-on frown,\nDeny the joy we feel, as it spins the world around.\nLike a pig in mire, we're trapped, our hopes astray,\nAs the carbon footprint of doubt creeps in and stays.\n\nYet a young girl holds a seed, a promise of the year,\nWhen our inner light will shine, and our hearts will clear.\nLike a super bloom that bursts, our joy will unfold,\nAnd in the stillness of the month, our true selves will be told.\n\nBut for now, it's a trap of fear, that holds us in its grasp,\nA prison of our doubts, from which we struggle to pass.\nStill, a glimmer of hope, like a ray of golden light,\nLures us onward, a guiding force, through the dark of night.\n\nWe search for the stuff of dreams, where our hearts can roam,\nFree from the chains that bind, in a world that's not our home.\nAnd though it's almost too late, to turn back from this path,\nWe'll find the courage to begin, to plant the seeds of our wrath.\n\nAnd as we walk this inner road, our science will unfold,\nA tapestry of wonder, where our deepest truths are told.\nSo let us seize this moment, with all the heart we can,\nAnd let the music of the spheres, our spirits lift and expand.",
@@ -2692,99 +2785,6 @@
       }
     ],
     "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n3o453elhf2v",
-    "poemReady": true,
-    "keywordsCollected": 16,
-    "keywordsNeeded": 8
-  },
-  {
-    "date": "2026-11-30",
-    "poem": {
-      "content": "In secret chambers of the ocean's night,\nA flash of fireflies, a fleeting light,\nOften hiding in the darkness we reside,\nRegret of the past, a ghost that won't subside.\n\nExile from the world, where love once was found,\nA cry echoes through the empty ground,\nInstall a new heart, one that beats not true,\nA slogan on the wall, a lie anew.\n\nIn this hotel of broken dreams, I reside,\nA glance from a stranger, and my heart won't hide,\nMy sister's voice, a whisper in my ear,\nA weasel's cunning, a lesson to fear.\n\nIn the stillness, I feel a grain of pain,\nA memory of love, a love in vain,\nInner demons whisper, a crushing refrain,\nA tenfold weight, upon my weary frame.\n\nI try to crush the darkness, to make it fade,\nBut like the ocean's waves, it ebbs and stays,\nYet still I hold on, to the love that's lost,\nAnd in the ocean's depths, my heart is the cost.",
-      "generatedAt": "2026-11-30T21:42:50.525Z"
-    },
-    "keywords": [
-      {
-        "word": "flash",
-        "slot": 475917062,
-        "source": "blockhash"
-      },
-      {
-        "word": "often",
-        "slot": 475917062,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "regret",
-        "slot": 475917062,
-        "source": "transaction"
-      },
-      {
-        "word": "exile",
-        "slot": 475899062,
-        "source": "blockhash"
-      },
-      {
-        "word": "cry",
-        "slot": 475899062,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "install",
-        "slot": 475899062,
-        "source": "transaction"
-      },
-      {
-        "word": "slogan",
-        "slot": 475881062,
-        "source": "blockhash"
-      },
-      {
-        "word": "ocean",
-        "slot": 475881062,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "glance",
-        "slot": 475881062,
-        "source": "transaction"
-      },
-      {
-        "word": "sister",
-        "slot": 475863062,
-        "source": "blockhash"
-      },
-      {
-        "word": "weasel",
-        "slot": 475863062,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "hotel",
-        "slot": 475863062,
-        "source": "transaction"
-      },
-      {
-        "word": "crush",
-        "slot": 475845062,
-        "source": "blockhash"
-      },
-      {
-        "word": "grain",
-        "slot": 475845062,
-        "source": "previousBlockhash"
-      },
-      {
-        "word": "inner",
-        "slot": 475845062,
-        "source": "transaction"
-      },
-      {
-        "word": "ten",
-        "slot": 475827062,
-        "source": "blockhash"
-      }
-    ],
-    "blueskyUri": "at://did:plc:mthilq5pqykwxgxgvy5ixnnp/app.bsky.feed.post/3n3kp7c2gjv2p",
     "poemReady": true,
     "keywordsCollected": 16,
     "keywordsNeeded": 8
